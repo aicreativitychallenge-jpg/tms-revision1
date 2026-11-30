@@ -34,10 +34,10 @@
     if (!b) return;
     e.preventDefault();
     if (b.classList.contains("playing")) { Speech.stop(); return; }
-    Speech.speak(b.dataset.say, { btn: b });
+    Speech.speak(b.dataset.say, { btn: b, manual: true });
   });
   const drawSlow = () => { slowBtn.classList.toggle("on", Speech.slow); slowBtn.setAttribute("aria-pressed", Speech.slow); };
-  slowBtn.onclick = () => { Speech.setSlow(!Speech.slow); drawSlow(); Speech.speak(Speech.slow ? "I will read slowly." : "I will read at normal speed."); };
+  slowBtn.onclick = () => { Speech.setSlow(!Speech.slow); drawSlow(); Speech.speak(Speech.slow ? "I will read slowly." : "I will read at normal speed.", { manual: true }); };
   drawSlow();
 
   function drawWho() {
@@ -61,6 +61,7 @@
     const cat = await loadCatalog();
     for (const g of cat.grades) for (const b of g.booklets) if (b.id === id) {
       bookletCache[id] = await (await fetch(b.file)).json();
+      await Speech.loadManifest(`audio/${id}/manifest.json`);
       return bookletCache[id];
     }
     throw new Error("Booklet not found");
@@ -136,7 +137,7 @@
       if (name.length < 2) { input.classList.add("shake"); setTimeout(() => input.classList.remove("shake"), 400); Speech.speak("Please type your name."); return; }
       store.set("tms.profile", { grade: +grade, section, name, avatar });
       drawWho();
-      Speech.speak(`Hello ${name}!`);
+      Speech.speak("Hello! Let's start.");
       go(`#/grade/${grade}`);
     };
   }
@@ -267,6 +268,7 @@
   async function route() {
     teardown();
     drawWho();
+    { const m = location.hash.match(/^#\/(?:start|name|grade)\/(\d+)/); const g = m ? +m[1] : (profile()?.grade || 1); Speech.setAutoplay(g <= 3); }
     const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     try {
       switch (parts[0]) {

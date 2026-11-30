@@ -29,7 +29,7 @@ In Netlify, go to **Site configuration → Environment variables → Add a varia
 
 | Key | Value |
 |---|---|
-| `TEACHER_PASSWORD` | a strong staff password, e.g. `Tahwita-Staff-2026!` |
+| `TEACHER_PASSWORD` | a strong staff password that you choose (do not write it in any file) |
 | `SESSION_SECRET` *(optional)* | any long random text |
 
 Then go to **Deploys → Trigger deploy → Deploy site** so the password takes effect.

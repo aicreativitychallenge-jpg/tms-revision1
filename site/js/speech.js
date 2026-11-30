@@ -1,144 +1,211 @@
-/* Text-to-speech helper using the browser's built-in voices.
-   - speak(text): read any text
-   - speakEl(el): read an element whose words are wrapped in <span class="w">, highlighting each word
-   - Works with or without "boundary" events (falls back to estimated timing). */
+/* Read-aloud helper.
+   1) Plays pre-recorded natural-voice clips (audio/*.json manifests map text -> mp3).
+   2) Falls back to the device's built-in voice for anything not recorded (e.g. a typed name).
+   - speak(textOrSegments, { words, btn }): read one text or a list of texts in order
+   - speakEl(el, btn): read an element whose words are <span class="w">, highlighting each word */
 const Speech = (() => {
   const synth = window.speechSynthesis;
-  const supported = !!synth && typeof SpeechSynthesisUtterance !== "undefined";
+  const ttsOK = !!synth && typeof SpeechSynthesisUtterance !== "undefined";
+  const audio = new Audio();
+  audio.preload = "auto";
+  const clips = {};          // key -> url
+  const loaded = new Set();  // manifest urls already loaded
   let voice = null;
   let slow = localStorage.getItem("tms.slow") === "1";
   let timers = [];
   let token = 0;
   let activeBtn = null;
+  let raf = 0;
+  let autoplay = true;  // false = only speak when the student taps a speaker (Grades 4-9)
 
-  const PREFERRED = [/Google UK English Female/i, /Libby|Sonia|Maisie/i, /Natural/i, /Samantha/i, /Karen|Moira|Serena|Kate/i, /Google US English/i];
-
-  function pickVoice() {
-    if (!supported) return;
-    const vs = synth.getVoices().filter(v => /^en/i.test(v.lang));
-    if (!vs.length) return;
-    for (const re of PREFERRED) {
-      const v = vs.find(v => re.test(v.name));
-      if (v) { voice = v; return; }
-    }
-    voice = vs.find(v => /en-GB/i.test(v.lang)) || vs.find(v => /en-US/i.test(v.lang)) || vs[0];
-  }
-  if (supported) {
-    pickVoice();
-    synth.addEventListener?.("voiceschanged", pickVoice);
-  }
-
+  /* ---------- text helpers ---------- */
   function clean(t) {
     return String(t)
       .replace(/_{2,}/g, " blank ")
       .replace(/\{([^}]*)\}/g, (_, g) => g.replace(/\*/g, "").split("|").join(", or "))
-      .replace(/[“”]/g, '"').replace(/[’]/g, "'")
+      .replace(/[“”]/g, '"').replace(/[’‘]/g, "'")
       .replace(/\s+/g, " ").trim();
   }
+  // Must match tools/make-audio.py key()
+  function key(t) {
+    return clean(t).toLowerCase().replace(/["]/g, "").replace(/[^a-z0-9' ,.?!:;-]/g, "").replace(/\s+/g, " ").replace(/^[\s,.;:-]+|[\s,;:-]+$/g, "").trim();
+  }
 
-  function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+  async function loadManifest(url) {
+    if (loaded.has(url)) return;
+    loaded.add(url);
+    try {
+      const r = await fetch(url);
+      if (!r.ok) return;
+      const m = await r.json();
+      const base = url.replace(/[^/]+$/, "");
+      for (const [k, f] of Object.entries(m.clips || {})) clips[k] = base + f;
+    } catch (e) { /* offline or missing: device voice will be used */ }
+  }
+
+  /* ---------- device voice (fallback) ---------- */
+  const PREFERRED = [/Google US English/i, /Samantha/i, /Natural/i, /Aria|Jenny|Ava|Allison/i, /Google UK English Female/i];
+  function pickVoice() {
+    if (!ttsOK) return;
+    const vs = synth.getVoices().filter(v => /^en/i.test(v.lang));
+    if (!vs.length) return;
+    for (const re of PREFERRED) { const v = vs.find(v => re.test(v.name)); if (v) { voice = v; return; } }
+    voice = vs.find(v => /en-US/i.test(v.lang)) || vs[0];
+  }
+  if (ttsOK) { pickVoice(); synth.addEventListener?.("voiceschanged", pickVoice); }
+
+  function clearTimers() { timers.forEach(clearTimeout); timers = []; cancelAnimationFrame(raf); }
   function clearHighlights() {
     document.querySelectorAll(".w.hl").forEach(e => e.classList.remove("hl"));
     if (activeBtn) { activeBtn.classList.remove("playing"); activeBtn = null; }
   }
-
   function stop() {
     token++;
     clearTimers();
-    if (supported) synth.cancel();
+    try { audio.pause(); } catch (e) { /* ignore */ }
+    if (ttsOK) synth.cancel();
     clearHighlights();
   }
 
-  function rate() { return slow ? 0.62 : 0.88; }
+  /* character offsets of each highlighted word inside the spoken text */
+  function wordOffsets(said, words) {
+    const offsets = []; let pos = 0;
+    words.forEach(w => {
+      const t = clean(w.textContent);
+      const at = said.indexOf(t, pos);
+      offsets.push(at < 0 ? pos : at);
+      pos = (at < 0 ? pos : at) + t.length;
+    });
+    return offsets;
+  }
+  function markFn(words) {
+    let last = -1;
+    return i => {
+      if (i === last) return; last = i;
+      words.forEach(w => w.classList.remove("hl"));
+      if (words[i]) words[i].classList.add("hl");
+    };
+  }
 
-  /* opts: { words: [span...], btn, onEnd } */
-  function speak(text, opts = {}) {
-    stop();
-    const my = ++token;
-    const said = clean(text);
-    if (opts.btn) { activeBtn = opts.btn; activeBtn.classList.add("playing"); }
+  /* play one recorded clip; resolves true when finished, false if it failed */
+  function playClip(url, said, words, my) {
     return new Promise(resolve => {
-      const done = () => {
-        if (my !== token) return resolve(false);
-        clearTimers(); clearHighlights();
-        opts.onEnd && opts.onEnd();
-        resolve(true);
-      };
-      if (!supported || !said) { setTimeout(done, 300); return; }
+      let settled = false;
+      const end = ok => { if (settled) return; settled = true; cancelAnimationFrame(raf); audio.onended = audio.onerror = null; resolve(ok); };
+      audio.onended = () => end(true);
+      audio.onerror = () => end(false);
+      audio.src = url;
+      audio.playbackRate = slow ? 0.75 : 1;
+      try { audio.preservesPitch = true; audio.webkitPreservesPitch = true; } catch (e) { /* old browsers */ }
+      const p = audio.play();
+      if (p && p.catch) p.catch(() => end(false));
+      if (words && words.length) {
+        const offsets = wordOffsets(said, words);
+        const mark = markFn(words);
+        const tick = () => {
+          if (my !== token || settled) return;
+          if (audio.duration) {
+            // leave a little silence at the start/end of the clip out of the estimate
+            const lead = 0.15, d = Math.max(0.3, audio.duration - 0.35);
+            const frac = Math.min(1, Math.max(0, (audio.currentTime - lead) / d));
+            const ch = frac * said.length;
+            let idx = 0;
+            for (let i = 0; i < offsets.length; i++) if (offsets[i] <= ch) idx = i;
+            mark(idx);
+          }
+          raf = requestAnimationFrame(tick);
+        };
+        raf = requestAnimationFrame(tick);
+      }
+    });
+  }
 
+  /* device voice for one segment */
+  function playTTS(said, words, my) {
+    return new Promise(resolve => {
+      if (!ttsOK || !said) { setTimeout(() => resolve(true), 200); return; }
+      let done = false;
+      const fin = () => { if (done) return; done = true; resolve(true); };
       const u = new SpeechSynthesisUtterance(said);
       if (voice) u.voice = voice;
-      u.lang = voice?.lang || "en-GB";
-      u.rate = rate();
+      u.lang = voice?.lang || "en-US";
+      u.rate = slow ? 0.62 : 0.9;
       u.pitch = 1.05;
-
-      const words = opts.words || [];
       let gotBoundary = false;
-      // map character offsets of the spoken text to word spans
-      const offsets = [];
-      if (words.length) {
-        let pos = 0;
-        words.forEach((w, i) => {
-          const t = clean(w.textContent);
-          const at = said.indexOf(t, pos);
-          offsets.push(at < 0 ? pos : at);
-          pos = (at < 0 ? pos : at) + t.length;
-        });
-      }
-      const mark = i => {
-        words.forEach(w => w.classList.remove("hl"));
-        if (words[i]) words[i].classList.add("hl");
-      };
+      const offsets = words.length ? wordOffsets(said, words) : [];
+      const mark = markFn(words);
       u.onboundary = e => {
-        if (my !== token || !words.length) return;
-        if (e.name && e.name !== "word") return;
+        if (my !== token || !words.length || (e.name && e.name !== "word")) return;
         gotBoundary = true;
-        let idx = 0;
-        for (let i = 0; i < offsets.length; i++) if (offsets[i] <= e.charIndex) idx = i;
+        let idx = 0; for (let i = 0; i < offsets.length; i++) if (offsets[i] <= e.charIndex) idx = i;
         mark(idx);
       };
       u.onstart = () => {
         if (!words.length) return;
-        // Fallback: estimate timing if the voice doesn't report word boundaries.
         timers.push(setTimeout(() => {
           if (gotBoundary || my !== token) return;
-          const msPerChar = 68 / rate();
-          let t = 0;
+          const msPerChar = 68 / u.rate; let t = 0;
           words.forEach((w, i) => {
-            if (i === 0) { mark(0); }
-            else timers.push(setTimeout(() => my === token && mark(i), t));
-            t += (w.textContent.length + 1) * msPerChar + (/[.!?]["”]?$/.test(w.textContent) ? 260 : /[,]$/.test(w.textContent) ? 120 : 0);
+            timers.push(setTimeout(() => my === token && mark(i), t));
+            t += (w.textContent.length + 1) * msPerChar + (/[.!?]["”]?$/.test(w.textContent) ? 260 : /,$/.test(w.textContent) ? 120 : 0);
           });
         }, 350));
       };
-      u.onend = done;
-      u.onerror = done;
-      // Safety net: some browsers never fire "end"
-      timers.push(setTimeout(done, 2500 + said.length * (90 / rate())));
+      u.onend = fin; u.onerror = fin;
+      timers.push(setTimeout(fin, 2500 + said.length * (90 / u.rate)));
       synth.speak(u);
-      if (synth.paused) synth.resume();
     });
   }
 
-  function speakEl(el, btn) {
-    const words = [...el.querySelectorAll(".w")];
-    const text = words.length ? words.map(w => w.textContent).join(" ") : el.textContent;
-    return speak(text, { words, btn });
+  /* text: string or array of strings. opts: { words, btn, onEnd } */
+  function speak(text, opts = {}) {
+    if (!autoplay && !opts.manual) return Promise.resolve(false);
+    stop();
+    const my = ++token;
+    const segs = (Array.isArray(text) ? text : [text]).map(clean).filter(Boolean);
+    if (opts.btn) { activeBtn = opts.btn; activeBtn.classList.add("playing"); }
+    const words = opts.words || [];
+    return (async () => {
+      for (const said of segs) {
+        if (my !== token) return false;
+        const url = clips[key(said)];
+        const w = segs.length === 1 ? words : [];
+        let ok = false;
+        if (url) ok = await playClip(url, said, w, my);
+        if (my !== token) return false;
+        if (!ok) await playTTS(said, w, my);
+      }
+      if (my !== token) return false;
+      clearTimers(); clearHighlights();
+      opts.onEnd && opts.onEnd();
+      return true;
+    })();
   }
 
-  /* Wrap words of plain text in spans for highlighting */
+  function speakEl(el, btn, manual) {
+    const words = [...el.querySelectorAll(".w")];
+    const text = words.length ? words.map(w => w.textContent).join(" ") : el.textContent;
+    return speak(text, { words, btn, manual });
+  }
+
   function wrap(text) {
     return String(text).split(/(\s+)/).map(p => /^\s+$/.test(p) || !p ? p : `<span class="w">${esc(p)}</span>`).join("");
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 
+  // Log texts with no recording (used when preparing new audio)
+  function missing(texts) { return texts.map(clean).filter(t => t && !clips[key(t)]); }
+
   return {
-    supported, speak, speakEl, stop, wrap, clean,
+    speak, speakEl, stop, wrap, clean, key, loadManifest, missing,
     get slow() { return slow; },
+    get autoplay() { return autoplay; },
+    setAutoplay(v) { autoplay = !!v; },
     setSlow(v) { slow = !!v; localStorage.setItem("tms.slow", slow ? "1" : "0"); },
-    get speaking() { return supported && synth.speaking; }
+    get clipCount() { return Object.keys(clips).length; }
   };
 })();
+Speech.loadManifest("audio/common.json");
 
 /* Small sound effects made with Web Audio (no files needed) */
 const Sfx = (() => {

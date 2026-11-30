@@ -60,6 +60,7 @@ class SectionRunner {
     this.partIdx = 0;
     this.itemIdx = 0;
     this.started = Date.now();
+    Speech.setAutoplay(!(booklet.grade >= 4)); // Grades 1-3 read automatically; 4-9 only on tap
     this.renderShell();
     this.startPart();
   }
@@ -187,7 +188,7 @@ class SectionRunner {
           done = true;
           const p = U.pick(PRAISE);
           self.record(id, wrong === 0, { tries: wrong + 1, answer: wrong === 0 ? opts.answer : firstWrong });
-          Feedback.show("good", p, { say: p + (opts.goodSay ? " " + opts.goodSay : ""), button: self.nextButton(), emoji: wrong === 0 ? "🌟" : "👍" });
+          Feedback.show("good", p, { say: [p, opts.goodSay].filter(Boolean), button: self.nextButton(), emoji: wrong === 0 ? "🌟" : "👍" });
           return "correct";
         }
         if (wrong === 0) firstWrong = opts.answer;
@@ -196,7 +197,7 @@ class SectionRunner {
         if (stepWrong === 1) {
           const h = opts.hint || hint;
           const r = U.pick(RETRY);
-          Feedback.show("bad", h ? r + " " + h : r);
+          Feedback.show("bad", h ? r + " " + h : r, { say: [r, h].filter(Boolean) });
           return "retry";
         }
         // second miss on this step: show the answer
@@ -266,7 +267,7 @@ const TYPES = {
     box.querySelectorAll(".pic").forEach(b => b.onclick = () => {
       const it = part.items[+b.dataset.i];
       Sfx.tap();
-      Speech.speak(it.say || it.word);
+      Speech.speak(it.say || it.word, { manual: true });
       b.classList.add("seen", "pop");
       setTimeout(() => b.classList.remove("pop"), 400);
       seen.add(b.dataset.i);
@@ -309,7 +310,7 @@ const TYPES = {
       <div class="say-line q">${U.spk(it.q)}<span class="txt">${U.esc(it.q)}</span></div>
       <div class="options">${it.options.map((o, i) => `
         <div class="opt" role="button" tabindex="0" data-i="${i}"><span class="lt">${U.esc(o)}</span>${U.spk(o, "sm")}</div>`).join("")}</div>`;
-    Speech.speak((it.learn ? it.learn.meaning + " " : "") + it.q);
+    Speech.speak([it.learn ? it.learn.meaning : "", it.q].filter(Boolean));
     const opts = [...box.querySelectorAll(".opt")];
     const sel = new Set();
     const fill = o => it.q.includes("___") ? it.q.replace("___", o) : o;
@@ -442,7 +443,7 @@ const TYPES = {
         <div class="say-line q">${U.spk("It names ...", "sm")}<span class="txt">It names ...</span></div>
         <div class="options">${part.kinds.map(k => `<div class="opt" role="button" tabindex="0" data-k="${U.esc(k)}"><span class="lt">${U.esc(k)}</span></div>`).join("")}</div>
       </div>`;
-    Speech.speak(it.text + " Tap the naming word.");
+    Speech.speak([it.text, "Tap the naming word."]);
     const btns = [...box.querySelectorAll(".tapw")];
     const kinds = box.querySelector(".kinds");
     let step = 1;
@@ -451,7 +452,7 @@ const TYPES = {
       step = 2;
       btns.forEach(b => { b.classList.remove("good", "bad", "reveal"); if (b.dataset.w === noun) b.classList.add("noun"); });
       kinds.classList.remove("hidden");
-      Speech.speak(`${it.noun}. It names ...`);
+      Speech.speak([it.noun, "It names ..."]);
     };
     btns.forEach(b => b.onclick = () => {
       if (step !== 1 || ctl.done) return;
@@ -488,7 +489,7 @@ const TYPES = {
     box.innerHTML = `<div class="say-line">${U.spk(it.text)}<div class="txt sentence">${tapWordsHTML(it.text)}</div></div>
       <div class="legend"><span style="border-color:#2563eb;background:#dbeafe">noun = naming word</span><span style="border-color:var(--red);background:#fde2e2">verb = action word</span></div>
       <p class="q step-label" style="margin-top:12px">Tap the noun.</p>`;
-    Speech.speak(it.text + " Tap the noun.");
+    Speech.speak([it.text, "Tap the noun."]);
     const btns = [...box.querySelectorAll(".tapw")];
     const label = box.querySelector(".step-label");
     const noun = U.norm(it.noun), verb = U.norm(it.verb);
@@ -732,7 +733,7 @@ const TYPES = {
       selected = null;
       draw();
       if (Object.keys(placed).length === words.length) {
-        setTimeout(() => Feedback.show("good", "All sorted! " + U.pick(PRAISE), { button: this.nextButton() }), 900);
+        setTimeout(() => { const pr = U.pick(PRAISE); Feedback.show("good", "All sorted! " + pr, { say: ["All sorted!", pr], button: this.nextButton() }); }, 900);
       }
     });
     draw();
@@ -762,7 +763,7 @@ const TYPES = {
         paras.forEach(p => p.classList.remove("reading"));
         paras[k].classList.add("reading");
         paras[k].scrollIntoView({ behavior: "smooth", block: "center" });
-        const finished = await Speech.speakEl(paras[k].querySelector(".txt"), paras[k].querySelector(".spk"));
+        const finished = await Speech.speakEl(paras[k].querySelector(".txt"), paras[k].querySelector(".spk"), true);
         if (!finished) break;
         await new Promise(r => setTimeout(r, 250));
       }
@@ -776,11 +777,11 @@ const TYPES = {
       const p = paras[+b.dataset.para];
       paras.forEach(x => x.classList.remove("reading"));
       p.classList.add("reading");
-      Speech.speakEl(p.querySelector(".txt"), b).then(() => p.classList.remove("reading"));
+      Speech.speakEl(p.querySelector(".txt"), b, true).then(() => p.classList.remove("reading"));
     });
     box.querySelectorAll(".story .w").forEach(w => w.onclick = () => {
       playing = false;
-      Speech.speak(w.textContent.replace(/[“”".,!?]/g, ""), { words: [w] });
+      Speech.speak(w.textContent.replace(/[“”".,!?]/g, ""), { words: [w], manual: true });
       w.classList.add("hl");
     });
     this.showNext("I finished the story ✔");
