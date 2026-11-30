@@ -1,0 +1,489 @@
+{
+  "id": "g5-t1-english",
+  "grade": 5,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 5",
+  "subtitle": "Revision Booklet",
+  "sections": [
+    {
+      "id": "read",
+      "title": "My Little Free Library",
+      "icon": "📚",
+      "parts": [
+        {
+          "id": "lib-read",
+          "title": "My Little Free Library, by Noah",
+          "instruction": "Read the text carefully. Tap the speaker to listen.",
+          "type": "story",
+          "genre": "Read the text carefully. Then answer the questions.",
+          "think": "Think: How does one small idea change Noah’s building?",
+          "paragraphs": [
+            {"text": "Every afternoon, I passed an old wooden box near the entrance of my apartment building. The box had once been used to store tools, but now it stood empty. One day, I noticed that several children were sitting nearby with nothing to read. I began wondering if the box could become a small library.", "img": "g5_library.jpg"},
+            {"text": "I talked to the building manager about my idea. The manager agreed, but he told me that the box needed to be cleaned and repaired first. I gathered some neighbors, and together we washed the wood, fixed the loose door, and painted a bright sign that said, “Take a Book, Leave a Book.”"},
+            {"text": "The next weekend, I placed some of my own storybooks inside the box. Soon, other families began adding books too. Some children came to borrow books, while others brought their favorite stories to share. I kept a small notebook to record which books were borrowed and returned."},
+            {"text": "At first, I worried that the library might become messy or that people might take books without returning them. However, the opposite happened. People began taking care of the books and reminding one another to return them. The little library slowly became a favorite place for the children in my building."},
+            {"text": "One rainy afternoon, I found that water had entered the box through a small crack in the roof. I felt worried, but I did not give up. I called the neighbors, and they helped me cover the roof and move the library to a drier place. Afterward, I smiled when I saw the children choosing books again."},
+            {"text": "By the end of the month, the little library had become much more than a wooden box. It had brought my neighbors together and encouraged children to read. I learned that even a small idea can make a big difference when people work together. I believe every building should have a little library, because sharing books is the easiest way to make neighbors feel like a family."}
+          ]
+        },
+        {
+          "id": "genre-pov",
+          "title": "Genre and Point of View",
+          "remember": {"title": "Autobiography and Point of View", "lines": ["An autobiography is a person’s life story written by that person, in the first person: I, me, my, we. It shares the writer’s own thoughts and feelings.", "A biography is a person’s life story written by someone else, in the third person: he, she, his, her, and the name.", "First person: the narrator is inside the story. Third person: the narrator is outside the story."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What is the genre of the passage?", "options": ["Biography, because someone else tells Noah’s life story.", "Autobiography, because Noah tells his own experience using I, me, and my, and shares his own thoughts and feelings.", "Informational text, because it gives facts about libraries."], "answer": 1, "hint": "Who is telling the story? Look for I worried and I believe."},
+            {"q": "From which point of view is the text narrated?", "options": ["First person: Noah is inside the story and uses I, my, me, and we.", "Third person: the narrator is outside the story and uses he and she."], "answer": 0, "hint": "Look at the pronouns the narrator uses."}
+          ]
+        },
+        {
+          "id": "character",
+          "title": "Character Traits and Change",
+          "remember": {"title": "Character Traits and Character Change", "lines": ["Look at what a character says, does, and thinks. Choose a precise trait word, not nice or good, then give the detail that proves it.", "Compare how a character feels or acts at the beginning with the end, and explain what caused the change. Useful words: At first, However, By the end."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What does Noah’s decision to repair the box with his neighbors suggest about his character?", "options": ["He is lazy, because he waited for others to do the work.", "He is responsible and cooperative: he does not give up when the box needs work, and he asks his neighbors to help.", "He is shy, because he did not talk to anyone."], "answer": 1, "hint": "What did Noah do when the box needed repairs?"},
+            {"q": "How does Noah’s attitude change from the beginning to the end?", "options": ["At first he is happy, but by the end he is angry.", "At first he worries that the library will be messy or books won’t be returned. By the end he is happy and proud, because people care for the books.", "His attitude does not change."], "answer": 1, "hint": "Compare paragraph 4 with paragraph 6."},
+            {"q": "Which adjective describes Noah, with the best evidence?", "options": ["determined: when water entered the box, he did not give up and moved the library with his neighbors.", "careless: he left the books in the rain.", "angry: he shouted at the children."], "answer": 0, "hint": "Read paragraph 5."}
+          ]
+        },
+        {
+          "id": "purpose",
+          "title": "Author’s Purpose and Perspective",
+          "remember": {"title": "Purpose and Perspective", "lines": ["Purpose is why the author writes: to inform, to persuade, to entertain, or to share an experience.", "Perspective is what the author thinks or feels about the topic. Look for opinion words such as I believe, should, best, easiest."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What is the author’s main purpose in writing this text?", "options": ["To share an experience: Noah tells how his idea became a little library.", "To give facts about the history of libraries.", "To teach readers how to fix a roof."], "answer": 0, "hint": "Noah is telling what happened to him."},
+            {"q": "Which sentence shows the author’s perspective on little libraries?", "options": ["The box had once been used to store tools.", "I kept a small notebook to record which books were borrowed and returned.", "I believe every building should have a little library, because sharing books is the easiest way to make neighbors feel like a family."], "answer": 2, "hint": "Look for opinion words: I believe, should, easiest."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "think",
+      "title": "Think and Write",
+      "icon": "✍️",
+      "parts": [
+        {
+          "id": "third-person",
+          "title": "Rewrite in the Third Person",
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which shows the first two sentences of paragraph 2 rewritten in the third person, as in a biography of Noah?", "options": ["I talked to the building manager about my idea. The manager agreed.", "Noah talked to the building manager about his idea. The manager agreed, but he told Noah that the box needed to be cleaned and repaired first.", "You talked to the building manager about your idea."], "answer": 1, "hint": "Third person uses the name and he, his."}
+          ]
+        },
+        {
+          "id": "think-write",
+          "title": "Explain Your Thinking",
+          "instruction": "Write complete sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "How does Noah’s attitude change from the beginning to the end of the text? Use At first, However, and By the end.", "minWords": 20, "lines": 5, "model": "At first, Noah worries that the library will become messy or that people will not return the books. However, people take care of the books and remind one another to return them. By the end, he is happy and proud, and he learns that a small idea can make a big difference."},
+            {"prompt": "Why do you think Noah told this story in the first person? Give one advantage and one disadvantage of the first person.", "minWords": 20, "lines": 5, "model": "One advantage is that we know Noah’s own thoughts and feelings, so the story feels real and personal. One disadvantage is that we see only Noah’s point of view, and we do not know what the neighbors or the manager think."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "title": "Details and Context Clues",
+      "icon": "🔎",
+      "parts": [
+        {
+          "id": "find-details",
+          "title": "Finding Details in the Text",
+          "remember": {"title": "Finding Details in the Text", "lines": ["Find the paragraph that talks about the idea.", "Copy the key words correctly and make the sentence complete."]},
+          "instruction": "Complete the sentence with information from the text.",
+          "type": "mcq",
+          "items": [
+            {"q": "Noah thought the empty box could become ___", "options": ["a small library.", "a tool box again.", "a bench."], "answer": 0, "hint": "Paragraph 1."},
+            {"q": "The neighbors helped Noah ___", "options": ["buy new books.", "wash the wood, fix the loose door, and paint a bright sign.", "build a new building."], "answer": 1, "hint": "Paragraph 2."},
+            {"q": "Noah kept a notebook to ___", "options": ["write stories.", "draw pictures of the box.", "record which books were borrowed and returned."], "answer": 2, "hint": "Paragraph 3."},
+            {"q": "Noah felt worried when ___", "options": ["water entered the box through a small crack in the roof.", "the children read books.", "the manager agreed."], "answer": 0, "hint": "Paragraph 5."},
+            {"q": "By the end of the month, the little library ___", "options": ["was closed.", "had brought his neighbors together and encouraged children to read.", "was moved to the school."], "answer": 1, "hint": "Paragraph 6."}
+          ]
+        },
+        {
+          "id": "context-words",
+          "title": "Context Clues",
+          "remember": {"title": "Context Clues", "lines": ["Context clues are words near an unknown word that help you find its meaning.", "Definition: that is, which means. Synonym: a word with the same meaning. Antonym: but, unlike, however. Example: such as, like.", "Read the paragraph, find a word that fits the meaning, and check that it makes sense."]},
+          "instruction": "Which word from the text has this meaning?",
+          "type": "mcq",
+          "items": [
+            {"q": "Paragraph 2: fixed something that was damaged.", "options": ["gathered", "repaired", "painted"], "answer": 1, "hint": "The box needed to be cleaned and ..."},
+            {"q": "Paragraph 3: to take something for a short time and return it later.", "options": ["borrow", "share", "record"], "answer": 0, "hint": "Some children came to ... books."},
+            {"q": "Paragraph 5: more dry; less wet.", "options": ["rainy", "smaller", "drier"], "answer": 2, "hint": "They moved the library to a ... place."},
+            {"q": "Paragraph 5: feeling concerned or nervous about something.", "options": ["worried", "smiled", "called"], "answer": 0, "hint": "I felt ..., but I did not give up."},
+            {"q": "Paragraph 6: caused or helped something to happen.", "options": ["learned", "encouraged", "believe"], "answer": 1, "hint": "It ... children to read."}
+          ]
+        },
+        {
+          "id": "new-words",
+          "title": "Use the Words in Sentences",
+          "remember": {"title": "Using a New Word in a Sentence", "lines": ["Your sentence must show the meaning of the word. Add details that explain it.", "Weak: I like the library. Strong: The library lets children borrow books for free."]},
+          "instruction": "Write a sentence that shows the meaning of the word.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a sentence with the word borrow.", "minWords": 6, "model": "Can I borrow your pencil? I will give it back after class."},
+            {"prompt": "Write a sentence with the word repair.", "minWords": 6, "model": "My father used a hammer and nails to repair the broken chair."},
+            {"prompt": "Write a sentence with the word difference.", "minWords": 6, "model": "Planting one tree in our school yard made a big difference on hot days."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Unit 4 Words",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "vocab-a",
+          "title": "Complete the Sentences",
+          "remember": {"title": "Learning New Words", "lines": ["Learn each word with its part of speech and meaning.", "A noun comes after a, the, my, or great. A verb comes after a subject. An adjective describes a noun."]},
+          "instruction": "Tap the word that fits. Two words will not be used.",
+          "type": "fill",
+          "bank": ["secluded", "lurked", "decipher", "crouch", "contempt", "determination", "astonished", "dismay"],
+          "items": [
+            {"text": "The cabin was so ___ that we did not see another house for miles.", "answer": "secluded", "hint": "Kept apart from other people."},
+            {"text": "The note was so smudged that Lina could not ___ it.", "answer": "decipher", "hint": "To work out writing that is hard to read."},
+            {"text": "We had to ___ low to pass under the branches.", "answer": "crouch", "hint": "Bend your knees close to the ground."},
+            {"text": "With great ___, Rami practiced every day until he could swim across the pool.", "answer": "determination", "hint": "Refusing to give up."},
+            {"text": "The huge, glowing jellyfish ___ the children at the aquarium.", "answer": "astonished", "hint": "Surprised someone very much."},
+            {"text": "To my ___, it started to rain just as our picnic began.", "answer": "dismay", "hint": "A sudden feeling of worry and disappointment."}
+          ]
+        },
+        {
+          "id": "vocab-b",
+          "title": "Match Each Word to Its Meaning",
+          "instruction": "Choose the meaning.",
+          "type": "mcq",
+          "items": [
+            {"q": "rustle", "options": ["a soft, dry sound", "hated", "weakly", "shouted with joy"], "answer": 0, "hint": "Like leaves or paper moving."},
+            {"q": "despised", "options": ["stillness; not moving", "hated", "mocked; showed no respect", "frowned angrily"], "answer": 1, "hint": "A very strong dislike."},
+            {"q": "immobility", "options": ["weakly", "a soft, dry sound", "stillness; not moving", "gifts offered to get what you want"], "answer": 2, "hint": "Not able to move."},
+            {"q": "sneered", "options": ["mocked; showed no respect", "hated", "too curious about private things", "shouted with joy"], "answer": 0, "hint": "Smiled in a way that showed no respect."},
+            {"q": "bribes", "options": ["frowned angrily", "gifts offered to get what you want", "a soft, dry sound", "weakly"], "answer": 1, "hint": "Money or gifts to get someone to do something."},
+            {"q": "feebly", "options": ["stillness; not moving", "hated", "weakly", "mocked; showed no respect"], "answer": 2, "hint": "Without strength."},
+            {"q": "prying", "options": ["too curious about private things", "gifts offered to get what you want", "frowned angrily", "a soft, dry sound"], "answer": 0, "hint": "Trying too hard to find out private things."},
+            {"q": "scowled", "options": ["shouted with joy", "weakly", "hated", "frowned angrily"], "answer": 3, "hint": "Frowned in an angry way."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns",
+      "title": "Nouns",
+      "icon": "🏷️",
+      "parts": [
+        {
+          "id": "concrete-abstract",
+          "title": "Concrete and Abstract Nouns",
+          "remember": {"title": "Concrete and Abstract Nouns", "lines": ["A concrete noun names something you can see, hear, touch, smell, or taste: book, library, teacher.", "An abstract noun names an idea, a feeling, or a quality that you cannot touch: kindness, courage, friendship.", "Test: Can I touch it? Yes, concrete. No, abstract."]},
+          "instruction": "Tap a noun, then tap Concrete or Abstract.",
+          "type": "sort",
+          "bins": ["Concrete", "Abstract"],
+          "goodSay": "{w} is {bin}.",
+          "badSay": "Is {w} {bin}? Can you touch it? Try again!",
+          "items": [
+            {"w": "kindness", "bin": "Abstract"}, {"w": "library", "bin": "Concrete"}, {"w": "courage", "bin": "Abstract"}, {"w": "book", "bin": "Concrete"},
+            {"w": "friendship", "bin": "Abstract"}, {"w": "teacher", "bin": "Concrete"}, {"w": "excitement", "bin": "Abstract"}, {"w": "building", "bin": "Concrete"},
+            {"w": "honesty", "bin": "Abstract"}, {"w": "shelf", "bin": "Concrete"}, {"w": "happiness", "bin": "Abstract"}, {"w": "notebook", "bin": "Concrete"},
+            {"w": "fear", "bin": "Abstract"}, {"w": "playground", "bin": "Concrete"}
+          ]
+        },
+        {
+          "id": "abstract-sentences",
+          "title": "Use Abstract Nouns",
+          "instruction": "Write one sentence that uses all three abstract nouns: honesty, happiness, and fear.",
+          "type": "write",
+          "items": [
+            {"prompt": "Use honesty, happiness, and fear in meaningful sentences.", "hint": "You can write one sentence for each word.", "minWords": 12, "lines": 4, "model": "Honesty means always telling the truth.\nHer face was full of happiness when she won.\nThe little boy hid under the bed because of his fear of thunder."}
+          ]
+        },
+        {
+          "id": "build-abstract",
+          "title": "Build Abstract Nouns",
+          "remember": {"title": "Endings for Abstract Nouns", "lines": ["ness: kindness. ship: friendship. ment: excitement.", "ty or y: honesty. dom: freedom. ery: bravery."]},
+          "instruction": "Choose the abstract noun formed from the word in brackets.",
+          "type": "mcq",
+          "items": [
+            {"q": "The firefighter was praised for his ___. (brave)", "options": ["braveness", "bravery", "braveship"], "answer": 1, "hint": "Use the ending ery."},
+            {"q": "Thank you for your ___. (kind)", "options": ["kindness", "kindment", "kindery"], "answer": 0, "hint": "Use the ending ness."},
+            {"q": "Their ___ grew stronger every year. (friend)", "options": ["friendness", "friendment", "friendship"], "answer": 2, "hint": "Use the ending ship."},
+            {"q": "The children could not hide their ___. (excite)", "options": ["excitement", "excitedom", "exciteness"], "answer": 0, "hint": "Use the ending ment."},
+            {"q": "Telling the truth shows ___. (honest)", "options": ["honestness", "honesty", "honestdom"], "answer": 1, "hint": "Use the ending y."},
+            {"q": "The birds flew away and enjoyed their ___. (free)", "options": ["freeness", "freement", "freedom"], "answer": 2, "hint": "Use the ending dom."}
+          ]
+        },
+        {
+          "id": "collective",
+          "title": "Collective Nouns",
+          "remember": {"title": "Collective Nouns", "lines": ["A collective noun names a group of people, animals, or things as one unit.", "a flock of birds or sheep. a herd of cows. a team of players. a class of students. a pack of wolves. a swarm of bees.", "a pride of lions. a school of fish. a bunch of grapes or flowers. a crowd of people. a fleet of ships.", "A collective noun is one group, so it usually takes a singular verb: The team is ready."]},
+          "instruction": "Tap the correct word.",
+          "type": "inline",
+          "items": [
+            {"text": "A {flock*|pack|fleet} of sheep grazed on the hill.", "hint": "Birds and sheep come in a flock."},
+            {"text": "We saw a {swarm*|pride|bunch} of bees near the flowers.", "hint": "Bees come in a swarm."},
+            {"text": "A {school*|herd|crowd} of fish swam past the boat.", "hint": "Fish swim in a school."},
+            {"text": "The {team*|class|fleet} of players ran onto the field.", "hint": "Players are on a team."},
+            {"text": "A {pack|bunch|pride*} of lions rested under a tree.", "hint": "Lions live in a pride."},
+            {"text": "a {bunch*|fleet|herd} of grapes", "hint": "Grapes and flowers come in a bunch."},
+            {"text": "a {crowd|fleet*|pack} of ships", "hint": "Ships sail in a fleet."},
+            {"text": "a {herd*|class|bunch} of cows", "hint": "Cows move in a herd."},
+            {"text": "a {pack|crowd*|fleet} of people", "hint": "Many people together are a crowd."},
+            {"text": "a {class*|herd|pack} of students", "hint": "Students learn in a class."},
+            {"text": "The class {is*|are} going on a trip.", "hint": "One group takes a singular verb."},
+            {"text": "A flock of birds {was*|were} flying south.", "hint": "One flock: singular."},
+            {"text": "The crowd {cheer|cheers*} loudly.", "hint": "One crowd: singular."}
+          ]
+        },
+        {
+          "id": "plural-choose",
+          "title": "Plural Nouns",
+          "remember": {"title": "Plural Nouns", "lines": ["Most nouns add s: book, books. Nouns ending in s, x, ch, sh add es: box, boxes.", "Consonant plus y: change y to ies: baby, babies. Some f or fe nouns change to ves: leaf, leaves.", "Irregular plurals change: man, men. child, children. mouse, mice. tooth, teeth. foot, feet.", "The verb helps: is or has means one. Are or have means more than one."]},
+          "instruction": "Tap the correct noun.",
+          "type": "inline",
+          "items": [
+            {"text": "The {boy|boys*} are playing outside.", "hint": "Are means more than one."},
+            {"text": "Three {mouse|mice*} ran across the floor.", "hint": "Three means more than one. Mouse is irregular."},
+            {"text": "My {friend*|friends} has a new bicycle.", "hint": "Has means one."},
+            {"text": "The {leaf|leaves*} are falling from the trees.", "hint": "Are means more than one."},
+            {"text": "Two {woman|women*} are talking.", "hint": "Two means more than one. Woman is irregular."}
+          ]
+        },
+        {
+          "id": "plural-write",
+          "title": "Write the Plural",
+          "instruction": "Choose the plural.",
+          "type": "mcq",
+          "items": [
+            {"q": "box", "options": ["boxs", "boxes", "boxies"], "answer": 1, "hint": "Box ends in x."},
+            {"q": "baby", "options": ["babys", "babyes", "babies"], "answer": 2, "hint": "Consonant plus y."},
+            {"q": "child", "options": ["children", "childs", "childes"], "answer": 0, "hint": "It is irregular."},
+            {"q": "tooth", "options": ["tooths", "teeth", "toothes"], "answer": 1, "hint": "It is irregular."},
+            {"q": "knife", "options": ["knifes", "knives", "knifies"], "answer": 1, "hint": "fe changes to ves."},
+            {"q": "man", "options": ["mans", "manes", "men"], "answer": 2, "hint": "It is irregular."},
+            {"q": "bus", "options": ["buses", "buss", "busies"], "answer": 0, "hint": "Bus ends in s."},
+            {"q": "foot", "options": ["foots", "feet", "footes"], "answer": 1, "hint": "It is irregular."}
+          ]
+        },
+        {
+          "id": "plural-fix",
+          "title": "Fix the Noun Error",
+          "instruction": "Choose the correct sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Five mans helped repair the roof.", "options": ["Five man helped repair the roof.", "Five men helped repair the roof.", "Five mens helped repair the roof."], "answer": 1, "hint": "Man is irregular."},
+            {"q": "The babys are sleeping in their room.", "options": ["The babies are sleeping in their room.", "The babyes are sleeping in their room.", "The baby are sleeping in their room."], "answer": 0, "hint": "Consonant plus y."},
+            {"q": "My sister bought three new dress.", "options": ["My sister bought three new dresss.", "My sister bought three new dresses.", "My sister bought three new dressies."], "answer": 1, "hint": "Dress ends in s."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Main and Helping Verbs",
+      "icon": "🏃",
+      "parts": [
+        {
+          "id": "helping-tap",
+          "title": "Find the Helping Verb",
+          "remember": {"title": "Main and Helping Verbs", "lines": ["The main verb shows the action: reading, written, visit.", "A helping verb comes before the main verb: am, is, are, was, were, has, have, had, will.", "Use is, was, has with one. Use are, were, have with more than one and with you. Use am with I."]},
+          "instruction": "Tap the helping verb.",
+          "type": "tapWords",
+          "word": "helping verb",
+          "hint": "The helping verb comes before the main verb.",
+          "items": [
+            {"text": "Noah was repairing the box.", "targets": ["was"]},
+            {"text": "The children are reading quietly.", "targets": ["are"]},
+            {"text": "They have returned the books.", "targets": ["have"]},
+            {"text": "We will visit the library tomorrow.", "targets": ["will"]}
+          ]
+        },
+        {
+          "id": "main-tap",
+          "title": "Find the Main Verb",
+          "instruction": "Tap the main verb.",
+          "type": "tapWords",
+          "word": "main verb",
+          "hint": "The main verb shows the action.",
+          "items": [
+            {"text": "Noah was repairing the box.", "targets": ["repairing"]},
+            {"text": "The children are reading quietly.", "targets": ["reading"]},
+            {"text": "They have returned the books.", "targets": ["returned"]},
+            {"text": "We will visit the library tomorrow.", "targets": ["visit"]}
+          ]
+        },
+        {
+          "id": "add-helping",
+          "title": "Add a Helping Verb",
+          "instruction": "Choose a helping verb.",
+          "type": "mcq",
+          "items": [
+            {"q": "The students ___ reading.", "options": ["am", "is", "are", "was", "were"], "answer": 2, "accept": [2, 4], "hint": "Students: more than one."},
+            {"q": "I ___ carrying the books.", "options": ["am", "is", "are", "was", "were"], "answer": 0, "accept": [0, 3], "hint": "Use am or was with I."},
+            {"q": "She ___ helping her friend.", "options": ["am", "is", "are", "was", "were"], "answer": 1, "accept": [1, 3], "hint": "She: one."},
+            {"q": "We ___ waiting for the teacher.", "options": ["am", "is", "are", "was", "were"], "answer": 2, "accept": [2, 4], "hint": "We: more than one."}
+          ]
+        },
+        {
+          "id": "choose-helping",
+          "title": "Choose the Correct Helping Verb",
+          "instruction": "Tap the correct helping verb.",
+          "type": "inline",
+          "items": [
+            {"text": "He {has*|have} written a story.", "hint": "He: one."},
+            {"text": "They {is|are*} going to the library.", "hint": "They: more than one."},
+            {"text": "She {has*|have} been there before.", "hint": "She: one."},
+            {"text": "We {has|have*} finished our work.", "hint": "We: more than one."}
+          ]
+        },
+        {
+          "id": "helping-main",
+          "title": "Helping Verb and Main Verb",
+          "instruction": "Choose the helping verb and the main verb.",
+          "type": "mcq",
+          "items": [
+            {"q": "The neighbors are cleaning the box.", "options": ["helping: are, main: cleaning", "helping: cleaning, main: are", "helping: neighbors, main: cleaning"], "answer": 0, "hint": "The helping verb comes first."},
+            {"q": "Noah has painted a bright sign.", "options": ["helping: painted, main: has", "helping: has, main: painted", "helping: Noah, main: painted"], "answer": 1, "hint": "The helping verb comes first."},
+            {"q": "The children were choosing books.", "options": ["helping: were, main: choosing", "helping: children, main: were", "helping: choosing, main: were"], "answer": 0, "hint": "The helping verb comes first."},
+            {"q": "We will return the books on Monday.", "options": ["helping: return, main: will", "helping: We, main: return", "helping: will, main: return"], "answer": 2, "hint": "The helping verb comes first."}
+          ]
+        },
+        {
+          "id": "helping-write",
+          "title": "Write Your Own",
+          "instruction": "Write a sentence with a helping verb and a main verb.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a sentence with a helping verb and a main verb. Then write which one is the helping verb.", "minWords": 6, "model": "My brother is playing football. The helping verb is is."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Adjectives and Comparatives",
+      "icon": "🎨",
+      "parts": [
+        {
+          "id": "adj-one",
+          "title": "Find the Adjective",
+          "remember": {"title": "Adjectives", "lines": ["An adjective describes a noun. It tells what kind, how many, or which one.", "It usually comes before the noun, or after is, was, looks, or feels: The box was empty."]},
+          "instruction": "Tap the adjective.",
+          "type": "tapWords",
+          "word": "adjective",
+          "hint": "Which word describes the noun?",
+          "items": [
+            {"text": "The small puppy slept on the rug.", "targets": ["small"]},
+            {"text": "Sarah wore a beautiful dress.", "targets": ["beautiful"]},
+            {"text": "We ate a delicious pizza.", "targets": ["delicious"]},
+            {"text": "The tall boy reached the shelf.", "targets": ["tall"]},
+            {"text": "The old house stood near the river.", "targets": ["old"]}
+          ]
+        },
+        {
+          "id": "adj-all",
+          "title": "Find All the Adjectives",
+          "instruction": "Tap all the adjectives.",
+          "type": "tapWords",
+          "word": "adjective",
+          "hint": "Some sentences have three adjectives. Numbers can be adjectives too.",
+          "items": [
+            {"text": "The old wooden box stood near the door.", "targets": ["old", "wooden"]},
+            {"text": "Noah painted a bright, colorful sign.", "targets": ["bright", "colorful"]},
+            {"text": "Three happy children read funny stories.", "targets": ["Three", "happy", "funny"]},
+            {"text": "The library was small but useful.", "targets": ["small", "useful"]}
+          ]
+        },
+        {
+          "id": "adj-write",
+          "title": "Write with Adjectives",
+          "instruction": "Write one sentence about a soccer match. Use two adjectives.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write one sentence about a soccer match. Use two adjectives. Then write the two adjectives.", "minWords": 8, "model": "The excited fans cheered for the fast striker. Adjectives: excited, fast."}
+          ]
+        },
+        {
+          "id": "comparative",
+          "title": "Comparative Adjectives",
+          "remember": {"title": "Comparative Adjectives", "lines": ["Use a comparative adjective plus than to compare two things.", "Short words add er: fast, faster. Consonant plus y: heavy, heavier.", "Short vowel plus one consonant: double it: big, bigger.", "Long words use more: more interesting. Irregular: good, better. Bad, worse."]},
+          "instruction": "Choose the comparative form.",
+          "type": "mcq",
+          "items": [
+            {"q": "A cheetah is ___ than a horse. (fast)", "options": ["faster", "more fast", "fastest"], "answer": 0, "hint": "Short word: add er."},
+            {"q": "My bag is ___ than yours. (heavy)", "options": ["heavyer", "heavier", "more heavy"], "answer": 1, "hint": "Change y to ier."},
+            {"q": "This book is ___ than that one. (interesting)", "options": ["interestinger", "more interesting", "interestier"], "answer": 1, "hint": "Long word: use more."},
+            {"q": "Today is ___ than yesterday. (cold)", "options": ["colder", "more cold", "coldder"], "answer": 0, "hint": "Short word: add er."},
+            {"q": "An elephant is ___ than a horse. (big)", "options": ["biger", "bigger", "more big"], "answer": 1, "hint": "Short vowel plus one consonant: double it."},
+            {"q": "This puzzle is ___ than the last one. (easy)", "options": ["easier", "easyer", "more easy"], "answer": 0, "hint": "Change y to ier."},
+            {"q": "The red flowers are ___ than the yellow ones. (beautiful)", "options": ["beautifuller", "more beautiful", "beautifulier"], "answer": 1, "hint": "Long word: use more."},
+            {"q": "My new bike is ___ than my old one. (good)", "options": ["gooder", "more good", "better"], "answer": 2, "hint": "Good is irregular."},
+            {"q": "The weather today is ___ than yesterday. (bad)", "options": ["worse", "badder", "more bad"], "answer": 0, "hint": "Bad is irregular."}
+          ]
+        },
+        {
+          "id": "comparative-form",
+          "title": "Circle the Correct Form",
+          "instruction": "Tap the correct form.",
+          "type": "inline",
+          "items": [
+            {"text": "My library is {more small|smaller*} than the school library.", "hint": "Small is a short word."},
+            {"text": "This story is {more exciting*|excitinger} than that one.", "hint": "Exciting is a long word."},
+            {"text": "Sara is {more tall|taller*} than her brother.", "hint": "Tall is a short word."}
+          ]
+        },
+        {
+          "id": "comparative-write",
+          "title": "Write a Comparison",
+          "instruction": "Write a sentence that compares two things. Use a comparative adjective and than.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a sentence that compares two things. Use a comparative adjective and than.", "minWords": 6, "model": "My cat is smaller than my neighbor’s dog."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Narrative Paragraph",
+      "icon": "⚽",
+      "parts": [
+        {
+          "id": "plan",
+          "title": "Plan Your Paragraph",
+          "remember": {"title": "A Narrative Paragraph", "lines": ["A narrative paragraph tells a story in time order. When the story happened to you, write in the first person: I, me, we.", "Beginning: where, when, and who. Middle: what happened, the most exciting moment, and how you felt. Ending: how it ended and what you learned or felt.", "Use vivid verbs and adjectives, sensory details, feelings, and time-order words such as suddenly, moments later, finally, and afterward."]},
+          "instruction": "Write about an exciting soccer match that you played in or watched. Write notes, not full sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Beginning: where and when did the match take place? Who were you playing with or watching with?", "minWords": 6, "model": "School field, last Friday afternoon, my class team against Grade 6."},
+            {"prompt": "Middle: what happened? Describe the goal, and how you felt when your team was losing or winning.", "minWords": 10, "model": "Losing 1 to 0, nervous. Last minute: Omar dribbled past two players, shot, ball hit the net. Crowd roared, I jumped."},
+            {"prompt": "Ending: how did the match end? What did you learn or feel?", "minWords": 6, "model": "Draw 1 to 1. Proud. Never give up until the final whistle."}
+          ]
+        },
+        {
+          "id": "paragraph",
+          "title": "Write Your Paragraph",
+          "instruction": "Use your plan and the time-order words.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a title on the first line. Then write your narrative paragraph about an exciting soccer match.", "hint": "Use time-order words: suddenly, moments later, finally, afterward.", "minWords": 70, "lines": 14}
+          ]
+        },
+        {
+          "id": "check",
+          "title": "Check Your Paragraph",
+          "instruction": "Tick each box when it is true for your paragraph.",
+          "type": "paragraph",
+          "checklist": ["My paragraph tells about one exciting soccer match.", "I wrote in the first person: I, me, we.", "My beginning tells where, when, and who.", "My events are in order, with time-order words.", "I described the exciting goal with vivid verbs and adjectives.", "I used sensory details: what I saw, heard, and felt.", "I showed my feelings when my team was losing or winning.", "My ending tells how the match ended and what I learned or felt.", "I gave my paragraph a title.", "Every sentence starts with a capital letter and ends with the correct punctuation."]
+        }
+      ]
+    }
+  ]
+}
