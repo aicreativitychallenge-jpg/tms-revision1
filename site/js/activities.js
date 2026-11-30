@@ -244,11 +244,27 @@ class SectionRunner {
     });
   }
 
+  saveWrite(slot, text) {
+    if (!slot || !text) return;
+    if (slot === "facts") this.writing.facts.push(text);
+    else this.writing[slot] = text;
+  }
+
   destroy() { Speech.stop(); Feedback.hide(); this.clearNextBar(); }
 }
 
 /* Types that show one item per screen */
-const PER_ITEM = new Set(["pickPicture", "mcq", "inline", "fill", "tapWords", "nounKind", "nounVerb", "builder", "frame"]);
+const PER_ITEM = new Set(["pickPicture", "picSelect", "mcq", "inline", "fill", "tapWords", "nounKind", "nounVerb", "builder", "frame"]);
+
+/* What to say after a tapWords item (must match tools/make-audio.py) */
+function tapSay(targets, label, any) {
+  if (any || targets.length === 1) {
+    const t = any ? targets.join(" ") : targets[0];
+    return { good: `${t} is the ${label}.`, reveal: `The ${label} is: ${t}` };
+  }
+  const list = targets.join(" and ");
+  return { good: `${list} are the ${label}s.`, reveal: `The ${label}s are: ${list}` };
+}
 
 /* Turn plain text into tappable word buttons */
 function tapWordsHTML(text) {
@@ -298,6 +314,35 @@ const TYPES = {
     });
   },
 
+  /* Tap all the pictures that match (e.g. words with the sh sound) */
+  picSelect(box, part, it, idx) {
+    const ctl = this.item(`${part.id}#${idx}`, { hint: it.hint || part.hint });
+    box.innerHTML = `<div class="say-line q">${U.spk(it.q)}<span class="txt">${U.esc(it.q)}</span></div>
+      <div class="pics">${it.choices.map(c => `<button type="button" class="pic" data-w="${U.esc(c.word)}"><img src="${U.img(c.img)}" alt="picture"></button>`).join("")}</div>
+      <p class="muted center" style="margin-top:12px">Tap ${it.answers.length} pictures.</p>`;
+    Speech.speak(it.q);
+    const pics = [...box.querySelectorAll(".pic")];
+    const sel = new Set();
+    pics.forEach(b => b.onclick = () => {
+      if (ctl.done) return;
+      const w = b.dataset.w;
+      Speech.speak(w);
+      if (sel.has(w)) { sel.delete(w); b.classList.remove("seen"); return; }
+      sel.add(w); b.classList.add("seen"); Sfx.tap();
+      if (sel.size === it.answers.length) {
+        const ok = it.answers.every(a => sel.has(a));
+        pics.forEach(p => sel.has(p.dataset.w) && p.classList.add(it.answers.includes(p.dataset.w) ? "good" : "bad"));
+        const res = ctl.check(ok, {
+          goodSay: "The answers are: " + it.answers.join(", "),
+          reveal: () => pics.forEach(p => it.answers.includes(p.dataset.w) && p.classList.add("reveal")),
+          revealText: "The answers are: " + it.answers.join(", "),
+          answer: [...sel].join(" | ")
+        });
+        if (res === "retry") setTimeout(() => { sel.clear(); pics.forEach(p => p.classList.remove("seen", "good", "bad")); }, 1100);
+      }
+    });
+  },
+
   /* Multiple choice: single, multi ("answers" + "need") or open (any answer) */
   mcq(box, part, it, idx) {
     const ctl = this.item(`${part.id}#${idx}`, { hint: it.hint });
@@ -314,6 +359,7 @@ const TYPES = {
     const opts = [...box.querySelectorAll(".opt")];
     const sel = new Set();
     const fill = o => it.q.includes("___") ? it.q.replace("___", o) : o;
+    const sentence = o => it.sentence ? it.sentence.replace("___", o) : fill(o);   // text saved into the child's paragraph
 
     opts.forEach(o => {
       const act = e => {
@@ -324,21 +370,22 @@ const TYPES = {
         if (it.open) {
           o.classList.add("good");
           const ans = fill(it.options[i]);
-          if (part.write === "closing") this.writing.closing = it.options[i];
+          this.saveWrite(it.write || part.write, sentence(it.options[i]));
           Speech.speak(ans);
           setTimeout(() => ctl.open(ans), 300);
           return;
         }
         if (!multi) {
-          const ok = i === it.answer;
+          const ok = it.accept ? it.accept.includes(i) : i === it.answer;
           o.classList.add(ok ? "good" : "bad");
           if (!ok) setTimeout(() => o.classList.remove("bad"), 900);
-          ctl.check(ok, {
-            goodSay: it.q.includes("___") ? fill(it.options[it.answer]) : "",
+          const res1 = ctl.check(ok, {
+            goodSay: it.q.includes("___") ? fill(it.options[ok ? i : it.answer]) : "",
             reveal: () => opts[it.answer].classList.add("reveal"),
             revealText: "The answer is: " + it.options[it.answer],
             answer: it.options[i]
           });
+          if (res1 === "correct" || res1 === "reveal") this.saveWrite(it.write || part.write, sentence(it.options[ok ? i : it.answer]));
           return;
         }
         // multi-select
@@ -370,9 +417,10 @@ const TYPES = {
     const words = choices.map(c => c.replace("*", ""));
     const [before, after] = it.text.split(m[0]);
     const full = before + correct + after;
-    box.innerHTML = `
-      <div class="say-line">${U.spk(it.text)}<div class="txt sentence">${U.esc(before)}<span class="choice-inline">${words.map(w => `<button type="button" data-w="${U.esc(w)}">${U.esc(w)}</button>`).join("")}</span>${U.esc(after)}</div></div>`;
-    Speech.speak(it.text);
+    const sayQ = it.say || it.text;
+    box.innerHTML = `${it.img ? `<img class="q-img" src="${U.img(it.img)}" alt="">` : ""}
+      <div class="say-line">${U.spk(sayQ)}<div class="txt sentence">${U.esc(before)}<span class="choice-inline">${words.map(w => `<button type="button" data-w="${U.esc(w)}">${U.esc(w)}</button>`).join("")}</span>${U.esc(after)}</div></div>`;
+    Speech.speak(sayQ);
     const btns = [...box.querySelectorAll(".choice-inline button")];
     btns.forEach(b => b.onclick = () => {
       if (ctl.done) return;
@@ -419,17 +467,22 @@ const TYPES = {
     const ctl = this.item(`${part.id}#${idx}`, { hint: it.hint || part.hint });
     box.innerHTML = `<div class="say-line">${U.spk(it.text)}<div class="txt sentence">${tapWordsHTML(it.text)}</div></div>`;
     Speech.speak(it.text);
+    const label = part.word || "action word";
     const targets = it.targets.map(U.norm);
+    const need = it.any ? 1 : targets.length;          // "any": tapping one word of a name is enough
+    const what = tapSay(it.targets, label, it.any);
+    const found = new Set();
     const btns = [...box.querySelectorAll(".tapw")];
     btns.forEach(b => b.onclick = () => {
-      if (ctl.done) return;
+      if (ctl.done || found.has(b.dataset.w)) return;
       const ok = targets.includes(b.dataset.w);
       b.classList.add(ok ? "good" : "bad");
       if (!ok) setTimeout(() => b.classList.remove("bad"), 900);
+      if (ok) { found.add(b.dataset.w); if (found.size < need) { Sfx.tap(); return; } }
       ctl.check(ok, {
-        goodSay: `${it.targets[0]} is the action word.`,
+        goodSay: what.good,
         reveal: () => btns.filter(x => targets.includes(x.dataset.w)).forEach(x => x.classList.add("reveal")),
-        revealText: `The action word is: ${it.targets[0]}`,
+        revealText: what.reveal,
         answer: b.textContent
       });
     });
@@ -549,10 +602,7 @@ const TYPES = {
       });
     };
     const sentence = () => placed.map(k => tiles[k].t).join(" ");
-    const saveWriting = s => {
-      if (part.write === "opening") this.writing.opening = s;
-      if (part.write === "facts") this.writing.facts.push(s);
-    };
+    const saveWriting = s => this.saveWrite(part.write, s);
     const startNouns = () => {
       phase = "nouns";
       line.classList.remove("bad");
@@ -694,7 +744,10 @@ const TYPES = {
     const placed = {};
     const tries = {};
     let selected = null;
-    box.innerHTML = `<div class="bank"></div><div class="bins">${part.bins.map(b => `
+    const f = (tpl, w, b) => tpl.replace("{w}", w).replace("{bin}", b);
+    const goodT = part.goodSay || "{w} is a {bin}.", badT = part.badSay || "Is {w} a {bin}? Try again!";
+    const low = b => part.keepCase ? b : b.toLowerCase();
+    box.innerHTML = `${part.img ? `<img class="q-img" src="${U.img(part.img)}" alt="">` : ""}<div class="bank"></div><div class="bins">${part.bins.map(b => `
       <div role="button" tabindex="0" class="bin" data-b="${U.esc(b)}"><h4>${U.esc(b)} ${U.spk(b, "sm")}</h4><div class="in"></div></div>`).join("")}</div>`;
     const bank = box.querySelector(".bank");
     const binEls = [...box.querySelectorAll(".bin")];
@@ -718,17 +771,17 @@ const TYPES = {
         placed[w.w] = w.bin;
         this.record(`${part.id}#${w.w}`, tries[w.w] === 1, { tries: tries[w.w] });
         Sfx.good();
-        Feedback.show("good", `${w.w}: ${w.bin}`, { say: `${w.w} is a ${w.bin.toLowerCase()}.` });
+        Feedback.show("good", `${w.w}: ${w.bin}`, { say: f(goodT, w.w, low(w.bin)) });
       } else if (tries[w.w] === 1) {
         Sfx.bad();
         b.classList.add("flash-bad"); setTimeout(() => b.classList.remove("flash-bad"), 500);
-        Feedback.show("bad", `Is ${w.w} a ${b.dataset.b.toLowerCase()}? Try again!`);
+        Feedback.show("bad", f(badT, w.w, low(b.dataset.b)));
         return;
       } else {
         placed[w.w] = w.bin;
         this.record(`${part.id}#${w.w}`, false, { tries: tries[w.w] });
         Sfx.bad();
-        Feedback.show("info", `${w.w} is a ${w.bin.toLowerCase()}.`, { emoji: "👀" });
+        Feedback.show("info", f(goodT, w.w, low(w.bin)), { emoji: "👀" });
       }
       selected = null;
       draw();

@@ -71,6 +71,7 @@ def booklet_texts(b):
                     for o in it["options"]: add(o, fill(o))
                     if "answer" in it:
                         add("The answer is: " + it["options"][it["answer"]])
+                        for a in it.get("accept", []): add(fill(it["options"][a]))
                     if "answers" in it:
                         add("The answers are: " + " — ".join(it["options"][a] for a in it["answers"]))
             elif t == "inline":
@@ -78,15 +79,24 @@ def booklet_texts(b):
                     m = re.search(r"\{([^}]*)\}", it["text"])
                     correct = [c for c in m.group(1).split("|") if c.endswith("*")][0][:-1]
                     before, after = it["text"].split(m.group(0))
-                    add(it["text"], it.get("hint"), before + correct + after)
+                    add(it.get("say") or it["text"], it.get("hint"), before + correct + after)
             elif t == "fill":
                 for it in items:
                     before, after = it["text"].split("___")
                     add(it["text"], it.get("hint"), before + it["answer"] + after)
             elif t == "tapWords":
+                label = p.get("word", "action word")
                 for it in items:
-                    w = it["targets"][0]
-                    add(it["text"], it.get("hint"), f"{w} is the action word.", f"The action word is: {w}")
+                    tg = it["targets"]
+                    if it.get("any") or len(tg) == 1:
+                        w = " ".join(tg) if it.get("any") else tg[0]
+                        add(it["text"], it.get("hint"), f"{w} is the {label}.", f"The {label} is: {w}")
+                    else:
+                        lst = " and ".join(tg)
+                        add(it["text"], it.get("hint"), f"{lst} are the {label}s.", f"The {label}s are: {lst}")
+            elif t == "picSelect":
+                for it in items:
+                    add(it["q"], it.get("hint"), "The answers are: " + ", ".join(it["answers"]), *[c["word"] for c in it["choices"]])
             elif t == "nounKind":
                 for it in items:
                     n, k = it["noun"], it["kind"]
@@ -111,10 +121,13 @@ def booklet_texts(b):
                 add(*items)
                 add(" ".join(f"{p['labels'][i]}, {c}" for i, c in enumerate(items)))
             elif t == "sort":
+                gT = p.get("goodSay", "{w} is a {bin}."); bT = p.get("badSay", "Is {w} a {bin}? Try again!")
+                low = (lambda x: x) if p.get("keepCase") else (lambda x: x.lower())
+                f = lambda tpl, w, b: tpl.replace("{w}", w).replace("{bin}", b)
                 for it in items:
-                    add(it["w"], f"{it['w']} is a {it['bin'].lower()}.")
+                    add(it["w"], f(gT, it["w"], low(it["bin"])))
                     for bn in p["bins"]:
-                        if bn != it["bin"]: add(f"Is {it['w']} a {bn.lower()}? Try again!")
+                        if bn != it["bin"]: add(f(bT, it["w"], low(bn)))
                 add(*p["bins"])
             elif t == "story":
                 add("Genre study. " + p["genre"], "Before you read. " + p["think"])
@@ -129,18 +142,29 @@ def booklet_texts(b):
                 for o in p["options"]: add(f"You chose the {o['label']}.")
             elif t == "paragraph":
                 add(*p["checklist"])
-    # the finished paragraphs (opening + 3 facts + closing) for each animal and closing choice
-    by_id = {p["id"]: p for s in b["sections"] for p in s["parts"]}
-    path_part = next((p for p in by_id.values() if p["type"] == "choosePath"), None)
-    if path_part:
-        open_p = next(p for p in by_id.values() if p.get("write") == "opening")
-        fact_p = next(p for p in by_id.values() if p.get("write") == "facts")
-        close_p = next(p for p in by_id.values() if p.get("write") == "closing")
-        for o in path_part["options"]:
-            op = [i["answer"] for i in open_p["items"] if i.get("path") == o["id"]]
-            fa = [i["answer"] for i in fact_p["items"] if i.get("path") == o["id"]]
-            for cl in close_p["items"][0]["options"]:
-                add(" ".join(op + fa + [cl]))
+    # the finished paragraphs: every combination of the sentences a child can build
+    parts = [p for sec in b["sections"] for p in sec["parts"]]
+    path_part = next((p for p in parts if p["type"] == "choosePath"), None)
+    paths = [o["id"] for o in path_part["options"]] if path_part else [None]
+    order = {"opening": 0, "facts": 1, "closing": 2}
+    for path in paths:
+        slots = {"opening": [], "facts": [], "closing": []}
+        for p in parts:
+            for it in p.get("items", []):
+                if not isinstance(it, dict): continue
+                slot = it.get("write") or p.get("write")
+                if not slot or (it.get("path") and it.get("path") != path): continue
+                if p["type"] == "builder": alts = [it["answer"]]
+                elif p["type"] == "mcq":
+                    tpl = it.get("sentence") or it["q"]
+                    fill = lambda o, q=tpl: q.replace("___", o) if "___" in q else o
+                    if it.get("open"): alts = [fill(o) for o in it["options"]]
+                    else: alts = [fill(it["options"][i]) for i in (it.get("accept") or [it["answer"]])]
+                else: continue
+                slots[slot].append(alts)
+        seq = slots["opening"] + slots["facts"] + slots["closing"]
+        if seq:
+            for combo in itertools.product(*seq): add(" ".join(combo))
     return T
 
 def build_list(texts):

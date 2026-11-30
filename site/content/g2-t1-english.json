@@ -1,0 +1,434 @@
+{
+  "id": "g2-t1-english",
+  "grade": 2,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Quest Level B",
+  "subtitle": "Units 1–6",
+  "sections": [
+    {
+      "id": "story",
+      "title": "Read the Story",
+      "icon": "📖",
+      "parts": [
+        {
+          "id": "story-read",
+          "title": "Where Is Cotton?",
+          "instruction": "Listen to the story. Tap any word to hear it.",
+          "type": "story",
+          "genre": "This is a story. It has characters, a setting, a problem, and a solution.",
+          "think": "Think: Where could a little bunny hide?",
+          "paragraphs": [
+            {"text": "Lily’s new bunny Cotton was lost. Lily looked everywhere for her. She looked all over the kitchen. She looked behind the sofa. She even looked in her school bag. She couldn’t find her bunny.", "img": "g2_story.jpg"},
+            {"text": "Lily’s mother said, “Don’t worry. I’m sure that Cotton is having a nap in a warm place.”"},
+            {"text": "Lily was worried. She thought that Cotton might be hopping in the garden with Coco, the neighbor’s bunny."},
+            {"text": "Lily went outside. She called for Cotton and peeked through the fence, but there was no answer."},
+            {"text": "When Lily came back inside, she felt cold. She went to put on her rain boots. That’s when she saw a fluffy tail coming out of one boot."},
+            {"text": "Cotton the bunny was napping inside her boot."}
+          ]
+        },
+        {
+          "id": "details",
+          "title": "Find the Details",
+          "instruction": "Look back at the story. Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Name two places where Lily looked for Cotton. Tap two.", "options": ["the kitchen", "the bathtub", "behind the sofa", "the car"], "answers": [0, 2], "need": 2, "hint": "Read the first part of the story again."},
+            {"q": "What is the name of the neighbor’s bunny?", "options": ["Cotton", "Coco", "Lily"], "answer": 1, "hint": "Lily thought Cotton was hopping in the garden with ..."},
+            {"q": "How did Lily feel when she came back inside? What did she do?", "options": ["She felt cold. She went to put on her rain boots.", "She felt hot. She took off her coat.", "She felt sleepy. She went to bed."], "answer": 0, "hint": "Read the part where Lily came back inside."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Story Skills",
+      "icon": "💡",
+      "parts": [
+        {
+          "id": "elements",
+          "title": "Story Elements",
+          "remember": {"title": "Story Elements", "lines": ["Every story has characters: who is in the story.", "A setting: where and when it happens.", "A problem: what goes wrong.", "And a solution: how the problem is solved."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What is the title of the story?", "options": ["Lily’s New Boots", "Where Is Cotton?", "Coco’s Garden"], "answer": 1, "hint": "The title is at the top of the story."},
+            {"q": "Who are the characters in the story?", "options": ["Lily, Dad, and a puppy", "Lily, Lily’s mother, and Cotton", "Coco and the neighbor"], "answer": 1, "hint": "Who talks and who is lost?"},
+            {"q": "Where does the story happen?", "options": ["At school", "At the park", "At Lily’s house"], "answer": 2, "hint": "Think about the kitchen, the sofa, and the garden."},
+            {"q": "What is Lily’s problem?", "options": ["Her new bunny Cotton was lost.", "Her rain boots were wet.", "Coco ran away."], "answer": 0, "hint": "What goes wrong at the start?"},
+            {"q": "How is the problem solved?", "options": ["Mother bought a new bunny.", "Coco brought Cotton home.", "Lily found Cotton napping inside her rain boot."], "answer": 2, "hint": "Read the last sentence of the story."}
+          ]
+        },
+        {
+          "id": "predict",
+          "title": "Check the Predictions",
+          "remember": {"title": "Prediction", "lines": ["A prediction is a smart guess about what will happen.", "Good readers use clues from the story to predict.", "Then they read on to check if they were right."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Lily thought that Cotton might be hopping in the garden with Coco. Was she right?", "options": ["Yes. Cotton was playing with Coco in the garden.", "No. Cotton was not in the garden. She was napping in Lily’s boot."], "answer": 1, "hint": "Where did Lily find Cotton?"},
+            {"q": "Mother said, “I’m sure that Cotton is having a nap in a warm place.” Was she right? Which sentence proves it?", "options": ["Lily went outside.", "She looked behind the sofa.", "Cotton the bunny was napping inside her boot."], "answer": 2, "hint": "Find the sentence that says Cotton was napping."}
+          ]
+        },
+        {
+          "id": "purpose",
+          "title": "Author’s Purpose",
+          "remember": {"title": "Author’s Purpose", "lines": ["The author’s purpose is the reason an author writes.", "To entertain: tell a story we enjoy.", "To inform: give facts.", "To persuade: make us think or do something."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Why did the author write this story?", "options": ["to give us facts about how to care for bunnies", "to tell an interesting story we can enjoy", "to make us buy a pet bunny"], "answer": 1, "hint": "Is it a made-up story or a list of facts?"},
+            {"q": "How do you know?", "options": ["It is a made-up story about a lost bunny.", "It tells us how to feed bunnies.", "It asks us to buy a bunny."], "answer": 0, "hint": "The story does not give facts or ask us to do something."}
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "Put the Events in Order",
+          "remember": {"title": "Sequence of Events", "lines": ["The sequence is the order in which things happen.", "Use First, Next, Then, Last to tell the order."]},
+          "instruction": "Tap the events in the order they happen.",
+          "type": "order",
+          "labels": ["First", "Next", "Then", "Last"],
+          "items": [
+            "Cotton was lost.",
+            "Lily looked in the kitchen and behind the sofa.",
+            "Lily went outside and called for Cotton.",
+            "Lily found Cotton napping in her boot."
+          ],
+          "hint": "What happens at the very start? What happens at the very end?"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "Compare and Contrast",
+      "icon": "🐰",
+      "parts": [
+        {
+          "id": "venn-learn",
+          "title": "Same and Different",
+          "remember": {"title": "Compare and Contrast", "lines": ["To compare is to tell how things are the same.", "To contrast is to tell how they are different.", "We use both for the same, and but for different."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which word do we use to tell how things are the same?", "options": ["both", "but"], "answer": 0, "hint": "Both bunnies have long ears."},
+            {"q": "Which word do we use to tell how things are different?", "options": ["both", "but"], "answer": 1, "hint": "Cotton is small, but Coco is big."}
+          ]
+        },
+        {
+          "id": "venn",
+          "title": "Look at Cotton and Coco",
+          "instruction": "Look at the picture. Tap a word, then tap where it belongs: Cotton, Coco, or Both.",
+          "type": "sort",
+          "img": "g2_bunnies.jpg",
+          "bins": ["Cotton", "Coco", "Both"],
+          "keepCase": true,
+          "goodSay": "{w}: {bin}.",
+          "badSay": "Look again. Is it {bin}? Try again!",
+          "items": [
+            {"w": "small", "bin": "Cotton"},
+            {"w": "big", "bin": "Coco"},
+            {"w": "white fur", "bin": "Cotton"},
+            {"w": "brown fur", "bin": "Coco"},
+            {"w": "pink ribbon", "bin": "Cotton"},
+            {"w": "yellow ribbon", "bin": "Coco"},
+            {"w": "green eyes", "bin": "Both"},
+            {"w": "long ears", "bin": "Both"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Kinds of Sentences",
+      "icon": "❓",
+      "parts": [
+        {
+          "id": "endmark",
+          "title": "Put the Correct End Mark",
+          "remember": {"title": "Kinds of Sentences", "lines": ["A statement tells something. It ends with a period.", "A question asks something. It ends with a question mark.", "A command tells someone to do something. It ends with a period or an exclamation mark.", "An exclamation shows a strong feeling. It ends with an exclamation mark.", "Every sentence begins with a capital letter."]},
+          "instruction": "Choose the end mark.",
+          "type": "mcq",
+          "items": [
+            {"q": "Where is my bag ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 1, "hint": "Is it asking something?"},
+            {"q": "I like pizza ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "hint": "Is it telling something?"},
+            {"q": "Did you finish your homework ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 1, "hint": "Is it asking something?"},
+            {"q": "The cake is on the table ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "hint": "Is it telling something?"},
+            {"q": "What a beautiful rainbow ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 2, "hint": "Does it show a strong feeling?"},
+            {"q": "Omar, please close the door ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "accept": [0, 2], "hint": "It tells someone to do something."},
+            {"q": "Wow, you won the race ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 2, "hint": "Does it show a strong feeling?"},
+            {"q": "Watch out for the car ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 2, "hint": "It is a strong command. Danger!"}
+          ]
+        },
+        {
+          "id": "begin-end",
+          "title": "Begin and End Correctly",
+          "instruction": "Which sentence is written correctly?",
+          "type": "mcq",
+          "items": [
+            {"q": "my cat is on the bed", "options": ["my cat is on the bed.", "My cat is on the bed.", "My cat is on the bed?"], "answer": 1, "hint": "Begin with a capital letter. It is telling something."},
+            {"q": "do you like my drawing", "options": ["Do you like my drawing?", "Do you like my drawing.", "do you like my drawing?"], "answer": 0, "hint": "It is asking something."},
+            {"q": "wow, what a big fish", "options": ["Wow, what a big fish.", "wow, what a big fish!", "Wow, what a big fish!"], "answer": 2, "hint": "It shows a strong feeling, and it needs a capital letter."},
+            {"q": "please open the window", "options": ["Please open the window.", "please open the window.", "Please open the window?"], "answer": 0, "accept": [0], "hint": "It is a command. Begin with a capital letter."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns",
+      "title": "Nouns and Proper Nouns",
+      "icon": "🏷️",
+      "parts": [
+        {
+          "id": "noun-c",
+          "title": "Find the Noun",
+          "remember": {"title": "Nouns", "lines": ["A noun is a word that names a person, an animal, a place, or a thing.", "Person: boy. Animal: bunny. Place: garden. Thing: boot."]},
+          "instruction": "Tap the noun in each sentence.",
+          "type": "tapWords",
+          "word": "noun",
+          "hint": "A noun names a person, an animal, a place, or a thing.",
+          "items": [
+            {"text": "Three cats slept.", "targets": ["cats"]},
+            {"text": "A bird sang.", "targets": ["bird"]},
+            {"text": "The soup was hot.", "targets": ["soup"]},
+            {"text": "The door opened.", "targets": ["door"]},
+            {"text": "The children played.", "targets": ["children"]},
+            {"text": "That cake was sweet.", "targets": ["cake"]}
+          ]
+        },
+        {
+          "id": "noun-d",
+          "title": "Find Two Nouns",
+          "instruction": "Tap the two nouns in each sentence.",
+          "type": "tapWords",
+          "word": "noun",
+          "hint": "There are two nouns. Find both.",
+          "items": [
+            {"text": "The cat is on the roof.", "targets": ["cat", "roof"]},
+            {"text": "The boy kicks a ball.", "targets": ["boy", "ball"]}
+          ]
+        },
+        {
+          "id": "proper-e",
+          "title": "Write Proper Nouns Correctly",
+          "remember": {"title": "Proper Nouns", "lines": ["A proper noun names a special person, place, day, month, or holiday.", "A proper noun always begins with a capital letter.", "girl: Lily. city: Paris. day: Friday. month: December."]},
+          "instruction": "Which one is written correctly?",
+          "type": "mcq",
+          "items": [
+            {"q": "omar", "options": ["omar", "Omar", "OMar"], "answer": 1, "hint": "A name begins with a capital letter."},
+            {"q": "new year’s day", "options": ["New year’s day", "new Year’s Day", "New Year’s Day"], "answer": 2, "hint": "Every word in a holiday name begins with a capital letter."},
+            {"q": "paris", "options": ["Paris", "paris", "pAris"], "answer": 0, "hint": "A city name begins with a capital letter."},
+            {"q": "lina khalil", "options": ["Lina khalil", "Lina Khalil", "lina Khalil"], "answer": 1, "hint": "First name and last name both begin with a capital letter."},
+            {"q": "december", "options": ["december", "DEcember", "December"], "answer": 2, "hint": "A month begins with a capital letter."},
+            {"q": "lebanon", "options": ["Lebanon", "lebanon", "leBanon"], "answer": 0, "hint": "A country begins with a capital letter."}
+          ]
+        },
+        {
+          "id": "proper-f",
+          "title": "Find the Proper Noun",
+          "instruction": "Tap the proper noun in each sentence.",
+          "type": "tapWords",
+          "word": "proper noun",
+          "hint": "Look for the word that begins with a capital letter in the middle of the sentence.",
+          "items": [
+            {"text": "We swim every Friday.", "targets": ["Friday"]},
+            {"text": "April is my favorite month.", "targets": ["April"]},
+            {"text": "I like Maya so much.", "targets": ["Maya"]},
+            {"text": "He is lucky to be in Spain.", "targets": ["Spain"]},
+            {"text": "Can you meet me at City Park?", "targets": ["City", "Park"], "any": true},
+            {"text": "We eat pizza every Saturday.", "targets": ["Saturday"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "Singular and Plural",
+      "icon": "🔢",
+      "parts": [
+        {
+          "id": "plural-g",
+          "title": "Write the Plural",
+          "remember": {"title": "Singular and Plural Nouns", "lines": ["A singular noun names one. A plural noun names more than one.", "Add s to most nouns: pen, pens. Tree, trees.", "Add es to nouns that end in s, x, ch, or sh: bus, buses. Fox, foxes. Bench, benches. Dish, dishes."]},
+          "instruction": "Choose the plural.",
+          "type": "mcq",
+          "items": [
+            {"q": "pen", "options": ["pens", "penes"], "answer": 0, "hint": "Add s to most nouns."},
+            {"q": "dish", "options": ["dishs", "dishes"], "answer": 1, "hint": "Dish ends in sh."},
+            {"q": "bag", "options": ["bages", "bags"], "answer": 1, "hint": "Add s to most nouns."},
+            {"q": "box", "options": ["boxes", "boxs"], "answer": 0, "hint": "Box ends in x."},
+            {"q": "lunch", "options": ["lunchs", "lunches"], "answer": 1, "hint": "Lunch ends in ch."},
+            {"q": "cat", "options": ["cats", "cates"], "answer": 0, "hint": "Add s to most nouns."},
+            {"q": "fox", "options": ["foxs", "foxes"], "answer": 1, "hint": "Fox ends in x."},
+            {"q": "bus", "options": ["buses", "buss"], "answer": 0, "hint": "Bus ends in s."},
+            {"q": "kite", "options": ["kitees", "kites"], "answer": 1, "hint": "Add s to most nouns."},
+            {"q": "dress", "options": ["dresses", "dresss"], "answer": 0, "hint": "Dress ends in s."},
+            {"q": "tree", "options": ["treees", "trees"], "answer": 1, "hint": "Add s to most nouns."},
+            {"q": "bench", "options": ["benches", "benchs"], "answer": 0, "hint": "Bench ends in ch."}
+          ]
+        },
+        {
+          "id": "plural-h",
+          "title": "Change to the Plural",
+          "instruction": "Choose the correct sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Mom washed a dish. (five)", "options": ["Mom washed five dishs.", "Mom washed five dishes.", "Mom washed five dish."], "answer": 1, "hint": "Dish ends in sh."},
+            {"q": "We sat on a bench. (two)", "options": ["We sat on two benches.", "We sat on two benchs.", "We sat on two bench."], "answer": 0, "hint": "Bench ends in ch."},
+            {"q": "Dad found a match. (three)", "options": ["Dad found three match.", "Dad found three matchs.", "Dad found three matches."], "answer": 2, "hint": "Match ends in ch."},
+            {"q": "I need a brush. (two)", "options": ["I need two brushes.", "I need two brushs.", "I need two brush."], "answer": 0, "hint": "Brush ends in sh."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phonics",
+      "title": "Phonics and Spelling",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "sh",
+          "title": "The sh Sound",
+          "remember": {"title": "Digraphs", "lines": ["A digraph is two letters that make one sound.", "sh, as in ship. ch, as in chin. th, as in thumb. wh, as in whale.", "tch comes after a short vowel, as in catch. After a long vowel or a consonant, use ch, as in peach and bench."]},
+          "instruction": "Say the name of each picture.",
+          "type": "picSelect",
+          "items": [
+            {"q": "Tap the pictures that have the sh sound.", "hint": "Listen for sh, like in shoe.", "answers": ["ship", "shell", "fish"], "choices": [
+              {"word": "ship", "img": "g2_ship.jpg"}, {"word": "chick", "img": "g2_chick.jpg"}, {"word": "shell", "img": "g2_shell.jpg"},
+              {"word": "think", "img": "g2_boy.jpg"}, {"word": "fish", "img": "g2_fish.jpg"}, {"word": "chip", "img": "g2_chips.jpg"}]}
+          ]
+        },
+        {
+          "id": "ch",
+          "title": "The ch Sound",
+          "instruction": "Look at the picture. Tap the letters that finish the word.",
+          "type": "inline",
+          "items": [
+            {"img": "g2_chop.jpg", "say": "chop", "text": "{ch*|sh}op", "hint": "Say it: chop."},
+            {"img": "g2_bench.jpg", "say": "bench", "text": "ben{ch*|sh}", "hint": "Say it: bench."},
+            {"img": "g2_lunch.jpg", "say": "lunch", "text": "lun{ch*|sh}", "hint": "Say it: lunch."},
+            {"img": "g2_peach.jpg", "say": "peach", "text": "pea{ch*|sh}", "hint": "Say it: peach."}
+          ]
+        },
+        {
+          "id": "tch",
+          "title": "ch or tch?",
+          "instruction": "Listen to the word. Tap the correct ending.",
+          "type": "inline",
+          "items": [
+            {"say": "catch", "text": "ca{ch|tch*}", "hint": "Catch has a short vowel. Use tch."},
+            {"say": "beach", "text": "bea{ch*|tch}", "hint": "Beach has a long vowel. Use ch."},
+            {"say": "witch", "text": "wi{ch|tch*}", "hint": "Witch has a short vowel. Use tch."},
+            {"say": "patch", "text": "pa{ch|tch*}", "hint": "Patch has a short vowel. Use tch."},
+            {"say": "lunch", "text": "lun{ch*|tch}", "hint": "Lunch has a consonant before ch. Use ch."},
+            {"say": "kitchen", "text": "ki{ch|tch*}en", "hint": "Kitchen has a short vowel. Use tch."}
+          ]
+        },
+        {
+          "id": "th",
+          "title": "The th Sound: Breath or Buzz?",
+          "remember": {"title": "Two th sounds", "lines": ["Put your hand on your throat.", "Breath th has no buzz, like thumb and bath.", "Buzz th has a buzz, like mother and feather."]},
+          "instruction": "Say the word. Breath or buzz?",
+          "type": "mcq",
+          "items": [
+            {"q": "thin", "options": ["breath", "buzz"], "answer": 0, "hint": "Thin is like thumb."},
+            {"q": "teeth", "options": ["breath", "buzz"], "answer": 0, "hint": "Teeth is like bath."},
+            {"q": "this", "options": ["breath", "buzz"], "answer": 1, "hint": "Feel your throat buzz when you say this."},
+            {"q": "path", "options": ["breath", "buzz"], "answer": 0, "hint": "Path is like bath."},
+            {"q": "brother", "options": ["breath", "buzz"], "answer": 1, "hint": "Brother is like mother."},
+            {"q": "father", "options": ["breath", "buzz"], "answer": 1, "hint": "Father is like mother."}
+          ]
+        },
+        {
+          "id": "wh",
+          "title": "Question Words with wh",
+          "instruction": "Tap the question word that fits.",
+          "type": "fill",
+          "bank": ["What", "Where", "When", "Why", "Which"],
+          "items": [
+            {"text": "___ is your name?", "answer": "What", "hint": "You are asking about a thing."},
+            {"text": "___ is Cotton? Is she in the garden?", "answer": "Where", "hint": "You are asking about a place."},
+            {"text": "___ did Lily feel worried? Her bunny was lost.", "answer": "Why", "hint": "You are asking for a reason."},
+            {"text": "___ did you wake up? At seven o’clock.", "answer": "When", "hint": "You are asking about a time."},
+            {"text": "___ ribbon is pink, Cotton’s or Coco’s?", "answer": "Which", "hint": "You are choosing between two."}
+          ]
+        },
+        {
+          "id": "sight",
+          "title": "Sight Words",
+          "remember": {"title": "Sight Words", "lines": ["Some words do not follow the sound rules.", "We learn them by heart: much, such, rich, which."]},
+          "instruction": "Tap the word that fits.",
+          "type": "fill",
+          "bank": ["much", "such", "rich", "Which"],
+          "items": [
+            {"text": "Thank you very ___ for the gift!", "answer": "much", "hint": "Thank you very ..."},
+            {"text": "It is ___ a sunny day!", "answer": "such", "hint": "It is so sunny!"},
+            {"text": "The king has lots of gold. He is very ___.", "answer": "rich", "hint": "He has lots of money."},
+            {"text": "___ bunny is yours, the white one or the brown one?", "answer": "Which", "hint": "You are choosing between two."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "I Can Write",
+      "icon": "✏️",
+      "parts": [
+        {
+          "id": "unscramble",
+          "title": "Unscramble the Sentences",
+          "instruction": "Tap the words in order. Begin with a capital letter and end with a period.",
+          "type": "builder",
+          "items": [
+            {"answer": "Pablo kicked the ball.", "tiles": ["Pablo", "kicked", "the", "ball."]},
+            {"answer": "Pepper ran in the garden.", "tiles": ["Pepper", "ran", "in", "the", "garden."]},
+            {"answer": "Nana told us a story.", "tiles": ["Nana", "told", "us", "a", "story."]},
+            {"answer": "Emilio and Richard play football.", "tiles": ["Emilio", "and", "Richard", "play", "football."]}
+          ]
+        },
+        {
+          "id": "titles",
+          "title": "Choose a Title",
+          "instruction": "Look at the picture. Choose the best title.",
+          "type": "mcq",
+          "items": [
+            {"img": "g2_flower.jpg", "q": "What is a good title for this picture?", "options": ["Flying a Kite", "Watering the Flower", "At the Beach"], "answer": 1, "hint": "What is the girl doing?"},
+            {"img": "g2_kite.jpg", "q": "What is a good title for this picture?", "options": ["Flying a Kite", "Watering the Flower", "Eating Lunch"], "answer": 0, "hint": "What are the boys holding?"}
+          ]
+        },
+        {
+          "id": "match",
+          "title": "Make Complete Sentences",
+          "instruction": "Choose the ending that makes sense.",
+          "type": "mcq",
+          "items": [
+            {"q": "Jean folded ___", "options": ["his tail.", "milk every morning.", "the red map.", "visit the park."], "answer": 2, "hint": "What can you fold?"},
+            {"q": "Zoe and Nana ___", "options": ["his tail.", "milk every morning.", "the red map.", "visit the park."], "answer": 3, "hint": "What do two people do together?"},
+            {"q": "Pepper wagged ___", "options": ["his tail.", "milk every morning.", "the red map.", "visit the park."], "answer": 0, "hint": "Pepper is a dog."},
+            {"q": "Jun drinks ___", "options": ["his tail.", "milk every morning.", "the red map.", "visit the park."], "answer": 1, "hint": "What can you drink?"}
+          ]
+        },
+        {
+          "id": "paragraph-build",
+          "title": "Write About Cotton and Coco",
+          "remember": {"title": "A Compare-and-Contrast Paragraph", "lines": ["It tells how two things are the same and how they are different.", "Use both to tell how they are the same: Both bunnies have long ears.", "Use but to tell how they are different: Cotton is small, but Coco is big."]},
+          "instruction": "Finish each sentence. Use what you know about Cotton and Coco.",
+          "type": "mcq",
+          "items": [
+            {"write": "opening", "q": "Opening: Cotton and Coco are two ___", "sentence": "Cotton and Coco are two ___", "options": ["bunnies.", "cats.", "boots."], "answer": 0, "hint": "What kind of animals are they?"},
+            {"write": "facts", "q": "Same: Both bunnies have ___", "sentence": "Both bunnies have ___", "options": ["green eyes.", "long ears.", "a ribbon."], "open": true},
+            {"write": "facts", "q": "Different: Cotton is ___", "sentence": "Cotton is ___", "options": ["small, but Coco is big.", "big, but Coco is small."], "answer": 0, "hint": "Look at the picture. Which bunny is smaller?"},
+            {"write": "facts", "q": "Different: Cotton has ___", "sentence": "Cotton has ___", "options": ["brown fur, but Coco has white fur.", "white fur, but Coco has brown fur."], "answer": 1, "hint": "Look at the picture. What color is Cotton?"},
+            {"write": "closing", "q": "Closing: Cotton and Coco are different, but they are both ___", "sentence": "Cotton and Coco are different, but they are both ___", "options": ["cute.", "bunnies.", "friends."], "open": true}
+          ]
+        },
+        {
+          "id": "my-paragraph",
+          "title": "My Paragraph",
+          "instruction": "Listen to your paragraph. Then check your work.",
+          "type": "paragraph",
+          "checklist": ["I wrote an opening sentence.", "I used both to tell how they are the same.", "I used but to tell how they are different.", "I wrote a closing sentence.", "I began each sentence with a capital letter.", "I ended each sentence with a period."]
+        }
+      ]
+    }
+  ]
+}

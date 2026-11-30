@@ -1,13 +1,58 @@
 {
   "grades": [
-    { "grade": 1, "booklets": [ { "id": "g1-t1-english", "subject": "English", "term": "Term I", "title": "English Quest Level A", "file": "content/g1-t1-english.json", "icon": "📘" } ] },
-    { "grade": 2, "booklets": [] },
-    { "grade": 3, "booklets": [] },
-    { "grade": 4, "booklets": [] },
-    { "grade": 5, "booklets": [] },
-    { "grade": 6, "booklets": [] },
-    { "grade": 7, "booklets": [] },
-    { "grade": 8, "booklets": [] },
-    { "grade": 9, "booklets": [] }
+    {
+      "grade": 1,
+      "booklets": [
+        {
+          "id": "g1-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Quest Level A",
+          "file": "content/g1-t1-english.json",
+          "icon": "📘"
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "booklets": [
+        {
+          "id": "g2-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Quest Level B",
+          "file": "content/g2-t1-english.json",
+          "icon": "📗"
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "booklets": []
+    },
+    {
+      "grade": 4,
+      "booklets": []
+    },
+    {
+      "grade": 5,
+      "booklets": []
+    },
+    {
+      "grade": 6,
+      "booklets": []
+    },
+    {
+      "grade": 7,
+      "booklets": []
+    },
+    {
+      "grade": 8,
+      "booklets": []
+    },
+    {
+      "grade": 9,
+      "booklets": []
+    }
   ]
 }
