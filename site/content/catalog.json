@@ -80,7 +80,16 @@
     },
     {
       "grade": 7,
-      "booklets": []
+      "booklets": [
+        {
+          "id": "g7-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Language Grade 7",
+          "file": "content/g7-t1-english.json",
+          "icon": "📕"
+        }
+      ]
     },
     {
       "grade": 8,

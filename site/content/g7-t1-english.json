@@ -1,0 +1,391 @@
+{
+  "id": "g7-t1-english",
+  "grade": 7,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 7",
+  "subtitle": "Revision Booklet",
+  "sections": [
+    {
+      "id": "read",
+      "title": "The Photograph That Told Half the Story",
+      "icon": "📷",
+      "parts": [
+        {
+          "id": "photo-read",
+          "title": "The Photograph That Told Half the Story",
+          "instruction": "Read the unseen narrative carefully. Return to its numbered paragraphs when supporting your answers.",
+          "type": "story",
+          "genre": "Unseen reading: cause and effect, fact and opinion, drawing conclusions.",
+          "think": "Think: What does the photograph show, and what does it leave out?",
+          "paragraphs": [
+            {"text": "[1] The Grade 7 invention fair had one rule: the teams had to demonstrate their projects live. By noon, the hall was crowded with families and teachers, and the final presentations were underway. At the back of the stage, a small projector displayed each team’s diagrams. Amal had spent three weeks designing hers. When the picture disappeared halfway through her explanation, she stopped speaking. For several seconds, the only sound was the hum of the ceiling fans.", "img": "g7_fair.jpg"},
+            {"text": "[2] Someone near the door shouted that Tarek had switched the projector off. He had been seen beside the power strip moments earlier. The claim spread quickly, especially after a photograph appeared in the class group chat. In it, Tarek’s hand rested on the switch. Above the image was a caption: “Caught him ruining Amal’s chance.” By the time Amal left the stage, three classmates had already forwarded it."},
+            {"text": "[3] Tarek and Amal had argued the day before about which invention deserved first place. “Your project only looks impressive,” he had told her. Amal had replied that he was jealous. Now, looking at the photograph, she felt angry enough to believe the caption. Yet she remembered something else: just before the screen went dark, Tarek had moved toward the stage as if he wanted to say something. She could not remember whether he had spoken."},
+            {"text": "[4] The fair coordinator, Ms. Haddad, asked everyone to stop forwarding the picture until she understood what had happened. “The photograph shows a hand on a switch,” she said. “It does not show why the switch was touched.” Karim, who had taken the photograph, protested. “Pictures don’t lie.” Ms. Haddad answered, “They show what is inside the frame. They cannot show everything outside it.”"},
+            {"text": "[5] In the equipment room, the technician found that the extension cord had become unusually hot. One socket was darkened, and the sharp smell of melted plastic lingered nearby. He explained that disconnecting the power might have prevented a dangerous electrical fault. Still, he could not say exactly when the damage began. The coordinator examined the equipment log: at 11:52, someone had written “hot plug near stage, check urgently,” but the note had no name. The photograph was taken at 12:06."},
+            {"text": "[6] Tarek said he had noticed the smell while waiting for his own turn. He had tried to find an adult, but the coordinator was speaking with a judge. “I should have called out,” he admitted. “Instead, I pulled the switch. I knew her presentation would stop.” He would not say whether he had written the note in the equipment log. When Amal asked why he had not told her afterward, he stared at the floor. “I thought no one would believe me,” he said."},
+            {"text": "[7] The coordinator allowed Amal to repeat her demonstration with a different projector. But the audience had grown smaller, and she could not reproduce the excitement of her first attempt. Tarek apologized for interrupting without warning. Amal accepted the apology, though she was not ready to call him a friend. Karim deleted his caption and posted the technician’s findings. The original photograph, however, continued to circulate without the correction."},
+            {"text": "[8] As the hall emptied, Amal looked again at the image on her phone. Tarek’s hand was still on the switch; nothing in the photograph itself had changed. What had changed was what she knew about the few seconds before it was taken. She wondered whether she would have believed his explanation if no one had found the damaged socket. Then she put her phone away without deciding."}
+          ]
+        },
+        {
+          "id": "cause-effect",
+          "title": "Understand and Connect Events",
+          "remember": {"title": "Cause and Effect", "lines": ["A cause explains why something happens; an effect is what happens as a result.", "Trace more than one cause when events are complex."]},
+          "instruction": "Work from the passage only.",
+          "type": "write",
+          "items": [
+            {"prompt": "Explain the sequence of events that led to the projector being switched off. Identify TWO causes or contributing circumstances and ONE consequence.", "minWords": 25, "lines": 6, "model": "Tarek noticed a burning smell and a potentially dangerous hot plug, and no adult was available when he looked for help, because the coordinator was speaking with a judge. So he switched off the power. As a consequence, Amal’s live demonstration was interrupted, and Tarek was accused of sabotage."}
+          ]
+        },
+        {
+          "id": "caption-effect",
+          "title": "The Caption",
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "How did Karim’s caption affect the way other students interpreted the photograph?", "options": ["It had no effect; students ignored it.", "Because classmates saw the image together with a judgment of sabotage, several forwarded it as though the photo proved Tarek’s intention.", "It made students believe Tarek was trying to help."], "answer": 1, "hint": "Caught him ruining Amal’s chance. What did classmates do next?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "title": "Fact, Opinion, and Conclusions",
+      "icon": "✔️",
+      "parts": [
+        {
+          "id": "fact-opinion",
+          "title": "Fact and Opinion",
+          "remember": {"title": "Fact and Opinion", "lines": ["A fact can be checked against evidence. An opinion expresses a belief or judgment.", "A claim is not established as fact merely because someone repeats it."]},
+          "instruction": "Is the statement a fact established by the story, or an opinion or unproven claim?",
+          "type": "mcq",
+          "items": [
+            {"q": "The photograph shows Tarek’s hand on the power switch.", "options": ["Fact established by the story: the narrator states it.", "Opinion or unproven claim."], "answer": 0, "hint": "Paragraph 2: In it, Tarek’s hand rested on the switch."},
+            {"q": "Tarek turned off the projector because he wanted Amal to lose.", "options": ["Fact established by the story.", "Opinion or unproven claim: the argument offers a possible motive, but it does not establish why he switched it off."], "answer": 1, "hint": "Does the story prove his motive?"},
+            {"q": "The technician found the damaged socket after the projector was switched off.", "options": ["Fact established by the story: paragraph 5.", "Opinion or unproven claim."], "answer": 0, "hint": "Read paragraph 5."}
+          ]
+        },
+        {
+          "id": "conclusions",
+          "title": "Drawing Conclusions",
+          "remember": {"title": "Drawing Conclusions", "lines": ["Combine clues from different parts of the text with what you know.", "State a reasonable conclusion and identify the evidence that supports it."]},
+          "instruction": "Choose the best conclusion.",
+          "type": "mcq",
+          "items": [
+            {"q": "Why did classmates believe the accusation so quickly?", "options": ["Tarek admitted he wanted Amal to lose.", "The photo seemed to confirm a visible action, and the argument the day before made sabotage seem plausible; the confident caption and fast forwarding reinforced it.", "Ms. Haddad told them Tarek was guilty."], "answer": 1, "hint": "Combine details from paragraphs 2 and 3."},
+            {"q": "What can you conclude about the lasting effect of the photograph?", "options": ["Everyone forgot about it immediately.", "Karim’s correction fixed every misunderstanding.", "The original photo kept circulating after the correction, so the misleading first impression may last even when a correction is available."], "answer": 2, "hint": "Read the last sentence of paragraph 7."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary: Sheets 3 and 4",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "select",
+          "title": "Select Precisely",
+          "remember": {"title": "Vocabulary in Context", "lines": ["Read the entire sentence and check grammar and meaning before choosing.", "A word must fit the situation, not just sound familiar."]},
+          "instruction": "Tap the word that fits. Use each word once.",
+          "type": "fill",
+          "bank": ["scurry", "detention", "voice-over", "dignified", "suppress", "procession", "acknowledge", "trickster"],
+          "items": [
+            {"text": "The documentary used a ___ to explain scenes without showing the narrator.", "answer": "voice-over", "hint": "A voice you hear but do not see."},
+            {"text": "The crowd formed an orderly ___ during the opening ceremony.", "answer": "procession", "hint": "People moving forward in a line."},
+            {"text": "After the bell rang, the children began to ___ toward the shelter.", "answer": "scurry", "hint": "Move quickly with short steps."},
+            {"text": "The lawyer asked the court to ___ a document that should not be presented.", "answer": "suppress", "hint": "Keep something from being shown or used."},
+            {"text": "The suspect remained in ___ until the next hearing.", "answer": "detention", "hint": "Being kept in custody."},
+            {"text": "The speaker remained calm and ___ despite the noisy audience.", "answer": "dignified", "hint": "Calm, serious, and deserving respect."},
+            {"text": "A clever ___ convinced the villagers that an ordinary stone could predict rain.", "answer": "trickster", "hint": "Someone who fools people."},
+            {"text": "The student paused to ___ the visitor with a polite greeting.", "answer": "acknowledge", "hint": "Show that you notice someone."}
+          ]
+        },
+        {
+          "id": "relationships",
+          "title": "Meaning and Relationships",
+          "remember": {"title": "Word Relationships", "lines": ["Use context, word meaning, and relationships such as contrast, synonyms, and multiple meanings."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "An upright pole stands straight. What does upright mean when describing an upright judge?", "options": ["tall", "honest and principled", "standing up"], "answer": 1, "hint": "This is the figurative meaning."},
+            {"q": "Instead of ignoring the visitor, Maya chose to acknowledge her. What is the difference?", "options": ["Acknowledge means to notice or greet someone; ignore means to pay no attention on purpose.", "They mean the same thing.", "Acknowledge means to leave; ignore means to stay."], "answer": 0, "hint": "They are antonyms."},
+            {"q": "Which sentence distinguishes a prosecutor from a defendant?", "options": ["A prosecutor is the accused person; a defendant presents the case.", "A prosecutor represents the case against an accused person; a defendant is the accused person.", "Both words mean judge."], "answer": 1, "hint": "Who is accused?"}
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": "Use the Words",
+          "remember": {"title": "Independent Vocabulary Use", "lines": ["Use the words naturally and accurately in a new context.", "Show their meanings through the sentence rather than copying a definition."]},
+          "instruction": "Write an original sentence.",
+          "type": "write",
+          "items": [
+            {"prompt": "Use testimony and jury correctly in ONE original sentence.", "minWords": 8, "model": "The jury listened carefully to the witness’s testimony before reaching a decision."},
+            {"prompt": "Write a sentence using meaty in its figurative, not food-related, sense.", "minWords": 8, "model": "We had a meaty discussion about what makes evidence convincing."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "title": "Character and Cause-Effect Chains",
+      "icon": "🧠",
+      "parts": [
+        {
+          "id": "traits",
+          "title": "Character Traits with Evidence",
+          "remember": {"title": "Character Traits", "lines": ["Infer lasting qualities from what a character says, thinks, chooses, and does.", "Name the trait and support it with a specific detail."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which pair shows TWO contrasting qualities of Tarek, with evidence?", "options": ["Alert and responsible: he notices a dangerous smell and disconnects the power. Hesitant and poor at communicating: he neither calls out nor clearly explains afterward.", "Cruel and jealous: he wanted Amal to lose. Lazy: he did nothing.", "Funny: he jokes with Amal. Loud: he shouts at the judges."], "answer": 0, "hint": "Look at paragraph 6."},
+            {"q": "How does Amal’s judgment of Tarek develop from paragraph 3 to paragraph 8?", "options": ["She trusts him completely from the start.", "At first she is angry and inclined to believe the accusation; by the end she sees the image is incomplete, and it does not settle her judgment.", "She decides he is guilty at the end."], "answer": 1, "hint": "Compare her anger in paragraph 3 with putting her phone away without deciding."},
+            {"q": "What do Ms. Haddad’s words and actions reveal about her approach to evidence?", "options": ["She is careless and believes rumors.", "She is fair-minded and careful: she stops the sharing, separates what the image shows from the interpretation, consults the technician, and allows a second presentation.", "She is angry at Tarek."], "answer": 1, "hint": "It does not show why the switch was touched."}
+          ]
+        },
+        {
+          "id": "chain",
+          "title": "Cause-and-Effect Chain",
+          "remember": {"title": "Cause-and-Effect Chain", "lines": ["One decision may produce an effect that becomes the cause of another event.", "Follow the chain in order and consider unintended consequences."]},
+          "instruction": "Tap the five steps in order.",
+          "type": "order",
+          "labels": ["Step 1", "Step 2", "Step 3", "Step 4", "Step 5"],
+          "items": [
+            "Tarek notices a possible danger.",
+            "He turns off the projector without warning.",
+            "Karim photographs him and captions it as sabotage.",
+            "Classmates forward the accusation.",
+            "The original photograph keeps circulating even after the correction."
+          ],
+          "hint": "Each step causes the next one."
+        },
+        {
+          "id": "moral",
+          "title": "A Complicated Decision",
+          "instruction": "Answer in complete sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Why is Tarek’s decision to turn off the projector morally complicated? Consider both what he may have prevented and the harm he caused.", "minWords": 25, "lines": 6, "model": "Tarek may have prevented a dangerous electrical fault, so his action could have protected people. However, he did not warn Amal or call out, which cost her a fair presentation and made his action look suspicious. His decision was understandable but imperfect."}
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": "Evidence Check",
+          "remember": {"title": "Textual Evidence", "lines": ["Choose the detail that directly supports the claim.", "A relevant-sounding detail is not necessarily proof."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which detail most directly supports a safety-related reason for turning off the projector?", "options": ["Tarek argued with Amal.", "The socket was darkened and smelled of melted plastic.", "Karim took a photograph.", "The audience was smaller later."], "answer": 1, "hint": "Which detail shows physical danger? The others show resentment, the action, or a later consequence."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "title": "Interpretation and Author’s Craft",
+      "icon": "🎭",
+      "parts": [
+        {
+          "id": "pov-mood",
+          "title": "Point of View and Mood",
+          "remember": {"title": "Point of View and Mood", "lines": ["Point of view identifies who tells the story and what readers can know.", "Mood is the feeling created through setting, details, and word choice."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "From which point of view is the story told, and how does it help readers?", "options": ["First person; we read Tarek’s thoughts.", "Third-person limited, focused mainly on Amal; the narrator does not reveal Tarek’s inner motives, so readers share Amal’s uncertainty.", "Third-person omniscient; we know everything every character thinks."], "answer": 1, "hint": "Whose memories and feelings do we read?"},
+            {"q": "How do the silent projector, the group-chat photo, and the damaged socket change the mood?", "options": ["The mood stays cheerful throughout.", "Shock at the darkness and silence; suspicion and tension from the photo; then concern and complication from the socket. The ending is reflective.", "The mood becomes funny."], "answer": 1, "hint": "Think about the feeling at each moment."},
+            {"q": "Why does the narrator end with Amal putting her phone away without deciding?", "options": ["She is bored.", "She knows the photo shows a real action and the socket was damaged, but she cannot establish every motive, so she stays responsibly uncertain.", "She decides Tarek is guilty."], "answer": 1, "hint": "What does she know, and what remains uncertain?"},
+            {"q": "What is the author’s PRIMARY purpose?", "options": ["To entertain through a fictional conflict and suspense, while making readers think about how framing and incomplete evidence shape judgments.", "To inform readers about how projectors work.", "To persuade readers to stop using group chats."], "answer": 0, "hint": "It is a made-up story with suspense and an unresolved ending."}
+          ]
+        },
+        {
+          "id": "theme-synthesis",
+          "title": "Theme and Synthesis",
+          "remember": {"title": "Inference, Theme, and Synthesis", "lines": ["A theme is an insight about people or life developed across the story. Support it with evidence.", "Synthesis brings details together into one reasoned explanation. Distinguish what is known, what is inferred, and what remains uncertain."]},
+          "instruction": "Write your answer.",
+          "type": "write",
+          "items": [
+            {"prompt": "Develop a theme about evidence and judgment. Support it with ONE early detail and ONE later detail. Avoid reducing the story to never judge anyone.", "minWords": 30, "lines": 6, "model": "A true image can support a false conclusion when context is missing. Early in the story, the caption treats Tarek’s hand on the switch as proof of sabotage. Later, the damaged socket changes the interpretation, even though the photograph itself is unchanged."},
+            {"prompt": "In 3 to 4 sentences, evaluate whether the photograph is false, misleading, or incomplete. Distinguish what it records from what the caption claims.", "minWords": 35, "lines": 7, "model": "The photograph is genuine but incomplete. It records Tarek touching the switch, but not why he did it. Karim’s caption assigns a motive that the image does not establish. The technician’s findings add context, although they do not prove every detail of Tarek’s account."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tenses",
+      "title": "Simple and Progressive Tenses",
+      "icon": "⏱️",
+      "parts": [
+        {
+          "id": "tense-form",
+          "title": "Use the Correct Form",
+          "remember": {"title": "Four Tenses", "lines": ["Simple present: habits and facts: she checks.", "Present progressive: happening now: she is checking.", "Simple past: completed in the past: she checked.", "Past progressive: ongoing at a past time: she was checking."]},
+          "instruction": "Choose the correct form.",
+          "type": "mcq",
+          "items": [
+            {"q": "Every morning, Maya ___ the classroom bulletin board. (check)", "options": ["checks", "is checking", "checked"], "answer": 0, "hint": "Every morning: a habit."},
+            {"q": "Look! The students ___ a model into the hall. (carry)", "options": ["carry", "are carrying", "carried"], "answer": 1, "hint": "Look! It is happening now."},
+            {"q": "Yesterday, the custodian ___ the window seal. (repair)", "options": ["repairs", "was repairing", "repaired"], "answer": 2, "hint": "Yesterday: completed in the past."},
+            {"q": "At seven o’clock last night, we ___ our presentation. (prepare)", "options": ["prepared", "were preparing", "are preparing"], "answer": 1, "hint": "Ongoing at a past time."},
+            {"q": "While Amal ___ for clues, Karim ___ to his friends. (look, speak)", "options": ["looked, spoke", "was looking, was speaking", "is looking, speaks"], "answer": 1, "hint": "Two actions in progress at the same past time."},
+            {"q": "The bell ___ while the class ___ the problem. (ring, discuss)", "options": ["rang, was discussing", "rang, were discussing", "was ringing, discussed"], "answer": 1, "hint": "A short action interrupted an action in progress. The class: were."}
+          ]
+        },
+        {
+          "id": "tense-change",
+          "title": "Negatives and Questions",
+          "remember": {"title": "Negatives and Questions", "lines": ["Use do, does, did plus the base verb for simple tenses.", "Use am, is, are, was, were plus verb ing for progressive tenses.", "For questions, move the auxiliary before the subject."]},
+          "instruction": "Choose the correct sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Make it negative: The judges arrived early.", "options": ["The judges did not arrived early.", "The judges did not arrive early.", "The judges not arrived early."], "answer": 1, "hint": "did not plus the base verb."},
+            {"q": "Make it a question: The students are repairing the bridge.", "options": ["Are the students repairing the bridge?", "Do the students repairing the bridge?", "The students are repairing the bridge?"], "answer": 0, "hint": "Move are before the subject."},
+            {"q": "Make it negative: Tarek usually checks the facts.", "options": ["Tarek does not usually checks the facts.", "Tarek not usually checks the facts.", "Tarek does not usually check the facts."], "answer": 2, "hint": "does not plus the base verb."},
+            {"q": "Make it a question: They were waiting in the hallway at noon.", "options": ["Did they waiting in the hallway at noon?", "Were they waiting in the hallway at noon?", "Was they waiting in the hallway at noon?"], "answer": 1, "hint": "Move were before the subject."}
+          ]
+        },
+        {
+          "id": "tense-edit",
+          "title": "Correct the Tense Error",
+          "remember": {"title": "Tense Editing", "lines": ["Check the time clue first.", "Make the helping verb agree with the subject and keep the required verb form."]},
+          "instruction": "Choose the corrected sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "While I was reading, the lights goes out.", "options": ["While I was reading, the lights went out.", "While I was reading, the lights going out.", "While I reading, the lights goes out."], "answer": 0, "hint": "A past action interrupted the reading."},
+            {"q": "At the moment, the students prepares the posters.", "options": ["At the moment, the students prepared the posters.", "At the moment, the students are preparing the posters.", "At the moment, the students is preparing the posters."], "answer": 1, "hint": "At the moment: present progressive."},
+            {"q": "Last night, the children was watching a movie.", "options": ["Last night, the children were watching a movie.", "Last night, the children are watching a movie.", "Last night, the children was watch a movie."], "answer": 0, "hint": "Children is plural."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns",
+      "title": "Types of Nouns and Irregular Plurals",
+      "icon": "🏷️",
+      "parts": [
+        {
+          "id": "classify",
+          "title": "Classify the Nouns",
+          "remember": {"title": "Types of Nouns", "lines": ["Concrete nouns name things sensed; abstract nouns name ideas or qualities; collective nouns name groups.", "Countable nouns can be counted; noncountable nouns generally cannot.", "One noun may fit several categories."]},
+          "instruction": "Choose all the categories that apply.",
+          "type": "mcq",
+          "items": [
+            {"q": "The committee made a decision. (committee)", "options": ["collective, countable, concrete", "abstract, noncountable", "irregular plural, concrete"], "answer": 0, "hint": "A committee is a group of people."},
+            {"q": "Her honesty impressed the class. (honesty)", "options": ["concrete, countable", "abstract, noncountable", "collective, countable"], "answer": 1, "hint": "Can you touch honesty?"},
+            {"q": "The children waited by the door. (children)", "options": ["collective, noncountable", "abstract, countable", "irregular plural, countable, concrete"], "answer": 2, "hint": "Child, children."},
+            {"q": "The equipment was expensive. (equipment)", "options": ["noncountable, concrete", "countable, abstract", "collective, countable"], "answer": 0, "hint": "You cannot say two equipments."},
+            {"q": "The camera recorded the event. (camera)", "options": ["abstract, noncountable", "countable, concrete", "collective, concrete"], "answer": 1, "hint": "You can see and count cameras."}
+          ]
+        },
+        {
+          "id": "irregular",
+          "title": "Irregular Plurals and Noncountables",
+          "remember": {"title": "Irregular Plurals and Noncountables", "lines": ["Irregular plurals may change form: child, children. Mouse, mice. Or stay the same: deer.", "Noncountable nouns such as information and advice do not normally take s."]},
+          "instruction": "Choose the correct form.",
+          "type": "mcq",
+          "items": [
+            {"q": "Two ___ were carrying the poster. (child)", "options": ["childs", "children", "childrens"], "answer": 1, "hint": "Irregular plural."},
+            {"q": "Three ___ ran across the path. (mouse)", "options": ["mice", "mouses", "mices"], "answer": 0, "hint": "Irregular plural."},
+            {"q": "Several ___ stood beside the forest. (deer)", "options": ["deers", "deeres", "deer"], "answer": 2, "hint": "Same in both forms."},
+            {"q": "We need accurate ___ before deciding. (information)", "options": ["informations", "information", "an information"], "answer": 1, "hint": "Information is noncountable."},
+            {"q": "The hikers’ ___ were sore. (foot)", "options": ["foots", "feets", "feet"], "answer": 2, "hint": "Irregular plural."},
+            {"q": "She gave us useful ___. (advice)", "options": ["advices", "advice", "an advice"], "answer": 1, "hint": "Advice is noncountable."},
+            {"q": "Why is informations usually incorrect in standard English?", "options": ["Because information is noncountable; use some information or pieces of information.", "Because the plural is informationes.", "It is always correct."], "answer": 0, "hint": "Can you count information?"}
+          ]
+        },
+        {
+          "id": "noun-write",
+          "title": "Apply Noun Rules",
+          "instruction": "Write two sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write one sentence with a collective noun and another with an abstract noun.", "minWords": 10, "lines": 3, "model": "The team celebrated the victory.\nHer courage impressed everyone."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essay1",
+      "title": "Cause-and-Effect Essay",
+      "icon": "✍️",
+      "parts": [
+        {
+          "id": "ce-plan",
+          "title": "Plan Your Essay",
+          "remember": {"title": "Cause-and-Effect Essay", "lines": ["Use four paragraphs: an introduction with a two-effect thesis, one body paragraph per effect, and a conclusion.", "Explain how the cause produces each effect and give a specific example.", "Useful transitions: as a result, consequently, therefore, because of this, for example.", "Prompt: Explain TWO effects that judging people by first impressions can have on a student’s life."]},
+          "instruction": "Prompt: Explain TWO effects that judging people by first impressions can have on a student’s life.",
+          "type": "write",
+          "items": [
+            {"prompt": "Thesis statement: name TWO distinct effects.", "minWords": 12, "lines": 3, "model": "Judging people by first impressions can damage friendships before they begin and lead to unfair treatment of classmates."},
+            {"prompt": "Effect 1 and one relevant example.", "minWords": 10, "lines": 3, "model": "Lost friendships: a student assumes a quiet new classmate is unfriendly and never invites her to join the group."},
+            {"prompt": "Effect 2 and one relevant example.", "minWords": 10, "lines": 3, "model": "Unfair treatment: a team leaves a student out of a project because they assume he is lazy."},
+            {"prompt": "Conclusion: restate the thesis in new words and end with a final thought.", "minWords": 10, "lines": 3, "model": "First impressions can cost students real friendships and fairness, so it is worth getting to know people before judging them."}
+          ]
+        },
+        {
+          "id": "ce-body",
+          "title": "Write One Body Paragraph",
+          "instruction": "Write ONE complete body paragraph with a topic sentence, explanation, example, and a clear cause-and-effect connection. Write the full essay in your copybook.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write one body paragraph that develops ONE effect.", "hint": "Use transitions: as a result, consequently, for example.", "minWords": 60, "lines": 10, "model": "First, judging others by first impressions can stop friendships before they start. When students decide too quickly that someone is rude or boring, they avoid that person and never learn who he or she really is. As a result, both students lose the chance of a real friendship. For example, a student may ignore a quiet new classmate, only to discover months later that they share the same hobbies."}
+          ]
+        },
+        {
+          "id": "ce-check",
+          "title": "Self-Check",
+          "instruction": "Tick each box when it is true for your writing.",
+          "type": "paragraph",
+          "checklist": ["My thesis names two distinct effects.", "My paragraph develops one effect only.", "It starts with a clear topic sentence.", "I gave a specific explanation of how the cause leads to the effect.", "I included a relevant example.", "I used accurate transitions."]
+        }
+      ]
+    },
+    {
+      "id": "essay2",
+      "title": "Advantages or Disadvantages Essay",
+      "icon": "📰",
+      "parts": [
+        {
+          "id": "ad-choose",
+          "title": "Choose One Position",
+          "remember": {"title": "Advantages or Disadvantages Essay", "lines": ["Choose one side. Write four paragraphs: an introduction with two controlling ideas, two body paragraphs developing one idea each, and a conclusion.", "Support each idea with an explanation and an example.", "Useful transitions: first, in addition, moreover, for instance, in conclusion."]},
+          "instruction": "Many teenagers now get their news from social media. Choose one prompt.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which prompt will you write about?", "options": ["A. Explain TWO advantages of getting news and information from social media.", "B. Explain TWO disadvantages of getting news and information from social media."], "open": true}
+          ]
+        },
+        {
+          "id": "ad-plan",
+          "title": "Plan Your Essay",
+          "instruction": "Write notes for each part.",
+          "type": "write",
+          "items": [
+            {"prompt": "Thesis statement: your position and TWO distinct advantages or disadvantages.", "minWords": 12, "lines": 3, "model": "B: Social media makes it hard to tell reliable posts from false ones, and it spreads misleading information quickly."},
+            {"prompt": "Idea 1 and one example for this body paragraph.", "minWords": 10, "lines": 3, "model": "Hard to tell what is reliable: an edited photo is shared as real."},
+            {"prompt": "Idea 2 and one example for this body paragraph.", "minWords": 10, "lines": 3, "model": "Spreads quickly: a rumor is forwarded thousands of times before it is corrected."},
+            {"prompt": "Conclusion: restate your position and end with a final thought.", "minWords": 10, "lines": 3, "model": "Social media can mislead readers quickly, so we should always check the source before we believe or share a story."}
+          ]
+        },
+        {
+          "id": "ad-body",
+          "title": "Write One Body Paragraph",
+          "instruction": "Write ONE developed body paragraph with a controlling idea, explanation, and example. Write the full essay in your copybook.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write one body paragraph. Remember: one side only.", "hint": "Use transitions: first, in addition, moreover, for instance.", "minWords": 60, "lines": 10, "model": "First, social media makes it difficult to tell reliable information from false information. Anyone can post, and a dramatic picture or headline can look convincing even when it is misleading. As a result, readers may believe and share a story before checking its source. For example, a photo taken out of context can spread across a school group chat in minutes, as in the unseen passage."}
+          ]
+        },
+        {
+          "id": "ad-check",
+          "title": "Final Exam Check",
+          "instruction": "Tick each box when it is true for your essay.",
+          "type": "paragraph",
+          "checklist": ["four paragraphs", "a clear thesis", "two distinct ideas", "evidence and examples", "transitions", "language accuracy"]
+        }
+      ]
+    }
+  ]
+}
