@@ -1,0 +1,502 @@
+{
+  "id": "g6-t1-english",
+  "grade": 6,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 6",
+  "subtitle": "Revision Booklet",
+  "sections": [
+    {
+      "id": "grove",
+      "title": "The Sacred Grove",
+      "icon": "🌳",
+      "parts": [
+        {
+          "id": "grove-read",
+          "title": "The Sacred Grove",
+          "instruction": "Read the text that describes a personal experience in a traditional village.",
+          "type": "story",
+          "genre": "A memoir is a true story from the writer’s own life, told in the first person. It shows the writer’s feelings and ends with a reflection.",
+          "think": "Think: What lesson does the narrator learn?",
+          "paragraphs": [
+            {"text": "When I was twelve, I spent the summer in my grandfather’s village, surrounded by thick forests and rolling hills. One day, the villagers invited me to witness a ritual at the Sacred Grove, a place where no one was allowed to pick flowers or touch the trees because they were believed to be home to protective spirits. I was curious and wandered closer than I should have, admiring a cluster of bright wildflowers that seemed to glow in the sunlight filtering through the canopy. The air smelled of damp earth and pine, and I could hear the gentle rustle of leaves and distant birdcalls.", "img": "g6_grove.jpg"},
+            {"text": "Before I realized it, I bent down and plucked one of the flowers, thinking it would be a small, harmless gesture. Suddenly, the village elder appeared, frowning deeply. “The grove is not for taking,” he said sternly. My heart sank. I had broken a sacred rule and disrespected the spirits that the village had protected for generations. I could feel my cheeks burning, and my hands shook as I held the flower, unsure of what to do next."},
+            {"text": "My grandfather arrived quickly, placing a calm hand on my shoulder. Without scolding me harshly, he guided me to carefully place the flower back where it belonged. “The spirits watch over us,” he said quietly. “This grove has been protected for hundreds of years. We must honor it.” I nodded, feeling a mix of shame and awe. I realized that my curiosity, though natural, had to be balanced with respect for traditions and the wisdom of those who came before me."},
+            {"text": "As the villagers began the ritual, lighting incense and singing softly, I watched from a distance, taking in the beauty and solemnity of the ceremony. The trees seemed taller, the forest quieter, and I felt a deep connection to the land and its history. That day, I learned that rules, even if they seem strange or strict, often carry deeper meaning. I also discovered that true respect comes from understanding and humility. From then on, whenever I walked through the forest, I did so with care and awareness, remembering the lesson of the Sacred Grove."}
+          ]
+        },
+        {
+          "id": "grove-a",
+          "title": "Memoir, Inferences, and Character",
+          "remember": {"title": "Memoir, Inferences, Character Traits", "lines": ["A memoir is a true story from the writer’s own life, told in the first person. It focuses on important memories, shows feelings, and ends with a reflection.", "An inference is a smart guess based on clues in the text plus what you already know: The text says, so I think.", "Infer a character’s traits from what he or she says, does, and thinks. Name a precise trait and support it with a detail."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Why is this text a memoir?", "options": ["It is told in the first person about one important memory from the writer’s own life, shows strong feelings, and ends with a reflection.", "It gives facts about forests and spirits.", "It is a made-up story told by someone outside the story."], "answer": 0, "hint": "Look for I, my, me, feelings, and That day, I learned."},
+            {"q": "Why was the Sacred Grove so important to the villagers?", "options": ["It was the only place to pick flowers.", "They believed protective spirits lived there, and it had been protected for generations, connecting them to their traditions and ancestors.", "It was the best place for children to play."], "answer": 1, "hint": "Look for spirits and hundreds of years."},
+            {"q": "How did the grandfather respond, and what does it reveal about him?", "options": ["He shouted at the narrator. He is strict and angry.", "He ignored the narrator. He is careless.", "He calmly put a hand on the narrator’s shoulder, did not scold harshly, and guided the narrator to put the flower back. He is calm, patient, and wise."], "answer": 2, "hint": "Read paragraph 3."},
+            {"q": "Which two traits can be inferred about the narrator? Tap two.", "options": ["curious", "cruel", "respectful", "lazy"], "answers": [0, 2], "need": 2, "hint": "I was curious, and later I walked with care and awareness."},
+            {"q": "What is the theme of the text?", "options": ["Forests are beautiful in summer.", "Rules and traditions often carry deeper meaning, and true respect comes from understanding and humility.", "Never visit your grandfather’s village."], "answer": 1, "hint": "The theme is in the last paragraph: That day, I learned."}
+          ]
+        },
+        {
+          "id": "grove-write",
+          "title": "Perspective",
+          "remember": {"title": "Perspective", "lines": ["A narrator’s perspective is how he or she sees and feels about something.", "Compare it before and after an event: Before the incident, After the incident."]},
+          "instruction": "Answer in complete sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Compare the narrator’s perspective before and after the incident.", "hint": "Before the incident, ... After the incident, ...", "minWords": 20, "lines": 5, "model": "Before the incident, the narrator was curious and thought picking a flower was a small, harmless gesture. After the incident, the narrator understands that rules carry deeper meaning, respects tradition, and walks through the forest with care and awareness."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Plot, Conflict, and Craft",
+      "icon": "📈",
+      "parts": [
+        {
+          "id": "plot-order",
+          "title": "The Plot",
+          "remember": {"title": "Plot", "lines": ["Exposition introduces the characters, the setting, and the situation.", "Rising action: events that build the problem and the tension.", "Climax: the turning point, the most exciting moment.", "Falling action: events after the climax that start to solve the problem.", "Resolution: how the story ends and what the character learns."]},
+          "instruction": "Tap the events in order: exposition, rising action, climax, falling action, resolution.",
+          "type": "order",
+          "labels": ["Exposition", "Rising Action", "Climax", "Falling Action", "Resolution"],
+          "items": [
+            "The narrator spends the summer in the grandfather’s village and is invited to a ritual at the Sacred Grove.",
+            "The curious narrator wanders too close and admires the bright wildflowers.",
+            "The narrator plucks a flower, and the elder says, “The grove is not for taking.”",
+            "The grandfather calmly guides the narrator to put the flower back and explains why the grove matters.",
+            "The narrator watches the ritual and learns to respect rules and traditions."
+          ],
+          "hint": "The climax is the turning point: the moment the elder appears."
+        },
+        {
+          "id": "craft",
+          "title": "Conflict, Purpose, Point of View, Figurative Language",
+          "remember": {"title": "Conflict, Purpose, Point of View, Figurative Language", "lines": ["The conflict is the main problem: with another character, with a rule or tradition, with nature, or inside the character’s own mind.", "Authors write to inform, to persuade, or to express feelings. A memoir usually expresses feelings.", "First person uses I, me, my. Second person speaks to you. Third person uses he, she, they.", "Simile compares using like or as. Personification gives human actions to things. Hyperbole is a huge exaggeration."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "The main conflict of this story is that ___", "options": ["the narrator gets lost in the forest and cannot find the way home.", "the narrator breaks a sacred tradition by picking a flower from the Sacred Grove.", "the villagers argue about where to hold the ritual."], "answer": 1, "hint": "The elder says, The grove is not for taking."},
+            {"q": "The author’s purpose in writing this text is to ___", "options": ["persuade.", "express feelings.", "inform."], "answer": 1, "hint": "The narrator shares feelings: heart sank, shame, awe."},
+            {"q": "The text is narrated from ___", "options": ["the first-person point of view.", "the second-person point of view.", "the third-person point of view."], "answer": 0, "hint": "Look for I, my, me."},
+            {"q": "My heart was about to leap out of my chest when the elder saw me with the flower! This is an example of ___", "options": ["simile.", "personification.", "hyperbole."], "answer": 2, "hint": "A heart cannot really leap out of a chest. It is a huge exaggeration."}
+          ]
+        },
+        {
+          "id": "antecedents",
+          "title": "Pronoun Antecedents",
+          "remember": {"title": "Pronoun Antecedents", "lines": ["An antecedent is the noun a pronoun refers to.", "Read the sentence and the one before it, then ask: who or what does the pronoun stand for?"]},
+          "instruction": "Who or what does the pronoun refer to?",
+          "type": "mcq",
+          "items": [
+            {"q": "Paragraph 2: he said sternly. Who is he?", "options": ["the grandfather", "the village elder", "the narrator"], "answer": 1, "hint": "Who appeared, frowning deeply?"},
+            {"q": "Paragraph 3: he guided me. Who is he?", "options": ["my grandfather", "the village elder", "a spirit"], "answer": 0, "hint": "Who placed a calm hand on the narrator’s shoulder?"},
+            {"q": "Paragraph 3: The spirits watch over us. Who is us?", "options": ["the spirits", "the trees", "the villagers"], "answer": 2, "hint": "The grandfather is speaking about his people."},
+            {"q": "Paragraph 3: We must honor it. What is it?", "options": ["the flower", "the Sacred Grove", "the shoulder"], "answer": 1, "hint": "This grove has been protected for hundreds of years."},
+            {"q": "Paragraph 3: where it belonged. What is it?", "options": ["the flower", "the grove", "the ritual"], "answer": 0, "hint": "What did the narrator put back?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "context",
+          "title": "Words from the Text",
+          "remember": {"title": "Context Clues", "lines": ["Read the sentences around each word and look for a definition, synonym, example, or opposite.", "Test your word in the definition."]},
+          "instruction": "Which word from the text has this meaning?",
+          "type": "mcq",
+          "items": [
+            {"q": "Paragraph 1: something holy or special.", "options": ["sacred", "curious", "gentle"], "answer": 0, "hint": "The ... Grove."},
+            {"q": "Paragraph 1: a repeated ceremony done in a certain way.", "options": ["summer", "ritual", "canopy"], "answer": 1, "hint": "The villagers invited me to witness a ..."},
+            {"q": "Paragraph 2: bringing your eyebrows together to show anger.", "options": ["burning", "frowning", "plucked"], "answer": 1, "hint": "The elder appeared, ... deeply."},
+            {"q": "Paragraph 2: all the people in a family or group born and living around the same time.", "options": ["spirits", "gestures", "generations"], "answer": 2, "hint": "Protected for ..."},
+            {"q": "Paragraph 3: a small group of trees growing close together.", "options": ["grove", "shoulder", "years"], "answer": 0, "hint": "This ... has been protected."},
+            {"q": "Paragraph 3: beliefs or customs passed down from older generations.", "options": ["curiosity", "traditions", "wisdom"], "answer": 1, "hint": "Respect for ..."}
+          ]
+        },
+        {
+          "id": "lesson6-b",
+          "title": "Lesson 6 Words",
+          "remember": {"title": "Lesson 6 Words from The Land I Lost", "lines": ["hamlet: a small village. trench: a long, deep ditch. cultivate: to prepare land and grow crops.", "disrupted: interrupted. inseparable: always together. widowed: having a husband or wife who has died. farewell: a goodbye. infested: filled with something unwanted.", "sneaky: dishonest and secretive. victim: someone who is hurt or tricked. edible: safe to eat. poisonous: harmful or deadly.", "tradition: a custom handed down. harvest: the time when crops are gathered. ancestors’ altars: small tables where families honor relatives who have died. wily: cunning."]},
+          "instruction": "Tap the word that fits. Use each word once.",
+          "type": "fill",
+          "bank": ["hamlet", "trench", "cultivate", "disrupted", "inseparable", "widowed", "farewell", "infested"],
+          "items": [
+            {"text": "Only about twenty families lived in the quiet ___ by the river.", "answer": "hamlet", "hint": "A small village."},
+            {"text": "The farmers dug a deep ___ around the field to keep wild animals out.", "answer": "trench", "hint": "A long, deep ditch."},
+            {"text": "Every spring, my uncle helps ___ the land and plant rice.", "answer": "cultivate", "hint": "Prepare land and grow crops."},
+            {"text": "A sudden storm ___ the outdoor concert, and everyone ran for cover.", "answer": "disrupted", "hint": "Interrupted."},
+            {"text": "The twins are ___: you never see one without the other.", "answer": "inseparable", "hint": "Always together."},
+            {"text": "After her husband died, the ___ woman moved in with her daughter.", "answer": "widowed", "hint": "Her husband has died."},
+            {"text": "We waved ___ to our cousins as their train left the station.", "answer": "farewell", "hint": "A goodbye."},
+            {"text": "The old kitchen was ___ with ants after someone left sugar on the table.", "answer": "infested", "hint": "Filled with something unwanted."}
+          ]
+        },
+        {
+          "id": "lesson6-c",
+          "title": "Replace the Words",
+          "instruction": "Choose the word that can replace the words in brackets.",
+          "type": "mcq",
+          "items": [
+            {"q": "The ___ boy read his sister’s diary. (dishonest and secretive)", "options": ["sneaky", "edible", "wily"], "answer": 0, "hint": "Dishonest and secretive."},
+            {"q": "The old man was the ___ in the thief’s plan. (person who was tricked)", "options": ["harvest", "victim", "tradition"], "answer": 1, "hint": "Someone who is hurt or tricked."},
+            {"q": "Are these wild berries ___? (safe to eat)", "options": ["poisonous", "sneaky", "edible"], "answer": 2, "hint": "Safe to eat."},
+            {"q": "That snake’s bite is ___. (harmful or deadly)", "options": ["poisonous", "edible", "wily"], "answer": 0, "hint": "Harmful or deadly."},
+            {"q": "Eating dates at sunset is a ___ in our family. (custom handed down)", "options": ["victim", "tradition", "harvest"], "answer": 1, "hint": "A custom handed down from one generation to the next."},
+            {"q": "We help in the fields at ___. (the time when the rice is gathered)", "options": ["harvest", "farewell", "tradition"], "answer": 0, "hint": "The time when crops are gathered."},
+            {"q": "We placed flowers on the ___. (small tables where we honor relatives who have died)", "options": ["trench", "ancestors’ altars", "hamlet"], "answer": 1, "hint": "Small tables for relatives who have died."},
+            {"q": "The ___ fox fooled the dogs again. (clever and cunning)", "options": ["edible", "victim", "wily"], "answer": 2, "hint": "Clever at tricking others."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plurals",
+      "title": "Plural Nouns",
+      "icon": "🔢",
+      "parts": [
+        {
+          "id": "plural-sentences",
+          "title": "Change into the Plural",
+          "remember": {"title": "Plural Nouns", "lines": ["Most nouns add s. Nouns ending in s, x, ch, sh, and many o add es: church, churches. Hero, heroes. Potato, potatoes.", "Consonant plus y: change y to ies. Many f or fe: change to ves: knife, knives. Loaf, loaves.", "Irregular: child, children. Man, men. Woman, women. Mouse, mice. Ox, oxen. Same in both forms: aircraft, sheep, deer, fish.", "When you change a sentence into the plural, change every noun that can be plural and remove a, an, or one."]},
+          "instruction": "Choose the sentence in the plural.",
+          "type": "mcq",
+          "items": [
+            {"q": "The child picked a flower from the sacred tree.", "options": ["The childs picked flowers from the sacred trees.", "The children picked flowers from the sacred trees.", "The children picked a flowers from the sacred tree."], "answer": 1, "hint": "Child is irregular. Remove a."},
+            {"q": "The elder told a story about the spirit of the grove.", "options": ["The elders told stories about the spirits of the groves.", "The elders told storys about the spirits of the groves.", "The elder told stories about the spirit of the grove."], "answer": 0, "hint": "Story: consonant plus y."},
+            {"q": "The man placed a knife on the tray inside the hall.", "options": ["The mans placed knifes on the trays inside the halls.", "The men placed knives on the traies inside the halls.", "The men placed knives on the trays inside the halls."], "answer": 2, "hint": "Tray: vowel plus y, just add s."},
+            {"q": "A hero saved the berry grove from the wild ox.", "options": ["Heros saved the berrys groves from the wild oxes.", "Heroes saved the berry groves from the wild oxen.", "Heroes saved the berry groves from the wild oxs."], "answer": 1, "hint": "Hero adds es. Ox is irregular."},
+            {"q": "The aircraft carried a woman back to the city.", "options": ["The aircraft carried women back to the cities.", "The aircrafts carried womans back to the citys.", "The aircraft carried womens back to the cities."], "answer": 0, "hint": "Aircraft is the same in both forms."}
+          ]
+        },
+        {
+          "id": "plural-words",
+          "title": "Write the Plural",
+          "instruction": "Choose the plural.",
+          "type": "mcq",
+          "items": [
+            {"q": "potato", "options": ["potatos", "potatoes", "potatoies"], "answer": 1, "hint": "Many o nouns add es."},
+            {"q": "leaf", "options": ["leaves", "leafs", "leafes"], "answer": 0, "hint": "f changes to ves."},
+            {"q": "sheep", "options": ["sheeps", "sheepes", "sheep"], "answer": 2, "hint": "Same in both forms."},
+            {"q": "tooth", "options": ["tooths", "teeth", "teeths"], "answer": 1, "hint": "Irregular."},
+            {"q": "wife", "options": ["wifes", "wives", "wivies"], "answer": 1, "hint": "fe changes to ves."},
+            {"q": "city", "options": ["citys", "cityes", "cities"], "answer": 2, "hint": "Consonant plus y."},
+            {"q": "goose", "options": ["geese", "gooses", "goosen"], "answer": 0, "hint": "Irregular, like tooth and teeth."},
+            {"q": "deer", "options": ["deers", "deer", "deeres"], "answer": 1, "hint": "Same in both forms."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantifiers",
+      "title": "Countable Nouns and Quantifiers",
+      "icon": "⚖️",
+      "parts": [
+        {
+          "id": "count-sort",
+          "title": "Countable or Uncountable?",
+          "remember": {"title": "Countable Nouns, Uncountable Nouns, and Quantifiers", "lines": ["Countable nouns can be counted: one tree, two trees. Uncountable nouns cannot: water, advice, patience.", "many and a few go with countable nouns. much and a little go with uncountable nouns.", "some goes with both, in positive sentences. any goes with both, in negatives and questions.", "How many goes with countable nouns. How much goes with uncountable nouns."]},
+          "instruction": "Tap a noun, then tap Countable or Uncountable.",
+          "type": "sort",
+          "bins": ["Countable", "Uncountable"],
+          "goodSay": "{w} is {bin}.",
+          "badSay": "Can you count {w}? Try again!",
+          "items": [
+            {"w": "flower", "bin": "Countable"}, {"w": "incense", "bin": "Uncountable"}, {"w": "tree", "bin": "Countable"}, {"w": "advice", "bin": "Uncountable"},
+            {"w": "ritual", "bin": "Countable"}, {"w": "patience", "bin": "Uncountable"}, {"w": "story", "bin": "Countable"}, {"w": "water", "bin": "Uncountable"}
+          ]
+        },
+        {
+          "id": "quantifier-fill",
+          "title": "Choose the Quantifier",
+          "instruction": "Tap the correct quantifier. Use each quantifier once.",
+          "type": "fill",
+          "bank": ["much", "many", "a few", "a little", "some", "any"],
+          "items": [
+            {"text": "There weren’t ___ rituals at all in that part of the forest.", "answer": "any", "hint": "A negative sentence."},
+            {"text": "How ___ understanding did the narrator have of the grove at first?", "answer": "much", "hint": "Understanding is uncountable."},
+            {"text": "The grandfather shared ___ stories, about three or four, about the grove.", "answer": "a few", "hint": "A small number of a countable noun."},
+            {"text": "___ villagers, more than fifty, gathered for the ritual.", "answer": "many", "hint": "A large number of a countable noun."},
+            {"text": "The elder showed ___ patience, just enough to explain the rule.", "answer": "a little", "hint": "A small amount of an uncountable noun."},
+            {"text": "The villagers lit ___ incense before the singing began.", "answer": "some", "hint": "A positive sentence."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronouns",
+      "icon": "👤",
+      "parts": [
+        {
+          "id": "subj-obj",
+          "title": "Subject and Object Pronouns",
+          "remember": {"title": "Types of Pronouns", "lines": ["Subject pronouns do the action: I, you, he, she, it, we, they.", "Object pronouns receive the action and come after a verb or preposition: me, you, him, her, it, us, them.", "Reflexive and emphatic pronouns end in self or selves. Indefinite pronouns refer to people or things in general: everyone, nobody, each, both."]},
+          "instruction": "Choose the sentence that uses the correct pronouns.",
+          "type": "mcq",
+          "items": [
+            {"q": "The villagers invited the narrator to witness the sacred ritual.", "options": ["They invited him to witness the sacred ritual.", "Them invited he to witness the sacred ritual.", "They invited he to witness the sacred ritual."], "answer": 0, "hint": "Subject: they. Object: him or her."},
+            {"q": "The village elder noticed the flower in the narrator’s hand.", "options": ["Him noticed it in the narrator’s hand.", "He noticed it in the narrator’s hand.", "He noticed them in the narrator’s hand."], "answer": 1, "hint": "The flower is one thing: it."},
+            {"q": "The sacred rules reminded the villagers to respect nature.", "options": ["It reminded they to respect nature.", "Them reminded them to respect nature.", "They reminded them to respect nature."], "answer": 2, "hint": "Subject: they. Object: them."},
+            {"q": "My grandfather and I watched the villagers perform the ritual.", "options": ["We watched them perform the ritual.", "Us watched them perform the ritual.", "We watched they perform the ritual."], "answer": 0, "hint": "My grandfather and I: we."}
+          ]
+        },
+        {
+          "id": "self-fill",
+          "title": "Reflexive and Emphatic Pronouns",
+          "remember": {"title": "Reflexive or Emphatic?", "lines": ["Both end in self or selves and must match the subject: I, myself. We, ourselves. They, themselves.", "Reflexive: the subject and object are the same, and the sentence needs the pronoun: She taught herself the song.", "Emphatic: it only adds emphasis, so you can remove it: The elder himself lit the incense."]},
+          "instruction": "Choose the correct pronoun.",
+          "type": "mcq",
+          "items": [
+            {"q": "I cut ___ on a sharp branch near the grove.", "options": ["myself", "himself", "ourselves"], "answer": 0, "hint": "The subject is I."},
+            {"q": "We reminded ___ to walk quietly among the trees.", "options": ["themselves", "ourselves", "yourself"], "answer": 1, "hint": "The subject is we."},
+            {"q": "The elder ___ lit the first stick of incense.", "options": ["herself", "itself", "himself"], "answer": 2, "hint": "The elder is a man."},
+            {"q": "The girls made the lanterns ___.", "options": ["themselves", "herself", "ourselves"], "answer": 0, "hint": "The girls: they."},
+            {"q": "You should protect ___ from the hot sun.", "options": ["myself", "yourself", "itself"], "answer": 1, "hint": "The subject is you."}
+          ]
+        },
+        {
+          "id": "r-or-e",
+          "title": "Reflexive or Emphatic?",
+          "instruction": "Is the pronoun reflexive or emphatic?",
+          "type": "mcq",
+          "items": [
+            {"q": "My grandfather himself guided me back to the path.", "options": ["reflexive", "emphatic"], "answer": 1, "hint": "Remove himself. Does the sentence still work?"},
+            {"q": "She taught herself the old village song.", "options": ["reflexive", "emphatic"], "answer": 0, "hint": "Remove herself. Does the sentence still work?"},
+            {"q": "The villagers themselves built the wooden fence.", "options": ["reflexive", "emphatic"], "answer": 1, "hint": "Remove themselves. Does the sentence still work?"},
+            {"q": "The boy looked at himself in the still water.", "options": ["reflexive", "emphatic"], "answer": 0, "hint": "Remove himself. Does the sentence still work?"}
+          ]
+        },
+        {
+          "id": "self-write",
+          "title": "Write Your Own",
+          "instruction": "Write two sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write one sentence with a reflexive pronoun and one sentence with an emphatic pronoun.", "minWords": 10, "lines": 3, "model": "Reflexive: The boy hurt himself when he fell off his bike.\nEmphatic: The principal herself gave us the prizes."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "Subject-Verb Agreement",
+      "icon": "🤝",
+      "parts": [
+        {
+          "id": "correct-or-not",
+          "title": "Correct or Incorrect?",
+          "remember": {"title": "Indefinite Pronouns and Agreement", "lines": ["A singular subject takes a singular verb: is, was, has, goes. A plural subject takes a plural verb: are, were, have, go.", "everyone, everybody, nobody, someone, each, either, neither take a singular verb: Each of the girls has a lantern.", "both, few, many, several take a plural verb: Several of the boys were late.", "With either or and neither nor, the verb agrees with the nearer subject."]},
+          "instruction": "Is the sentence correct? If not, choose the correction.",
+          "type": "mcq",
+          "items": [
+            {"q": "Everyone were expected to respect the sacred rules.", "options": ["Correct", "Incorrect: were should be was"], "answer": 1, "hint": "Everyone is singular."},
+            {"q": "Nobody was allowed to touch the sacred trees.", "options": ["Correct", "Incorrect: was should be were"], "answer": 0, "hint": "Nobody is singular."},
+            {"q": "Each of the villagers have a role in the ceremony.", "options": ["Correct", "Incorrect: have should be has"], "answer": 1, "hint": "Each is singular."},
+            {"q": "Many believe that the grove is home to protective spirits.", "options": ["Correct", "Incorrect: believe should be believes"], "answer": 0, "hint": "Many is plural."}
+          ]
+        },
+        {
+          "id": "circle-verb",
+          "title": "Choose the Correct Verb",
+          "instruction": "Tap the correct verb.",
+          "type": "inline",
+          "items": [
+            {"text": "Neither the elder nor the villagers {believes|believe*} that the sacred rules should be ignored.", "hint": "The nearer subject is villagers."},
+            {"text": "Either my grandfather or my cousins {was|were*} waiting at the gate.", "hint": "The nearer subject is cousins."},
+            {"text": "Neither the children nor the elder {was*|were} ready to begin.", "hint": "The nearer subject is the elder."},
+            {"text": "Each of the trees {is*|are} hundreds of years old.", "hint": "Each is singular."},
+            {"text": "Both of the boys {want*|wants} to join the ritual.", "hint": "Both is plural."},
+            {"text": "Somebody {has*|have} left a flower on the path.", "hint": "Somebody is singular."}
+          ]
+        },
+        {
+          "id": "rewrite-verb",
+          "title": "Rewrite with the Correct Verb",
+          "instruction": "Choose the correct sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Everybody in the village enjoy the festival.", "options": ["Everybody in the village enjoys the festival.", "Everybody in the village enjoying the festival.", "Everybody in the village are enjoy the festival."], "answer": 0, "hint": "Everybody is singular."},
+            {"q": "Several of the villagers was singing softly.", "options": ["Several of the villagers is singing softly.", "Several of the villagers were singing softly.", "Several of the villagers was sing softly."], "answer": 1, "hint": "Several is plural."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-read",
+      "title": "Home Practice: The Lantern of Wisdom",
+      "icon": "🏮",
+      "parts": [
+        {
+          "id": "lantern-read",
+          "title": "The Lantern of Wisdom",
+          "instruction": "Read the text that describes a personal experience in a traditional village.",
+          "type": "story",
+          "genre": "Home-School Connection Revision: comprehension and vocabulary.",
+          "think": "Think: How is this memoir like The Sacred Grove?",
+          "paragraphs": [
+            {"text": "When I was eleven, I spent the summer in my grandmother’s village, nestled between green mountains and peaceful valleys. Every year, the villagers gathered to celebrate the Festival of Lanterns, a tradition that honored their ancestors. According to an ancient custom, children were not allowed to light their lanterns until the village elder gave a signal. I was fascinated by the colorful lanterns hanging from wooden balconies. The sweet smell of freshly baked bread filled the air, and the gentle sound of traditional music echoed through the narrow streets.", "img": "g6_lantern.jpg"},
+            {"text": "As the ceremony approached, I grew impatient. I switched on my lantern before the elder gave the signal, thinking that it would make the celebration more exciting. Suddenly, the village elder approached me with a disappointed expression. He explained that I had ignored an important custom that the villagers had preserved for generations. My cheeks grew warm, and I lowered my head in embarrassment."},
+            {"text": "My grandmother noticed my embarrassment and came to my side. Instead of criticizing me, she gently explained the meaning behind the tradition. “Our ancestors passed these customs down to us,” she whispered. “The lantern represents hope and unity. We must respect it.” Following her advice, I switched off my lantern and waited patiently for the ceremony to begin. I started to understand that traditions were more than simple actions; they carried memories, beliefs, and wisdom."},
+            {"text": "When the elder finally gave the signal, hundreds of lanterns illuminated the village square. The lights danced across the walls, and the villagers sang joyfully. As I watched the families celebrate together, I realized that they shared a deep connection to their history. That evening, I learned that patience and respect help us appreciate unfamiliar traditions. From that day on, I made an effort to understand the meaning behind customs before questioning them."}
+          ]
+        },
+        {
+          "id": "lantern-a",
+          "title": "Comprehension",
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which two features make this text a memoir? Tap two.", "options": ["It is told in the first person: I, my.", "It gives facts about how lanterns are made.", "It ends with a reflection: That evening, I learned.", "It is told by someone outside the story."], "answers": [0, 2], "need": 2, "hint": "A memoir is a personal memory with a reflection."},
+            {"q": "Why was the Festival of Lanterns important to the villagers?", "options": ["It honored their ancestors, and the lanterns represent hope and unity.", "It was the only time they could buy bread.", "It was a new festival that started that year."], "answer": 0, "hint": "Read paragraphs 1 and 3."},
+            {"q": "How did the grandmother react, and what does it reveal about her?", "options": ["She shouted. She is angry.", "She came to the narrator’s side and gently explained the tradition. She is kind, patient, and wise.", "She left the festival. She is impatient."], "answer": 1, "hint": "Instead of criticizing me, she gently explained."},
+            {"q": "Which two traits can be inferred about the narrator? Tap two.", "options": ["impatient", "respectful and willing to learn", "rude", "lazy"], "answers": [0, 1], "need": 2, "hint": "I grew impatient. Later, I waited patiently."},
+            {"q": "What is the theme of the text?", "options": ["Lanterns are beautiful.", "Patience and respect help us appreciate unfamiliar traditions.", "Children should not go to festivals."], "answer": 1, "hint": "Look at That evening, I learned."}
+          ]
+        },
+        {
+          "id": "lantern-perspective",
+          "title": "Perspective",
+          "instruction": "Answer in complete sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Compare the narrator’s perspective before and after the incident.", "hint": "Before the incident, ... After the incident, ...", "minWords": 20, "lines": 5, "model": "Before the incident, the narrator was impatient and thought lighting the lantern early would make the celebration more exciting. After the incident, the narrator understands that traditions carry memories, beliefs, and wisdom, waits patiently, and tries to understand customs before questioning them."}
+          ]
+        },
+        {
+          "id": "lantern-plot",
+          "title": "The Plot",
+          "instruction": "Tap the events in order.",
+          "type": "order",
+          "labels": ["Exposition", "Rising Action", "Climax", "Falling Action", "Resolution"],
+          "items": [
+            "The narrator visits the grandmother’s village for the Festival of Lanterns; children must wait for the elder’s signal.",
+            "The narrator grows impatient.",
+            "The narrator switches on the lantern early, and the disappointed elder explains the custom.",
+            "The grandmother explains the tradition; the narrator switches off the lantern and waits.",
+            "The lanterns light the square, and the narrator learns patience and respect."
+          ],
+          "hint": "The climax is the moment the elder comes to the narrator."
+        },
+        {
+          "id": "lantern-c",
+          "title": "Conflict, Purpose, Point of View, Figurative Language",
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "The main conflict of the story is that ___", "options": ["the narrator loses a lantern during the festival.", "the grandmother refuses to attend the celebration.", "the narrator breaks an important village tradition."], "answer": 2, "hint": "What did the narrator do before the signal?"},
+            {"q": "The author’s main purpose in writing this memoir is to ___", "options": ["express feelings and reflect on a personal experience.", "persuade readers to organize a festival.", "inform readers about how lanterns are made."], "answer": 0, "hint": "A memoir shares feelings and reflects."},
+            {"q": "The text is narrated from ___", "options": ["the third-person point of view.", "the first-person point of view.", "the second-person point of view."], "answer": 1, "hint": "Look for I and my."},
+            {"q": "The lights danced across the walls. This is an example of ___", "options": ["hyperbole.", "simile.", "personification."], "answer": 2, "hint": "Lights cannot really dance."}
+          ]
+        },
+        {
+          "id": "lantern-d",
+          "title": "Pronoun Antecedents",
+          "instruction": "Who or what does the pronoun refer to?",
+          "type": "mcq",
+          "items": [
+            {"q": "Paragraph 2: He explained that I had ignored. Who is He?", "options": ["the village elder", "the narrator", "the grandmother"], "answer": 0, "hint": "Who approached with a disappointed expression?"},
+            {"q": "Paragraph 3: she gently explained. Who is she?", "options": ["an ancestor", "my grandmother", "the narrator"], "answer": 1, "hint": "Who came to the narrator’s side?"},
+            {"q": "Paragraph 3: passed these customs down to us. Who is us?", "options": ["the lanterns", "the ancestors", "the villagers"], "answer": 2, "hint": "The grandmother is speaking about her community."},
+            {"q": "Paragraph 3: they carried memories. What is they?", "options": ["traditions", "lanterns", "actions"], "answer": 0, "hint": "Traditions were more than simple actions; they carried..."},
+            {"q": "Paragraph 4: they shared a deep connection. Who is they?", "options": ["the lights", "the families", "the walls"], "answer": 1, "hint": "As I watched the families celebrate..."}
+          ]
+        },
+        {
+          "id": "lantern-vocab",
+          "title": "Vocabulary",
+          "instruction": "Which word from the text has this meaning?",
+          "type": "mcq",
+          "items": [
+            {"q": "Paragraph 1: people from whom a person is descended.", "options": ["villagers", "ancestors", "valleys"], "answer": 1, "hint": "A tradition that honored their ..."},
+            {"q": "Paragraph 2: a traditional way of behaving or doing something.", "options": ["custom", "signal", "expression"], "answer": 0, "hint": "I had ignored an important ..."},
+            {"q": "Paragraph 2: unable to wait calmly.", "options": ["disappointed", "warm", "impatient"], "answer": 2, "hint": "I grew ..."},
+            {"q": "Paragraph 2: a feeling of shame or discomfort.", "options": ["embarrassment", "generation", "celebration"], "answer": 0, "hint": "I lowered my head in ..."},
+            {"q": "Paragraph 3: the state of being joined together.", "options": ["hope", "unity", "advice"], "answer": 1, "hint": "The lantern represents hope and ..."},
+            {"q": "Paragraph 4: lit up or made bright.", "options": ["danced", "realized", "illuminated"], "answer": 2, "hint": "Hundreds of lanterns ... the village square."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-grammar",
+      "title": "Home Practice: Grammar",
+      "icon": "🏠",
+      "parts": [
+        {
+          "id": "hp-plural",
+          "title": "Change into the Plural",
+          "instruction": "Choose the sentence in the plural.",
+          "type": "mcq",
+          "items": [
+            {"q": "The child carried a lantern through the valley.", "options": ["The children carried lanterns through the valleys.", "The childs carried lanterns through the valleys.", "The children carried a lanterns through the vallies."], "answer": 0, "hint": "Valley: vowel plus y, just add s."},
+            {"q": "The woman shared a story about a hero.", "options": ["The womans shared stories about heros.", "The women shared stories about heroes.", "The women shared storys about heroes."], "answer": 1, "hint": "Woman is irregular. Hero adds es."},
+            {"q": "The man placed a loaf of bread on the shelf.", "options": ["The men placed loafs of bread on the shelfs.", "The mens placed loaves of bread on the shelves.", "The men placed loaves of bread on the shelves."], "answer": 2, "hint": "Bread is uncountable, so it stays the same."},
+            {"q": "The farmer spotted a mouse near the potato.", "options": ["The farmers spotted mice near the potatoes.", "The farmers spotted mouses near the potatos.", "The farmers spotted mice near the potatos."], "answer": 0, "hint": "Mouse is irregular. Potato adds es."},
+            {"q": "The aircraft carried a person to the city.", "options": ["The aircrafts carried persons to the citys.", "The aircraft carried people to the cities.", "The aircraft carried peoples to the cities."], "answer": 1, "hint": "The plural of person is people."}
+          ]
+        },
+        {
+          "id": "hp-quant",
+          "title": "Quantifiers",
+          "instruction": "Tap the correct quantifier. Use each quantifier once.",
+          "type": "fill",
+          "bank": ["a few", "much", "a little", "any", "many", "some"],
+          "items": [
+            {"text": "How ___ patience did the narrator show at first?", "answer": "much", "hint": "Patience is uncountable."},
+            {"text": "How ___ lanterns decorated the village square?", "answer": "many", "hint": "Lanterns are countable."},
+            {"text": "Only ___ villagers arrived early, about three or four.", "answer": "a few", "hint": "A small number of a countable noun."},
+            {"text": "The grandmother gave the narrator ___ advice before the ceremony.", "answer": "some", "hint": "A positive sentence."},
+            {"text": "There weren’t ___ lanterns lit before the signal.", "answer": "any", "hint": "A negative sentence."},
+            {"text": "The narrator needed just ___ time to understand the tradition.", "answer": "a little", "hint": "A small amount of an uncountable noun."}
+          ]
+        },
+        {
+          "id": "hp-pronouns",
+          "title": "Subject and Object Pronouns",
+          "instruction": "Choose the sentence that uses the correct pronouns.",
+          "type": "mcq",
+          "items": [
+            {"q": "The grandmother explained the tradition to the narrator.", "options": ["The grandmother explained it to the narrator.", "The grandmother explained them to the narrator.", "The grandmother explained its to the narrator."], "answer": 0, "hint": "The tradition is one thing."},
+            {"q": "The children thanked the village elder after the ceremony.", "options": ["Them thanked the village elder after the ceremony.", "They thanked the village elder after the ceremony.", "We thanked the village elder after the ceremony."], "answer": 1, "hint": "The children: subject pronoun."},
+            {"q": "The colorful lanterns fascinated my sister and me.", "options": ["They fascinated we.", "Them fascinated us.", "They fascinated us."], "answer": 2, "hint": "Subject: they. Object: us."},
+            {"q": "My cousin and I helped the villagers decorate the square.", "options": ["We helped them decorate the square.", "Us helped them decorate the square.", "We helped they decorate the square."], "answer": 0, "hint": "Subject: we. Object: them."}
+          ]
+        },
+        {
+          "id": "hp-agree",
+          "title": "Subject-Verb Agreement",
+          "instruction": "Is the sentence correct? If not, choose the correction.",
+          "type": "mcq",
+          "items": [
+            {"q": "Everybody were excited about the festival.", "options": ["Correct", "Incorrect: were should be was"], "answer": 1, "hint": "Everybody is singular."},
+            {"q": "Several of the children carried colorful lanterns.", "options": ["Correct", "Incorrect: carried should be carries"], "answer": 0, "hint": "Several is plural."},
+            {"q": "Each of the families have a special role in the celebration.", "options": ["Correct", "Incorrect: have should be has"], "answer": 1, "hint": "Each is singular."},
+            {"q": "Nobody was allowed to light a lantern before the signal.", "options": ["Correct", "Incorrect: was should be were"], "answer": 0, "hint": "Nobody is singular."},
+            {"q": "Neither the grandmother nor the villagers was willing to ignore the ancient custom.", "options": ["Correct", "Incorrect: was should be were"], "answer": 1, "hint": "The verb agrees with the nearer subject, villagers."},
+            {"q": "Neither the children nor the elder were ready to begin the ceremony.", "options": ["Correct", "Incorrect: were should be was"], "answer": 1, "hint": "The verb agrees with the nearer subject, the elder."}
+          ]
+        },
+        {
+          "id": "hp-self",
+          "title": "Reflexive or Emphatic Pronouns",
+          "instruction": "Choose the pronoun and its type.",
+          "type": "mcq",
+          "items": [
+            {"q": "The narrator’s grandmother ___ made the lantern.", "options": ["herself, emphatic", "herself, reflexive", "himself, emphatic"], "answer": 0, "hint": "You can remove it, and the sentence still works."},
+            {"q": "We enjoyed ___ at the festival.", "options": ["ourselves, emphatic", "ourselves, reflexive", "themselves, reflexive"], "answer": 1, "hint": "The sentence needs the pronoun."},
+            {"q": "I reminded ___ to wait for the signal.", "options": ["myself, emphatic", "yourself, reflexive", "myself, reflexive"], "answer": 2, "hint": "The sentence needs the pronoun."}
+          ]
+        }
+      ]
+    }
+  ]
+}
