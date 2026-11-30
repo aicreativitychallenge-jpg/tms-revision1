@@ -1,0 +1,404 @@
+{
+  "id": "g8-t1-english",
+  "grade": 8,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 8",
+  "subtitle": "Gadgets and Glitches",
+  "sections": [
+    {
+      "id": "read",
+      "title": "Smart Glasses at Work",
+      "icon": "🕶️",
+      "parts": [
+        {
+          "id": "glasses-read",
+          "title": "Smart Glasses at Work: Help or Control?",
+          "instruction": "Read the argument. Tap the speaker to listen.",
+          "type": "story",
+          "genre": "Original practice argument. The trial in paragraph 3 is an imagined example, not a published study.",
+          "think": "Think: What is the writer’s position, and how does the writer support it?",
+          "paragraphs": [
+            {"text": "1. Imagine walking into a workshop and seeing instructions appear directly in front of your eyes. A pair of smart glasses tells you which tool to pick up, warns you when a machine becomes too hot, and translates a colleague’s instructions into your own language. You no longer need to stop working to consult a manual. Such devices could make workplaces safer and more accessible. But should every worker be expected to wear one?", "img": "g8_glasses.jpg"},
+            {"text": "2. Smart glasses are wearable computers that can display digital information without blocking a user’s view of the real world. Some designs can also record images or respond to spoken commands. Unlike a printed manual, a digital guide can deliver instructions at the exact moment a worker needs them. Used carefully, these devices could assist people without taking control of their decisions."},
+            {"text": "3. Consider an imagined trial at a repair company. Twenty trainees complete the same equipment inspection twice, once with a printed guide and once with smart glasses. With the printed guide, they miss 30 inspection steps in total; with the glasses, they miss only 12. The figures suggest that timely reminders may reduce errors. However, a small trial involving one task cannot establish that the devices will improve performance in every workplace."},
+            {"text": "4. The benefits may extend beyond speed and accuracy. A worker with hearing loss could read a colleague’s spoken instructions as captions. Someone unfamiliar with a machine could follow diagrams displayed beside its controls. Such assistance could make tasks more accessible to people who might otherwise struggle to complete them independently."},
+            {"text": "5. Supporters of compulsory use argue that companies should require everyone to wear smart glasses if the devices improve safety. They believe a uniform system would make training easier and reduce costly mistakes. At first, this sounds reasonable."},
+            {"text": "6. Yet a tool that guides a worker can also monitor that worker. A camera may record every movement, while software measures the time spent on each task. Constant surveillance, continuous observation of a person’s activities, could put employees under pressure to work faster, even when a task requires patience. Would you feel comfortable knowing that every pause could be treated as a failure?"},
+            {"text": "7. There is another concern. If workers rely on digital instructions for every decision, they may become less capable of solving unfamiliar problems independently. When a device malfunctions, meaning it stops working properly, an inexperienced worker may be unable to continue safely. The technology that was intended to prevent mistakes could then contribute to them."},
+            {"text": "8. Rather than requiring the devices at all times, companies should introduce them for specific tasks, train workers to operate without them, and establish clear limits on recording personal information. Technology should expand human abilities, not diminish human judgment. The real measure of progress is not how much a machine can tell us to do, but how much freedom and competence we retain while using it."}
+          ]
+        },
+        {
+          "id": "comp",
+          "title": "Comprehension and Inference",
+          "remember": {"title": "Reading for Meaning", "lines": ["Identify what the text states, then infer what it suggests.", "A claim is the writer’s position; an opposing claim challenges it; a rebuttal explains why the opposing view is weak.", "For cause and effect, identify what leads to a result."]},
+          "instruction": "Refer to the passage. Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Why does the writer address the reader directly in paragraph 1?", "options": ["To give technical instructions for using smart glasses.", "To help readers imagine using the device and make the issue personal; the final question invites them to consider whether compulsory use is justified.", "To advertise a product."], "answer": 1, "hint": "Imagine walking into a workshop... But should every worker be expected to wear one?"},
+            {"q": "Which TWO ways could smart glasses help workers? Tap two from different paragraphs.", "options": ["Immediate instructions instead of stopping to read a manual (paragraph 2).", "Recording every movement of workers (paragraph 6).", "Captions for workers with hearing loss (paragraph 4).", "Making workers depend on devices (paragraph 7)."], "answers": [0, 2], "need": 2, "hint": "Choose the benefits, not the risks."},
+            {"q": "What opposing claim is presented in paragraph 5, and how does the writer respond?", "options": ["Supporters say compulsory use improves safety and training; the writer counters that constant monitoring may pressure workers and heavy reliance may weaken problem-solving.", "Supporters say smart glasses are too expensive; the writer agrees.", "Supporters say glasses are dangerous; the writer says they are safe."], "answer": 0, "hint": "Read paragraph 5, then paragraphs 6 and 7."},
+            {"q": "What is the cause-and-effect relationship in paragraph 7?", "options": ["Devices make workers faster, so they earn more.", "Relying on digital instructions can reduce independent problem-solving; if a device fails, an untrained worker may be unable to continue safely.", "Cameras record movements, so workers feel proud."], "answer": 1, "hint": "The technology that was intended to prevent mistakes could then contribute to them."},
+            {"q": "What three measures does the writer propose in paragraph 8?", "options": ["Ban smart glasses, close factories, and hire more managers.", "Introduce the glasses for specific tasks, train workers to operate without them, and set clear limits on recording personal information.", "Require glasses at all times, record everything, and pay workers more."], "answer": 1, "hint": "Read the first sentence of paragraph 8."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "Analysis and Evaluation",
+      "icon": "🧐",
+      "parts": [
+        {
+          "id": "analyze",
+          "title": "Purpose, Tone, Appeals, Evidence, Organization",
+          "remember": {"title": "Purpose, Tone, Appeals, Evidence, and Organization", "lines": ["Purpose is why the writer writes; tone is the writer’s attitude.", "Ethos appeals to credibility, logos to reasoning and evidence, and pathos to emotion.", "Judge evidence for credibility, relevance, and sufficiency.", "Identify organization by how ideas relate, not by isolated signal words."]},
+          "instruction": "Choose the best answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which sentence states the writer’s central claim?", "options": ["Smart glasses should be banned in every workplace.", "Smart glasses can be beneficial, but their use should be limited and managed to protect workers’ independence and privacy.", "Every worker should wear smart glasses at all times."], "answer": 1, "hint": "Look at paragraph 8."},
+            {"q": "What do the figures in paragraph 3 suggest, and why are they insufficient to justify compulsory use everywhere?", "options": ["They prove glasses work in every workplace.", "Missed steps fell from 30 to 12, suggesting reminders may reduce errors; but the trial is imagined, small, and limited to one task.", "They show glasses cause more mistakes."], "answer": 1, "hint": "Twenty trainees, one task, an imagined trial."},
+            {"q": "What is the predominant appeal in paragraph 3 and in the final question of paragraph 6?", "options": ["Paragraph 3: pathos. Paragraph 6: logos.", "Paragraph 3: logos, a numerical comparison. Paragraph 6: pathos, a question that makes readers imagine anxiety about monitoring.", "Both use ethos."], "answer": 1, "hint": "Numbers appeal to reasoning; feelings appeal to emotion."},
+            {"q": "What is the writer’s main purpose, and what is the tone in paragraphs 6 to 8?", "options": ["To entertain; the tone is humorous.", "To persuade readers that smart glasses should be adopted selectively and responsibly; the tone is concerned and cautionary.", "To inform about prices; the tone is neutral."], "answer": 1, "hint": "every pause could be treated as a failure."},
+            {"q": "Which patterns of organization are used in paragraphs 2 to 4 and in paragraphs 6 to 8?", "options": ["2 to 4: chronological order. 6 to 8: compare and contrast.", "2 to 4: main idea and supporting details. 6 to 8: problem and solution.", "2 to 4: problem and solution. 6 to 8: chronological order."], "answer": 1, "hint": "Paragraphs 6 and 7 describe problems; paragraph 8 offers safeguards."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "title": "Language and Judgment",
+      "icon": "🔍",
+      "parts": [
+        {
+          "id": "context",
+          "title": "Context Clues",
+          "remember": {"title": "Context Clues, Fact and Opinion", "lines": ["Context clues: look for definitions, examples, contrasts, or surrounding details.", "A fact can be verified; an opinion expresses a judgment."]},
+          "instruction": "Choose the meaning and the clue.",
+          "type": "mcq",
+          "items": [
+            {"q": "surveillance, paragraph 6", "options": ["continuous observation or monitoring; clue: the definition after the dash", "a kind of camera; clue: the word record", "speed at work; clue: work faster"], "answer": 0, "hint": "continuous observation of a person’s activities"},
+            {"q": "malfunctions, paragraph 7", "options": ["works better; clue: device", "stops working properly; clue: the restatement after meaning", "becomes expensive; clue: inexperienced"], "answer": 1, "hint": "meaning it stops working properly"},
+            {"q": "diminish, paragraph 8", "options": ["increase; clue: progress", "measure; clue: real measure", "reduce or weaken; clue: the contrast with expand"], "answer": 2, "hint": "expand human abilities, not diminish human judgment"}
+          ]
+        },
+        {
+          "id": "fact-opinion",
+          "title": "Fact or Opinion",
+          "instruction": "Is the statement a fact or an opinion in the passage?",
+          "type": "mcq",
+          "items": [
+            {"q": "Some smart glasses can record images.", "options": ["Fact", "Opinion"], "answer": 0, "hint": "Can it be verified?"},
+            {"q": "Some designs respond to spoken commands.", "options": ["Fact", "Opinion"], "answer": 0, "hint": "Can it be verified?"},
+            {"q": "Companies should introduce smart glasses only for specific tasks.", "options": ["Fact", "Opinion: it is a recommendation about what companies should do."], "answer": 1, "hint": "Look for the word should."}
+          ]
+        },
+        {
+          "id": "evaluate",
+          "title": "Evaluate the Argument (Homework)",
+          "remember": {"title": "Evaluating an Argument", "lines": ["State your position, cite evidence, and explain why it supports your reasoning."]},
+          "instruction": "Write 5 to 6 sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Would you recommend that a company adopt smart glasses? State your position, use two relevant details from the passage, and address one possible opposing view.", "minWords": 60, "lines": 10, "model": "I would recommend smart glasses for selected tasks rather than all-day use. The imagined trial suggests that timely reminders can reduce errors, since missed steps fell from 30 to 12. Captions could also help workers with hearing loss. Supporters say compulsory use improves safety for everyone. However, constant monitoring could pressure workers, and depending on the device could leave them unable to work safely if it fails. Therefore, companies should use the glasses carefully and train workers to work without them."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary in New Contexts",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "vocab-a",
+          "title": "Complete the Sentences",
+          "remember": {"title": "Vocabulary in Context", "lines": ["Read the entire sentence and check meaning and part of speech before choosing.", "Synonyms have similar meanings; antonyms express opposing meanings."]},
+          "instruction": "Tap the word that fits. Use each word once.",
+          "type": "fill",
+          "bank": ["credible", "inert", "occupation", "augment", "renowned", "displaced", "compelling", "speculate"],
+          "items": [
+            {"text": "The abandoned machine remained ___ until a technician connected it to a power source.", "answer": "inert", "hint": "Not moving or working."},
+            {"text": "A speech therapist uses software to ___ a patient’s communication abilities.", "answer": "augment", "hint": "To increase or add to."},
+            {"text": "When the warehouse closed, many ___ employees sought training in new fields.", "answer": "displaced", "hint": "Forced out of their jobs."},
+            {"text": "The committee requested a ___ source before accepting the surprising figures.", "answer": "credible", "hint": "Believable and trustworthy."},
+            {"text": "The museum invited a ___ engineer whose inventions were known worldwide.", "answer": "renowned", "hint": "Famous."},
+            {"text": "Without further evidence, researchers can only ___ about the cause of the failure.", "answer": "speculate", "hint": "Guess without proof."},
+            {"text": "Repairing electronic equipment is an ___ that requires technical skill.", "answer": "occupation", "hint": "A job."},
+            {"text": "The witness presented a ___ argument for improving safety standards.", "answer": "compelling", "hint": "Very convincing."}
+          ]
+        },
+        {
+          "id": "vocab-b",
+          "title": "Closest Meaning",
+          "instruction": "Choose the closest meaning of the word in brackets.",
+          "type": "mcq",
+          "items": [
+            {"q": "The new equipment is more (sophisticated) than the older model.", "options": ["advanced", "inactive", "ordinary"], "answer": 0, "hint": "Newer and more complex."},
+            {"q": "The storm (decimated) the coastal fishing industry.", "options": ["expanded", "devastated", "protected"], "answer": 1, "hint": "A storm causes damage."},
+            {"q": "The committee questioned the official’s (integrity) after he accepted gifts.", "options": ["skill", "fame", "honesty"], "answer": 2, "hint": "Accepting gifts raises doubts about honesty."},
+            {"q": "The health (sector) employs people in many professions.", "options": ["branch", "network", "event"], "answer": 0, "hint": "A part of the economy."},
+            {"q": "The reporter’s remarks were (irrelevant) to the investigation.", "options": ["important", "unrelated", "reliable"], "answer": 1, "hint": "Not connected."}
+          ]
+        },
+        {
+          "id": "vocab-c",
+          "title": "Complete the Contrast",
+          "instruction": "Choose the pair that completes the contrast.",
+          "type": "mcq",
+          "items": [
+            {"q": "The first device was ___, whereas the new one is highly ___.", "options": ["sophisticated, primitive", "primitive, sophisticated", "familiar, exotic"], "answer": 1, "hint": "The first device was simple."},
+            {"q": "The fruit seemed ___ to visitors but ___ to local residents.", "options": ["exotic, familiar", "familiar, exotic", "renowned, unknown"], "answer": 0, "hint": "Visitors had never seen it before."},
+            {"q": "The inventor was once ___ but is now ___ worldwide.", "options": ["renowned, unknown", "unknown, renowned", "exotic, familiar"], "answer": 1, "hint": "Once, nobody knew him."},
+            {"q": "The accident could ___ the patient’s hearing; treatment might ___ it.", "options": ["restore, damage", "damage, restore", "primitive, sophisticated"], "answer": 1, "hint": "Accidents harm; treatment helps."}
+          ]
+        },
+        {
+          "id": "vocab-d",
+          "title": "Collocations in Context",
+          "remember": {"title": "Collocations", "lines": ["Collocations are words that commonly occur together, such as make a decision or solve a problem.", "Use technical terms precisely; do not assume that related words are interchangeable."]},
+          "instruction": "Tap the best verb. Use each verb once.",
+          "type": "fill",
+          "bank": ["evaluate", "enhance", "restore", "implant", "displace", "speculate"],
+          "items": [
+            {"text": "Before publishing the article, journalists must ___ the evidence.", "answer": "evaluate", "hint": "Judge carefully."},
+            {"text": "The new training program may ___ employees’ performance.", "answer": "enhance", "hint": "Improve."},
+            {"text": "Doctors hope to ___ hearing using a suitable device.", "answer": "restore", "hint": "Bring back."},
+            {"text": "Surgeons plan to ___ a tiny sensor near the nerve.", "answer": "implant", "hint": "Put inside the body."},
+            {"text": "Automated equipment could ___ workers in some occupations.", "answer": "displace", "hint": "Take the place of."},
+            {"text": "Experts should not ___ about the results before the trial ends.", "answer": "speculate", "hint": "Guess without proof."}
+          ]
+        },
+        {
+          "id": "vocab-e",
+          "title": "Apply Vocabulary (Homework)",
+          "instruction": "Write three sentences about a new technology.",
+          "type": "write",
+          "items": [
+            {"prompt": "Use three of these words accurately: enhancement, option, credible, network, mechanically.", "minWords": 24, "lines": 5, "model": "A network of sensors checks the equipment.\nThe system operates mechanically rather than manually.\nThis enhancement could improve safety."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tenses1",
+      "title": "Present Tenses: Form",
+      "icon": "⏱️",
+      "parts": [
+        {
+          "id": "tense-a",
+          "title": "Complete with the Correct Present Tense",
+          "remember": {"title": "Present Tenses", "lines": ["Simple present: base verb or s; habits and general truths. Negative: do or does not.", "Present progressive: am, is, are plus ing; actions in progress or temporary trends.", "Present perfect: have or has plus past participle; past actions linked to the present, experience, or results.", "Present perfect progressive: have or has been plus ing; an activity that started in the past and is still continuing, stressing how long: for, since, all day.", "Time expressions help, but meaning determines the tense."]},
+          "instruction": "Choose the correct form.",
+          "type": "mcq",
+          "items": [
+            {"q": "Every day, millions of young people ___ smartphones. (use)", "options": ["use", "are using", "have used"], "answer": 0, "hint": "Every day: a habit."},
+            {"q": "Right now, biomedical engineers ___ new prostheses. (develop)", "options": ["develop", "are developing", "have developed"], "answer": 1, "hint": "Right now."},
+            {"q": "Over the past decade, automation ___ many workplaces. (change)", "options": ["changes", "is changing", "has changed"], "answer": 2, "hint": "Past action linked to the present."},
+            {"q": "A cochlear implant ___ electrical signals to the auditory nerve. (send)", "options": ["sends", "is sending", "has sent"], "answer": 0, "hint": "A general truth."},
+            {"q": "Look! The robotic hand ___ the bottle. (grip)", "options": ["grips", "is gripping", "has gripped"], "answer": 1, "hint": "Look! It is happening now."},
+            {"q": "Since 2011, scientists ___ several experiments with memory chips. (conduct)", "options": ["conduct", "are conducting", "have conducted"], "answer": 2, "hint": "Since 2011, a count of results."},
+            {"q": "Currently, the team ___ a new prototype. (test)", "options": ["is testing", "tests", "has tested"], "answer": 0, "hint": "Currently: in progress."},
+            {"q": "Most economists ___ that technology affects employment. (agree)", "options": ["are agreeing", "agree", "have been agreeing"], "answer": 1, "hint": "Agree is a state verb."},
+            {"q": "The researchers ___ their current trial yet. (not / finish)", "options": ["do not finish", "are not finishing", "have not finished"], "answer": 2, "hint": "yet: present perfect."},
+            {"q": "Usually, a deep brain stimulator ___ control tremors. (help)", "options": ["helps", "is helping", "has helped"], "answer": 0, "hint": "Usually: a general truth."},
+            {"q": "At the moment, the company ___ a new system. (install)", "options": ["installs", "is installing", "has installed"], "answer": 1, "hint": "At the moment."},
+            {"q": "So far, the clinic ___ fifty patients with new devices. (fit)", "options": ["fits", "is fitting", "has fitted"], "answer": 2, "hint": "So far: a count."},
+            {"q": "For the past two hours, the technicians ___ the robotic arm. (repair)", "options": ["have been repairing", "repair", "are repaired"], "answer": 0, "hint": "Duration that is still continuing."},
+            {"q": "How long ___ the patient ___ the new prosthesis? (use)", "options": ["does, use", "has, been using", "is, using"], "answer": 1, "hint": "How long: present perfect progressive."}
+          ]
+        },
+        {
+          "id": "tense-b",
+          "title": "Choose the Correct Form",
+          "instruction": "Choose the correct form.",
+          "type": "mcq",
+          "items": [
+            {"q": "Scientists ___ brain-computer interfaces for over twenty years.", "options": ["study", "are studying", "have studied"], "answer": 2, "hint": "for over twenty years."},
+            {"q": "Look! The technician ___ the device.", "options": ["adjusts", "is adjusting", "has adjusted"], "answer": 1, "hint": "Look!"},
+            {"q": "The hippocampus ___ an essential role in forming memories.", "options": ["plays", "play", "is play"], "answer": 0, "hint": "A general truth, singular subject."},
+            {"q": "The author ___ already ___ several statistics.", "options": ["is, presenting", "has, presented", "does, present"], "answer": 1, "hint": "already: present perfect."},
+            {"q": "The new system usually ___ errors.", "options": ["reduces", "is reducing", "reduce"], "answer": 0, "hint": "usually."},
+            {"q": "___ you ever ___ a robotic arm?", "options": ["Do, see", "Are, seeing", "Have, seen"], "answer": 2, "hint": "ever: experience."},
+            {"q": "The team ___ the prototype since 9 a.m., and they still have not finished.", "options": ["has been testing", "tests", "is test"], "answer": 0, "hint": "since, and still continuing."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tenses2",
+      "title": "Present Tenses: Use and Editing",
+      "icon": "🛠️",
+      "parts": [
+        {
+          "id": "tense-c",
+          "title": "Identify the Tense and Its Function",
+          "instruction": "Choose the tense and its function.",
+          "type": "mcq",
+          "items": [
+            {"q": "The hippocampus plays a vital role in forming new memories.", "options": ["simple present: general truth", "present progressive: temporary activity", "present perfect: completed action"], "answer": 0, "hint": "It is always true."},
+            {"q": "Researchers have completed the trial.", "options": ["simple present: habit", "present perfect: completed action with present relevance", "present perfect progressive: duration"], "answer": 1, "hint": "have plus past participle."},
+            {"q": "Companies are testing new devices this month.", "options": ["present progressive: temporary ongoing activity", "simple present: general truth", "present perfect: experience"], "answer": 0, "hint": "this month: temporary."},
+            {"q": "The engineers have been testing the prototype since January.", "options": ["present perfect: result", "simple present: habit", "present perfect progressive: an activity that began in the past and is still continuing"], "answer": 2, "hint": "have been plus ing, since January."}
+          ]
+        },
+        {
+          "id": "tense-d",
+          "title": "Correct the Tense Error",
+          "instruction": "Choose the corrected sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Scientists are working on this project since 2020.", "options": ["Scientists have been working on this project since 2020.", "Scientists work on this project since 2020.", "Scientists were working on this project since 2020."], "answer": 0, "accept": [0], "hint": "since 2020 and still continuing."},
+            {"q": "Every morning, the system is checking packages as part of its normal routine.", "options": ["Every morning, the system has checked packages.", "Every morning, the system checks packages as part of its normal routine.", "Every morning, the system check packages."], "answer": 1, "hint": "A routine: simple present."},
+            {"q": "Look! The patient moves the robotic fingers right now.", "options": ["Look! The patient has moved the robotic fingers right now.", "Look! The patient move the robotic fingers right now.", "Look! The patient is moving the robotic fingers right now."], "answer": 2, "hint": "right now."},
+            {"q": "Automation have changed the way factories operate.", "options": ["Automation has changed the way factories operate.", "Automation is changed the way factories operate.", "Automation having changed the way factories operate."], "answer": 0, "hint": "Automation is singular."}
+          ]
+        },
+        {
+          "id": "tense-e",
+          "title": "Present Perfect or Present Perfect Progressive?",
+          "remember": {"title": "Present Perfect or Present Perfect Progressive?", "lines": ["Use the present perfect for completed actions, results, and counts: how many, so far, already, yet.", "Use the present perfect progressive for an activity that is still continuing, to stress how long: for, since, how long, all morning."]},
+          "instruction": "Choose the correct form.",
+          "type": "mcq",
+          "items": [
+            {"q": "The engineers ___ on the new prosthesis since January, and they are still testing it. (work)", "options": ["have worked", "have been working"], "answer": 1, "hint": "Still continuing."},
+            {"q": "The team ___ four tests so far. (complete)", "options": ["has completed", "has been completing"], "answer": 0, "hint": "A count: so far."},
+            {"q": "How long ___ you ___ for the technician? (wait)", "options": ["have, waited", "have, been waiting"], "answer": 1, "hint": "How long."},
+            {"q": "She ___ three articles about automation this week. (read)", "options": ["has read", "has been reading"], "answer": 0, "hint": "A count: three articles."},
+            {"q": "It ___ all morning, so the outdoor trial cannot start. (rain)", "options": ["has rained", "has been raining"], "answer": 1, "hint": "all morning, still continuing."},
+            {"q": "I ___ my essay for two hours, but I ___ it yet. (write, not finish)", "options": ["have written, have not been finishing", "have been writing, have not finished"], "answer": 1, "hint": "Duration, then a result with yet."}
+          ]
+        },
+        {
+          "id": "tense-f",
+          "title": "Rewrite as Instructed",
+          "instruction": "Choose the correct sentence. Keep the original tense.",
+          "type": "mcq",
+          "items": [
+            {"q": "The device records sound. (Negative)", "options": ["The device does not record sound.", "The device does not records sound.", "The device is not record sound."], "answer": 0, "hint": "does not plus base verb."},
+            {"q": "The engineers work in this laboratory. (Question)", "options": ["Are the engineers work in this laboratory?", "Do the engineers work in this laboratory?", "Does the engineers work in this laboratory?"], "answer": 1, "hint": "Do plus subject plus base verb."},
+            {"q": "The patient is using the robotic hand. (Negative)", "options": ["The patient does not using the robotic hand.", "The patient is not using the robotic hand.", "The patient not is using the robotic hand."], "answer": 1, "hint": "not after the first auxiliary."},
+            {"q": "The technicians are repairing the machine. (Question)", "options": ["Are the technicians repairing the machine?", "Do the technicians repairing the machine?", "Is the technicians repairing the machine?"], "answer": 0, "hint": "Move are before the subject."},
+            {"q": "The company has replaced the old equipment. (Negative)", "options": ["The company has not replaced the old equipment.", "The company does not replaced the old equipment.", "The company has not replace the old equipment."], "answer": 0, "hint": "has not plus past participle."},
+            {"q": "The researchers have completed the experiment. (Question)", "options": ["Did the researchers completed the experiment?", "Have the researchers completed the experiment?", "Has the researchers completed the experiment?"], "answer": 1, "hint": "Have plus subject plus past participle."},
+            {"q": "The team has been testing the robot. (Question)", "options": ["Has the team been testing the robot?", "Is the team been testing the robot?", "Has been the team testing the robot?"], "answer": 0, "hint": "Has plus subject plus been plus ing."},
+            {"q": "The workers have been wearing the glasses all day. (Negative)", "options": ["The workers have not been wearing the glasses all day.", "The workers have been not wearing the glasses all day.", "The workers do not have been wearing the glasses all day."], "answer": 0, "hint": "not after the first auxiliary."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Active and Passive Voice",
+      "icon": "🔄",
+      "parts": [
+        {
+          "id": "voice-a",
+          "title": "Active or Passive?",
+          "remember": {"title": "Active and Passive Voice", "lines": ["Active: the subject performs the action. Passive: the subject receives the action.", "Use the right form of be plus past participle, keep the original tense, and include the agent, by, when it matters.", "Simple present: is or are plus past participle. Present progressive: is or are being plus past participle. Simple past: was or were plus past participle.", "Present perfect: has or have been plus past participle. Future or modal: will, can, may plus be plus past participle."]},
+          "instruction": "Is the sentence active or passive?",
+          "type": "mcq",
+          "items": [
+            {"q": "Self-driving vehicles may displace drivers.", "options": ["active", "passive"], "answer": 0, "hint": "Who performs the action?"},
+            {"q": "Tiny microprocessors are placed inside bionic limbs.", "options": ["active", "passive"], "answer": 1, "hint": "are plus past participle."},
+            {"q": "Scientists sent the signals over the internet.", "options": ["active", "passive"], "answer": 0, "hint": "The scientists did the action."},
+            {"q": "Some factory jobs have been eliminated by machines.", "options": ["active", "passive"], "answer": 1, "hint": "have been plus past participle."},
+            {"q": "A new prosthesis is being tested by researchers.", "options": ["active", "passive"], "answer": 1, "hint": "is being plus past participle."},
+            {"q": "The writer supports her argument with statistics.", "options": ["active", "passive"], "answer": 0, "hint": "The writer performs the action."},
+            {"q": "The blades were designed for competitive sprinting.", "options": ["active", "passive"], "answer": 1, "hint": "were plus past participle."},
+            {"q": "Engineers are connecting sensors to nerve endings.", "options": ["active", "passive"], "answer": 0, "hint": "The engineers perform the action."}
+          ]
+        },
+        {
+          "id": "voice-b",
+          "title": "Passive Form in the Indicated Tense",
+          "instruction": "Choose the passive form.",
+          "type": "mcq",
+          "items": [
+            {"q": "Bionic devices ___ to restore functions. (use, simple present)", "options": ["are used", "were used", "are using"], "answer": 0, "hint": "are plus past participle."},
+            {"q": "Ethical questions ___ by experts. (debate, present progressive)", "options": ["are debated", "are being debated", "have debated"], "answer": 1, "hint": "are being plus past participle."},
+            {"q": "Several tasks ___ since the factory opened. (automate, present perfect)", "options": ["were automated", "have automated", "have been automated"], "answer": 2, "hint": "have been plus past participle."},
+            {"q": "A sensor ___ during the procedure. (implant, simple past)", "options": ["was implanted", "is implanted", "implanted"], "answer": 0, "hint": "was plus past participle."},
+            {"q": "New safety rules ___ next month. (introduce, simple future)", "options": ["will introduce", "will be introduced", "are introduced"], "answer": 1, "hint": "will be plus past participle."}
+          ]
+        },
+        {
+          "id": "voice-c",
+          "title": "Rewrite in the Opposite Voice",
+          "instruction": "Choose the sentence in the opposite voice. Keep the original tense.",
+          "type": "mcq",
+          "items": [
+            {"q": "Artificial intelligence performs complex mental tasks.", "options": ["Complex mental tasks were performed by artificial intelligence.", "Complex mental tasks are performed by artificial intelligence.", "Complex mental tasks are performing by artificial intelligence."], "answer": 1, "hint": "Simple present passive."},
+            {"q": "Surgeons implanted a tiny sensor in the patient’s brain.", "options": ["A tiny sensor was implanted in the patient’s brain by surgeons.", "A tiny sensor is implanted in the patient’s brain by surgeons.", "A tiny sensor has implanted in the patient’s brain."], "answer": 0, "hint": "Simple past passive."},
+            {"q": "Researchers are testing advanced brain chips.", "options": ["Advanced brain chips are tested by researchers.", "Advanced brain chips are being tested by researchers.", "Advanced brain chips were being tested by researchers."], "answer": 1, "hint": "Present progressive passive."},
+            {"q": "Automation has reduced wages for some workers.", "options": ["Wages for some workers have been reduced by automation.", "Wages for some workers were reduced by automation.", "Wages for some workers have reduced by automation."], "answer": 0, "hint": "Present perfect passive."},
+            {"q": "Self-driving vehicles may replace some drivers.", "options": ["Some drivers may replace self-driving vehicles.", "Some drivers may be replaced by self-driving vehicles.", "Some drivers are replaced by self-driving vehicles."], "answer": 1, "hint": "may be plus past participle."},
+            {"q": "High-tech prostheses are designed by biomedical engineers.", "options": ["Biomedical engineers designed high-tech prostheses.", "Biomedical engineers are designing high-tech prostheses.", "Biomedical engineers design high-tech prostheses."], "answer": 2, "hint": "Active, simple present."},
+            {"q": "The robotic arm was controlled by the patient’s thoughts.", "options": ["The patient’s thoughts controlled the robotic arm.", "The patient’s thoughts control the robotic arm.", "The patient’s thoughts were controlling the robotic arm."], "answer": 0, "hint": "Active, simple past."},
+            {"q": "Ethical rules are being debated by sports officials.", "options": ["Sports officials debate ethical rules.", "Sports officials are debating ethical rules.", "Sports officials have debated ethical rules."], "answer": 1, "hint": "Active, present progressive."}
+          ]
+        },
+        {
+          "id": "voice-d",
+          "title": "Negatives and Questions in the Opposite Voice",
+          "instruction": "Choose the sentence in the opposite voice.",
+          "type": "mcq",
+          "items": [
+            {"q": "The company does not collect personal data.", "options": ["Personal data is not collected by the company.", "Personal data does not collected by the company.", "Personal data was not collected by the company."], "answer": 0, "hint": "not after the first auxiliary."},
+            {"q": "Researchers have not tested the device.", "options": ["The device has not tested by researchers.", "The device has not been tested by researchers.", "The device was not tested by researchers."], "answer": 1, "hint": "has not been plus past participle."},
+            {"q": "Are technicians repairing the machine?", "options": ["Is the machine repaired by technicians?", "Was the machine being repaired by technicians?", "Is the machine being repaired by technicians?"], "answer": 2, "hint": "Present progressive question."},
+            {"q": "Did the engineers design the sensor?", "options": ["Was the sensor designed by the engineers?", "Is the sensor designed by the engineers?", "Did the sensor designed by the engineers?"], "answer": 0, "hint": "Simple past question."},
+            {"q": "Will the school introduce the new system?", "options": ["Will the new system introduced by the school?", "Will the new system be introduced by the school?", "Is the new system introduced by the school?"], "answer": 1, "hint": "Will plus subject plus be plus past participle."},
+            {"q": "The equipment is not operated by students.", "options": ["Students are not operating the equipment.", "Students do not operate the equipment.", "Students did not operate the equipment."], "answer": 1, "hint": "Active, simple present."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essay",
+      "title": "Expository Essay",
+      "icon": "✍️",
+      "parts": [
+        {
+          "id": "choose",
+          "title": "Choose One Prompt",
+          "remember": {"title": "Expository Essay", "lines": ["Introduction: introduce the topic and end with a thesis naming two distinct ideas.", "Each body paragraph: topic sentence, explanation, example or evidence, link to the main idea.", "Conclusion: restate the thesis without introducing a new point.", "Use transitions to show relationships; never invent statistics."]},
+          "instruction": "Plan a four-paragraph essay and draft ONE body paragraph. Write the complete essay in your copybook.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which prompt will you write about?", "options": ["Prompt A: Explain two advantages of using wearable health devices.", "Prompt B: Explain two disadvantages of relying too heavily on AI tools."], "open": true}
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "Plan Before Writing",
+          "instruction": "Write short notes for each part.",
+          "type": "write",
+          "items": [
+            {"prompt": "Thesis statement: both main ideas in a natural sentence, without a colon.", "minWords": 12, "lines": 3, "model": "Relying too heavily on AI tools can weaken our own problem-solving skills and lead us to accept inaccurate answers."},
+            {"prompt": "Body paragraph 1: main idea, explanation (how or why), and an example or evidence.", "minWords": 15, "lines": 4, "model": "Weaker problem-solving: if a tool always gives the answer, we practise less. Example: a student who uses AI for every math problem struggles in a test."},
+            {"prompt": "Body paragraph 2: a different main idea, explanation, and an example or evidence.", "minWords": 15, "lines": 4, "model": "Inaccurate output: AI tools can sound confident even when wrong. Example: a summary that includes a detail that was never in the article."},
+            {"prompt": "Conclusion: restate the thesis in fresh words.", "minWords": 10, "lines": 3, "model": "AI tools are useful, but using them for everything can weaken our thinking and spread mistakes, so we should check their answers and keep our own skills."}
+          ]
+        },
+        {
+          "id": "body",
+          "title": "Draft One Body Paragraph",
+          "instruction": "Topic sentence, explanation, example or evidence, link to the main idea.",
+          "type": "write",
+          "items": [
+            {"prompt": "Draft ONE body paragraph for your essay.", "hint": "Never invent statistics. Use transitions.", "minWords": 70, "lines": 12}
+          ]
+        },
+        {
+          "id": "check",
+          "title": "Final Checklist",
+          "instruction": "Tick each box when it is true for your writing.",
+          "type": "paragraph",
+          "checklist": ["a title and an introduction", "a thesis with two distinct ideas", "one main idea per body paragraph", "an explanation and a relevant example", "natural transitions", "a conclusion with no new idea", "accurate grammar and punctuation", "no invented statistics"]
+        }
+      ]
+    }
+  ]
+}

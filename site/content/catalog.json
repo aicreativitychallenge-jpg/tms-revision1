@@ -93,7 +93,16 @@
     },
     {
       "grade": 8,
-      "booklets": []
+      "booklets": [
+        {
+          "id": "g8-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Language Grade 8",
+          "file": "content/g8-t1-english.json",
+          "icon": "📘"
+        }
+      ]
     },
     {
       "grade": 9,
