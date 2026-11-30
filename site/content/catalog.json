@@ -28,7 +28,16 @@
     },
     {
       "grade": 3,
-      "booklets": []
+      "booklets": [
+        {
+          "id": "g3-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Language Grade 3",
+          "file": "content/g3-t1-english.json",
+          "icon": "📙"
+        }
+      ]
     },
     {
       "grade": 4,

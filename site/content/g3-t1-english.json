@@ -1,0 +1,600 @@
+{
+  "id": "g3-t1-english",
+  "grade": 3,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 3",
+  "subtitle": "Revision Booklet",
+  "sections": [
+    {
+      "id": "bubble",
+      "title": "The Bubble Story",
+      "icon": "🫧",
+      "parts": [
+        {
+          "id": "bubble-read",
+          "title": "The Bubble Story",
+          "instruction": "Listen to the story. Tap any word to hear it.",
+          "type": "story",
+          "genre": "Read the story about Milo, who loved collecting glowing soap bottles, until his collection caused a problem.",
+          "think": "Think: What problem does Milo have, and how does he solve it?",
+          "paragraphs": [
+            {"text": "Milo loved his strange collection of glowing soap bottles. He kept them all over his desk, which cluttered his room. One quiet afternoon, while Milo was scrutinizing a new bubble wand he had designed, a spark of soap shot out of it. Suddenly, POP! A giant shimmering bubble grew bigger and bigger until it lifted all of Milo’s belongings into the air.", "img": "g3_bubble.jpg"},
+            {"text": "Books, toys, and clothes scattered everywhere as the bubble bounced around the room. Milo was frightened at first, but then he grew eager to fix the mess. He realized that the bubble reacted to the disorder, so he began gathering everything carefully and placing it neatly back where it belonged."},
+            {"text": "As soon as the room was tidy again, the giant bubble slowly shrank and disappeared with a soft pop. Milo laughed in relief and decided something important: magical collections are fun, but only if you keep them organized."}
+          ]
+        },
+        {
+          "id": "bubble-elements",
+          "title": "Story Elements",
+          "remember": {"title": "Story Elements", "lines": ["Characters are the people or animals in a story.", "The problem is what goes wrong.", "The solution is how the problem is solved.", "The moral is the lesson the story teaches."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Who is the main character in the story?", "options": ["Milo", "Milo’s mother", "Milo’s teacher"], "answer": 0, "hint": "Who loved collecting soap bottles?"},
+            {"q": "What is the problem?", "options": ["Milo couldn’t find his bubble wand.", "Milo’s room was cluttered, and a giant magical bubble lifted his belongings into the air."], "answer": 1, "hint": "What went wrong in Milo’s room?"},
+            {"q": "What is the solution?", "options": ["Milo threw away all his soap bottles.", "Milo gathered his belongings and organized his room until the bubble disappeared."], "answer": 1, "hint": "What made the bubble shrink?"},
+            {"q": "What is the moral of the story?", "options": ["Keep your things organized.", "Always collect more bottles.", "Never play with bubbles."], "answer": 0, "hint": "Read the last sentence of the story."},
+            {"q": "What did Milo collect?", "options": ["bubble wands", "glowing soap bottles", "books and toys"], "answer": 1, "hint": "Read the first sentence of the story."},
+            {"q": "If you were Milo, how would you solve the problem?", "options": ["I would put all my things back neatly.", "I would ask my family to help me tidy up.", "I would keep fewer bottles on my desk."], "open": true}
+          ]
+        },
+        {
+          "id": "bubble-sequence",
+          "title": "Sequence",
+          "remember": {"title": "Sequence", "lines": ["The sequence is the order of events in a story.", "Signal words such as first, next, then, and finally help us tell the order."]},
+          "instruction": "Tap the events in the correct order.",
+          "type": "order",
+          "labels": ["First", "Next", "Then", "Finally"],
+          "items": [
+            "Milo’s room was full of clutter from his soap collection.",
+            "The giant bubble grew bigger.",
+            "Milo felt eager to fix the mess.",
+            "Milo began gathering everything carefully."
+          ],
+          "hint": "The room was messy before the bubble appeared."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Reading Skills",
+      "icon": "💡",
+      "parts": [
+        {
+          "id": "genre-purpose",
+          "title": "Genre and Author’s Purpose",
+          "remember": {"title": "Genre and Author’s Purpose", "lines": ["Realistic fiction could happen in real life.", "Historical fiction takes place in the real past.", "Fantasy has things that could never really happen, such as magic.", "Authors write to inform, to entertain, or to persuade."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "The genre of the story is ___", "options": ["historical fiction", "realistic fiction", "fantasy"], "answer": 2, "hint": "Can a magical bubble lift a whole room in real life?"},
+            {"q": "The author’s purpose is to ___", "options": ["inform", "entertain", "persuade"], "answer": 1, "hint": "Is it an enjoyable story or a list of facts?"}
+          ]
+        },
+        {
+          "id": "cause-conclusion",
+          "title": "Cause and Effect, Drawing Conclusions",
+          "remember": {"title": "Cause and Effect, Drawing Conclusions", "lines": ["A cause is why something happens. An effect is what happens.", "The word because often comes before a cause.", "To draw a conclusion, use clues from the story and what you already know."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Milo’s belongings scattered everywhere because ___", "options": ["the giant bubble lifted them and bounced around the room.", "Milo tripped over a box.", "a strong wind blew through the window."], "answer": 0, "hint": "What lifted Milo’s things into the air?"},
+            {"q": "From the ending, we can conclude that Milo learned ___", "options": ["he must keep collecting more bottles.", "collecting soap bottles is fun.", "keeping his things organized is important."], "answer": 2, "hint": "What did Milo decide at the end?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary: Synonyms",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "synonyms",
+          "title": "Context Clues: Synonyms",
+          "remember": {"title": "Synonyms", "lines": ["A synonym is a word that means the same or almost the same as another word.", "Read the whole sentence. The other words are clues to the meaning."]},
+          "instruction": "Choose the synonym.",
+          "type": "mcq",
+          "items": [
+            {"q": "He kept them all over his desk, which cluttered his room. What does cluttered mean?", "options": ["tidied", "messed up", "emptied"], "answer": 1, "hint": "The bottles were all over his desk."},
+            {"q": "A giant bubble lifted all of Milo’s belongings into the air. What does belongings mean?", "options": ["the things he owns", "the bubbles", "his friends"], "answer": 0, "hint": "Books, toys, and clothes were lifted."},
+            {"q": "Milo was frightened at first, but then he grew eager to fix the mess. What does frightened mean?", "options": ["eager", "scared", "joyful"], "answer": 1, "hint": "How would you feel if your room flew into the air?"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjects",
+      "title": "Subjects and Predicates",
+      "icon": "🧩",
+      "parts": [
+        {
+          "id": "complete-subject",
+          "title": "Complete Subject",
+          "remember": {"title": "Subjects and Predicates", "lines": ["The complete subject is all the words that tell who or what the sentence is about.", "The complete predicate is all the words that tell what the subject does or is.", "The simple subject is the main noun in the subject.", "The simple predicate is the main verb in the predicate.", "The tiny kitten, slept on the warm bed. The simple subject is kitten. The simple predicate is slept."]},
+          "instruction": "Where does the line go? Choose the complete subject.",
+          "type": "mcq",
+          "items": [
+            {"q": "The actor danced across the stage.", "options": ["The actor", "The actor danced", "danced across the stage"], "answer": 0, "hint": "Who is the sentence about?"},
+            {"q": "The tiny flowers looked beautiful in the garden.", "options": ["The tiny", "The tiny flowers", "looked beautiful in the garden"], "answer": 1, "hint": "What is the sentence about?"},
+            {"q": "George and his friends played football in the field.", "options": ["George", "George and his friends", "George and his friends played"], "answer": 1, "hint": "Who played football? Include everyone."},
+            {"q": "The bulldog snored all night long.", "options": ["The bulldog", "The bulldog snored", "snored all night long"], "answer": 0, "hint": "Who snored?"}
+          ]
+        },
+        {
+          "id": "simple-subject",
+          "title": "Simple Subject",
+          "instruction": "Tap the simple subject: the main noun.",
+          "type": "tapWords",
+          "word": "simple subject",
+          "hint": "Find the main noun that the sentence is about.",
+          "items": [
+            {"text": "The cat played outside the building.", "targets": ["cat"]},
+            {"text": "The broken cup rolled under the table.", "targets": ["cup"]},
+            {"text": "Juice comes with a kid’s meal.", "targets": ["Juice"]},
+            {"text": "Gloria traveled two weeks ago.", "targets": ["Gloria"]}
+          ]
+        },
+        {
+          "id": "simple-predicate",
+          "title": "Simple Predicate",
+          "instruction": "Tap the simple predicate: the main verb.",
+          "type": "tapWords",
+          "word": "simple predicate",
+          "hint": "Find the action word.",
+          "items": [
+            {"text": "A silly clown threw a pie in the air.", "targets": ["threw"]},
+            {"text": "The beach ball rolled into the water.", "targets": ["rolled"]},
+            {"text": "The student arrived late to class.", "targets": ["arrived"]},
+            {"text": "John looked outside the window.", "targets": ["looked"]}
+          ]
+        },
+        {
+          "id": "own-sentence",
+          "title": "Write Your Own Sentence",
+          "instruction": "Choose a subject. Then choose a predicate.",
+          "type": "frame",
+          "items": [
+            {"frame": [["The happy dog", "My little sister", "The old farmer"], ["ran across the park.", "read a funny book.", "sang a song."]]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "title": "Types of Sentences",
+      "icon": "❓",
+      "parts": [
+        {
+          "id": "types-a",
+          "title": "Name the Type",
+          "remember": {"title": "Types of Sentences", "lines": ["A statement, or declarative sentence, tells something. It ends with a period.", "A question, or interrogative sentence, asks something. It ends with a question mark.", "A command, or imperative sentence, gives an order or a request. It ends with a period or an exclamation mark.", "An exclamation, or exclamatory sentence, shows strong feeling. It ends with an exclamation mark."]},
+          "instruction": "What type of sentence is it?",
+          "type": "mcq",
+          "items": [
+            {"q": "Stop drawing in my book.", "options": ["statement", "question", "command", "exclamation"], "answer": 2, "hint": "It tells someone to do something."},
+            {"q": "I finished all my homework.", "options": ["statement", "question", "command", "exclamation"], "answer": 0, "hint": "It tells something."},
+            {"q": "The cold breeze smells wonderful!", "options": ["statement", "question", "command", "exclamation"], "answer": 3, "hint": "It shows strong feeling."},
+            {"q": "What’s your dog’s name?", "options": ["statement", "question", "command", "exclamation"], "answer": 1, "hint": "It asks something."},
+            {"q": "Listen to the loud sound of thunder.", "options": ["statement", "question", "command", "exclamation"], "answer": 2, "hint": "It tells someone to do something."}
+          ]
+        },
+        {
+          "id": "types-b",
+          "title": "Add the End Mark",
+          "instruction": "Choose the end mark.",
+          "type": "mcq",
+          "items": [
+            {"q": "That elephant eats hay ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "hint": "It tells something."},
+            {"q": "Show me the elephant’s food ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "accept": [0, 2], "hint": "It is a command."},
+            {"q": "Did you spend all your money ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 1, "hint": "It asks something."},
+            {"q": "I save one dollar each week ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "hint": "It tells something."},
+            {"q": "Wow, what a huge bag of candies ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 2, "hint": "It shows strong feeling."},
+            {"q": "Where did you park the old truck ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 1, "hint": "It asks something."}
+          ]
+        },
+        {
+          "id": "types-c",
+          "title": "Find Each Type",
+          "instruction": "Choose the sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which sentence is declarative?", "options": ["My bike is red.", "Is your bike red?", "Ride your bike!"], "answer": 0, "hint": "Declarative means it tells something."},
+            {"q": "Which sentence is interrogative?", "options": ["Please sit down.", "Where are my shoes?", "What a sunny day!"], "answer": 1, "hint": "Interrogative means it asks something."},
+            {"q": "Which sentence is imperative?", "options": ["I like pizza.", "Do you like pizza?", "Please pass the pizza."], "answer": 2, "hint": "Imperative means it gives an order or a request."},
+            {"q": "Which sentence is exclamatory?", "options": ["What a great goal!", "The ball is round.", "Kick the ball."], "answer": 0, "hint": "Exclamatory means it shows strong feeling."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phonics",
+      "title": "Phonics",
+      "icon": "🔡",
+      "parts": [
+        {
+          "id": "short-vowels",
+          "title": "Short Vowels",
+          "remember": {"title": "Vowel Sounds", "lines": ["Short vowels: a, as in sand. e, as in nest. i, as in sick. o, as in pot. u, as in jump.", "Long vowel digraphs: two vowels together make one long sound. The first vowel says its name: rain, feet, leaf, boat.", "ow and ou can make the ow sound: cow, cloud. Careful: ow can also say long o, as in snow."]},
+          "instruction": "Look at the picture. Tap the missing vowel.",
+          "type": "inline",
+          "items": [
+            {"img": "g3_nest.jpg", "say": "nest", "text": "n{a|e*|i|o|u}st", "hint": "Say it slowly: n, e, s, t."},
+            {"img": "g3_sand.jpg", "say": "sand", "text": "s{a*|e|i|o|u}nd", "hint": "Say it slowly: s, a, n, d."},
+            {"img": "g3_sick.jpg", "say": "sick", "text": "s{a|e|i*|o|u}ck", "hint": "Say it slowly: s, i, ck."},
+            {"img": "g3_pot.jpg", "say": "pot", "text": "p{a|e|i|o*|u}t", "hint": "Say it slowly: p, o, t."},
+            {"img": "g3_jump.jpg", "say": "jump", "text": "j{a|e|i|o|u*}mp", "hint": "Say it slowly: j, u, m, p."}
+          ]
+        },
+        {
+          "id": "ai",
+          "title": "Long a: ai",
+          "instruction": "Choose the word that has the long a sound spelled ai.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which word has long a spelled ai?", "options": ["rain", "ran", "run"], "answer": 0, "hint": "Look for the letters a and i together."},
+            {"q": "Which word has long a spelled ai?", "options": ["tall", "tail", "tell"], "answer": 1, "hint": "Look for the letters a and i together."},
+            {"q": "Which word has long a spelled ai?", "options": ["pad", "pod", "paid"], "answer": 2, "hint": "Look for the letters a and i together."},
+            {"q": "Which word has long a spelled ai?", "options": ["snail", "snack", "snap"], "answer": 0, "hint": "Look for the letters a and i together."}
+          ]
+        },
+        {
+          "id": "ee",
+          "title": "Long e: ee",
+          "instruction": "Tap the word that fits.",
+          "type": "fill",
+          "bank": ["wheel", "sleep", "green", "feet"],
+          "items": [
+            {"text": "Grass and leaves are ___.", "answer": "green", "hint": "What color is grass?"},
+            {"text": "I wear socks on my ___.", "answer": "feet", "hint": "Where do socks go?"},
+            {"text": "A bike has a front ___.", "answer": "wheel", "hint": "A bike rolls on it."},
+            {"text": "I go to ___ at night.", "answer": "sleep", "hint": "What do you do in bed?"}
+          ]
+        },
+        {
+          "id": "ea",
+          "title": "Long e: ea",
+          "instruction": "Choose the correct spelling.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which spelling is correct?", "options": ["dream", "dreem"], "answer": 0, "hint": "This word uses ea."},
+            {"q": "Which spelling is correct?", "options": ["cleen", "clean"], "answer": 1, "hint": "This word uses ea."},
+            {"q": "Which spelling is correct?", "options": ["scream", "screem"], "answer": 0, "hint": "This word uses ea."},
+            {"q": "Which spelling is correct?", "options": ["peech", "peach"], "answer": 1, "hint": "This word uses ea."}
+          ]
+        },
+        {
+          "id": "oa",
+          "title": "Long o: oa",
+          "instruction": "Listen to the word. Tap the letters that finish it.",
+          "type": "inline",
+          "items": [
+            {"say": "goat", "text": "g{oa*|o|a}t", "hint": "Long o is spelled oa."},
+            {"say": "boat", "text": "b{a|oa*|o}t", "hint": "Long o is spelled oa."},
+            {"say": "road", "text": "r{o|a|oa*}d", "hint": "Long o is spelled oa."},
+            {"say": "soap", "text": "s{oa*|a|o}p", "hint": "Long o is spelled oa."}
+          ]
+        },
+        {
+          "id": "ow",
+          "title": "The ow Sound",
+          "instruction": "Say each word.",
+          "type": "mcq",
+          "items": [
+            {"q": "Tap the three words where ow says ow, as in cow.", "options": ["cow", "snow", "town", "show", "crown", "grow"], "answers": [0, 2, 4], "need": 3, "hint": "Snow, show, and grow say long o."}
+          ]
+        },
+        {
+          "id": "ou",
+          "title": "The ou Sound",
+          "instruction": "Read the riddle. Tap the ou word.",
+          "type": "fill",
+          "bank": ["cloud", "mouse", "house", "mouth"],
+          "items": [
+            {"text": "It is white and floats in the sky. It is a ___.", "answer": "cloud", "hint": "Look up at the sky."},
+            {"text": "You live in it with your family. It is a ___.", "answer": "house", "hint": "Where do you live?"},
+            {"text": "A small animal that likes cheese. It is a ___.", "answer": "mouse", "hint": "It squeaks!"},
+            {"text": "You use it to eat and talk. It is your ___.", "answer": "mouth", "hint": "It is on your face."}
+          ]
+        },
+        {
+          "id": "blends",
+          "title": "Three-Letter Blends",
+          "remember": {"title": "Three-letter blends", "lines": ["Say all three sounds quickly: s, p, l. spl.", "Other blends: thr, squ, str."]},
+          "instruction": "Listen. Tap the blend that finishes the word.",
+          "type": "inline",
+          "items": [
+            {"say": "The kids splash water in the pool.", "text": "The kids {spl*|thr|squ|str}ash water in the pool.", "hint": "Listen: splash."},
+            {"say": "We had a splendid time at the park.", "text": "We had a {spl*|thr|squ|str}endid time at the park.", "hint": "Listen: splendid."},
+            {"say": "Paint can splatter if you shake the brush.", "text": "Paint can {spl*|thr|squ|str}atter if you shake the brush.", "hint": "Listen: splatter."},
+            {"say": "The king sat on his golden throne.", "text": "The king sat on his golden {spl|thr*|squ|str}one.", "hint": "Listen: throne."},
+            {"say": "I used red thread to sew my shirt.", "text": "I used red {spl|thr*|squ|str}ead to sew my shirt.", "hint": "Listen: thread."},
+            {"say": "Please throw the ball carefully.", "text": "Please {spl|thr*|squ|str}ow the ball carefully.", "hint": "Listen: throw."},
+            {"say": "A big squid swam through the ocean.", "text": "A big {spl|thr|squ*|str}id swam through the ocean.", "hint": "Listen: squid."},
+            {"say": "I like to squish the soft clay.", "text": "I like to {spl|thr|squ*|str}ish the soft clay.", "hint": "Listen: squish."},
+            {"say": "The little mouse began to squeak.", "text": "The little mouse began to {spl|thr|squ*|str}eak.", "hint": "Listen: squeak."},
+            {"say": "The rope was very strong.", "text": "The rope was very {spl|thr|squ|str*}ong.", "hint": "Listen: strong."},
+            {"say": "Don’t strain your eyes in the dark.", "text": "Don’t {spl|thr|squ|str*}ain your eyes in the dark.", "hint": "Listen: strain."},
+            {"say": "Cars lined up on the street.", "text": "Cars lined up on the {spl|thr|squ|str*}eet.", "hint": "Listen: street."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "icon": "✏️",
+      "parts": [
+        {
+          "id": "super-nouns",
+          "title": "Super-Sized Sentences",
+          "remember": {"title": "Super-Sized Sentences", "lines": ["A basic sentence has a noun and a verb.", "We make it super-sized by adding adjectives: what kind? An adverb: how? And the setting: when? where?", "The dog barked. The small brown dog barked loudly in the yard last night."]},
+          "instruction": "Tap the two nouns.",
+          "type": "tapWords",
+          "word": "noun",
+          "hint": "A noun names a person, a place, or a thing.",
+          "items": [
+            {"text": "The girl cleaned her room.", "targets": ["girl", "room"]}
+          ]
+        },
+        {
+          "id": "super-verb",
+          "title": "Super-Sized Sentences",
+          "instruction": "Now tap the verb.",
+          "type": "tapWords",
+          "word": "verb",
+          "hint": "The verb tells what the girl did.",
+          "items": [
+            {"text": "The girl cleaned her room.", "targets": ["cleaned"]}
+          ]
+        },
+        {
+          "id": "super-organizer",
+          "title": "Complete the Organizer",
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"img": "g3_clean.jpg", "q": "Which word is an adjective for girl?", "options": ["little", "quickly", "yesterday"], "answer": 0, "hint": "An adjective tells what kind."},
+            {"q": "Which word is an adjective for room?", "options": ["slowly", "messy", "upstairs"], "answer": 1, "hint": "What kind of room?"},
+            {"q": "Which word tells how? It is an adverb.", "options": ["carefully", "messy", "room"], "answer": 0, "hint": "Adverbs often end in ly."},
+            {"q": "Which words tell when?", "options": ["in her bedroom", "this morning", "very happy"], "answer": 1, "hint": "When did she clean?"},
+            {"q": "Which words tell where?", "options": ["at home", "slowly", "tiny"], "answer": 0, "hint": "Where did she clean?"}
+          ]
+        },
+        {
+          "id": "super-build",
+          "title": "Write Your Super-Sized Sentence",
+          "instruction": "Tap the words in order to build a super-sized sentence.",
+          "type": "builder",
+          "items": [
+            {"answer": "The little girl carefully cleaned her messy room this morning.", "tiles": ["The", "little", "girl", "carefully", "cleaned", "her", "messy", "room", "this", "morning."]}
+          ]
+        },
+        {
+          "id": "hooks",
+          "title": "Question Hooks",
+          "remember": {"title": "Question Hooks", "lines": ["A hook is the first sentence of a paragraph. It grabs the reader’s attention.", "A question hook has three parts: asking words, plus verb, plus story idea.", "Have you ever, woken up, to a cluttered room and decided to clean it?"]},
+          "instruction": "Story idea: I woke up early in the morning, and I cleaned my cluttered room.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which sentence is a question hook for this story idea?", "options": ["I woke up early.", "Have you ever woken up to a messy room and decided to clean it?", "Clean your room now!"], "answer": 1, "hint": "A hook is a question that grabs attention."},
+            {"q": "Which sentence is also a good question hook?", "options": ["Do you know how good it feels to wake up to a tidy room?", "My room is big.", "What a messy room!"], "answer": 0, "hint": "Look for asking words, a verb, and the story idea."},
+            {"q": "In the hook, Have you ever woken up to a cluttered room, which part are the asking words?", "options": ["woken up", "Have you ever", "a cluttered room"], "answer": 1, "hint": "The asking words start the question."}
+          ]
+        },
+        {
+          "id": "narrative-room",
+          "title": "Make the Paragraph Better",
+          "remember": {"title": "A Narrative Paragraph", "lines": ["A narrative paragraph has a title, a hook, events in order with sequence words, and a concluding sentence that ends the story.", "Sequence words: first, next, then, finally."]},
+          "instruction": "Build a paragraph about organizing your room.",
+          "type": "mcq",
+          "items": [
+            {"write": "title", "q": "Choose a title.", "options": ["My Tidy Room", "Organizing Day"], "open": true},
+            {"write": "opening", "q": "Choose a hook.", "options": ["Have you ever cleaned a really messy room?", "Do you know how good a tidy room feels?"], "open": true},
+            {"write": "facts", "q": "Last Saturday, I decided to organize my messy room. ___, I picked up my toys and put them in their boxes.", "sentence": "Last Saturday, I decided to organize my messy room. ___, I picked up my toys and put them in their boxes.", "options": ["Finally", "First"], "answer": 1, "hint": "This is the first thing I did."},
+            {"write": "facts", "q": "___, I folded my clothes and placed them neatly in the closet.", "options": ["Next", "First"], "answer": 0, "hint": "This comes after the first step."},
+            {"write": "facts", "q": "___, I arranged my books on the shelf and made my bed.", "options": ["First", "Finally"], "answer": 1, "hint": "This is the last thing I did."},
+            {"write": "closing", "q": "Choose a concluding sentence.", "options": ["In the end, my room looked neat, and I felt proud.", "Now I keep my room tidy every day."], "open": true}
+          ]
+        },
+        {
+          "id": "room-paragraph",
+          "title": "My Paragraph",
+          "instruction": "Listen to your paragraph. Then check your work.",
+          "type": "paragraph",
+          "checklist": ["I wrote a title.", "I wrote a hook.", "I used sequence words.", "I wrote a concluding sentence."]
+        }
+      ]
+    },
+    {
+      "id": "home1",
+      "title": "Home Practice: The Lost Feather",
+      "icon": "🪶",
+      "parts": [
+        {
+          "id": "feather-read",
+          "title": "The Lost Feather",
+          "instruction": "Listen to the story. Tap any word to hear it.",
+          "type": "story",
+          "genre": "Revise at home. Read the story and answer the questions.",
+          "think": "Think: What does Nora do with the feather?",
+          "paragraphs": [
+            {"text": "Nora found a bright blue feather lying on her windowsill. It shimmered strangely, as if it carried a secret. Curious, she placed it in her pocket and went outside. Suddenly, a tiny gust of wind circled her and lifted leaves in a spiral.", "img": "g3_feather.jpg"},
+            {"text": "The wind whispered softly, “Return the feather to the tallest tree.” Nora felt nervous but excited. She followed the swirling wind to the old oak in the park."},
+            {"text": "When she placed the feather on the highest branch she could reach, the wind settled. A warm breeze wrapped around her like a hug. Nora smiled proudly. She had done the right thing."}
+          ]
+        },
+        {
+          "id": "feather-elements",
+          "title": "Story Elements",
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Who are the characters?", "options": ["Nora and the wind", "Nora and her father", "Milo and Nora"], "answer": 0, "hint": "Who talks to Nora?"},
+            {"q": "What is the problem?", "options": ["Nora lost her pocket.", "Nora had a feather that needed to go back to the tallest tree.", "Nora could not find the park."], "answer": 1, "hint": "What did the wind tell Nora to do?"},
+            {"q": "What is the solution?", "options": ["She followed the wind and placed the feather on the oak.", "She kept the feather in her pocket.", "She threw the feather away."], "answer": 0, "hint": "What made the wind settle?"},
+            {"q": "What is the moral?", "options": ["Feathers are pretty.", "Doing the right thing feels good.", "Wind is strong."], "answer": 1, "hint": "How did Nora feel at the end?"},
+            {"q": "Why did the wind whisper to Nora?", "options": ["It wanted to play a game.", "It wanted the feather returned to the tallest tree.", "It wanted Nora to go home."], "answer": 1, "hint": "Read what the wind said."},
+            {"q": "What do you think the feather belonged to?", "options": ["a bird, because it was a bright blue feather", "a magical creature, because it shimmered strangely"], "open": true}
+          ]
+        },
+        {
+          "id": "feather-order",
+          "title": "Put the Events in Order",
+          "instruction": "Tap the events in the correct order.",
+          "type": "order",
+          "labels": ["First", "Next", "Then", "Finally"],
+          "items": [
+            "Nora found a shimmering feather.",
+            "A wind spiral appeared and whispered to her.",
+            "Nora returned the feather to the tree.",
+            "Nora felt proud that she did the right thing."
+          ],
+          "hint": "The wind whispered before Nora went to the tree."
+        },
+        {
+          "id": "feather-mcq",
+          "title": "Choose the Correct Answer",
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "The genre is ___", "options": ["fantasy", "biography", "realistic fiction"], "answer": 0, "hint": "Can the wind really talk?"},
+            {"q": "In paragraph 2, Nora feels mostly ___", "options": ["angry", "excited and nervous", "sleepy"], "answer": 1, "hint": "Read paragraph 2 again."},
+            {"q": "The wind wanted Nora to ___", "options": ["hide the feather", "return the feather", "throw the feather"], "answer": 1, "hint": "Return the feather to the tallest tree."},
+            {"q": "We can conclude that Nora learned ___", "options": ["doing the right thing feels good.", "feathers are magical.", "trees can talk."], "answer": 0, "hint": "Nora smiled proudly."}
+          ]
+        },
+        {
+          "id": "feather-vocab",
+          "title": "Vocabulary",
+          "instruction": "Choose the synonym.",
+          "type": "mcq",
+          "items": [
+            {"q": "The feather shimmered. What does shimmered mean?", "options": ["glowed", "faded", "broke"], "answer": 0, "hint": "It was bright and shiny."},
+            {"q": "Nora followed the swirling wind. What does swirling mean?", "options": ["gentle", "twirling", "slow"], "answer": 1, "hint": "The leaves went around in a spiral."},
+            {"q": "She felt proud. What does proud mean?", "options": ["embarrassed", "pleased", "worried"], "answer": 1, "hint": "She smiled. She did the right thing."}
+          ]
+        },
+        {
+          "id": "feather-subject",
+          "title": "Complete Subject",
+          "instruction": "Choose the complete subject.",
+          "type": "mcq",
+          "items": [
+            {"q": "The swirling wind lifted the leaves.", "options": ["The swirling wind", "The swirling", "lifted the leaves"], "answer": 0, "hint": "What lifted the leaves?"},
+            {"q": "Nora climbed the tall tree.", "options": ["Nora climbed", "Nora", "the tall tree"], "answer": 1, "hint": "Who climbed?"},
+            {"q": "The old oak stood quietly in the park.", "options": ["The old", "stood quietly", "The old oak"], "answer": 2, "hint": "What stood in the park?"},
+            {"q": "The bright feather sparkled beautifully.", "options": ["The bright feather", "sparkled beautifully", "The bright"], "answer": 0, "hint": "What sparkled?"}
+          ]
+        },
+        {
+          "id": "feather-simple-subject",
+          "title": "Simple Subject",
+          "instruction": "Tap the simple subject.",
+          "type": "tapWords",
+          "word": "simple subject",
+          "hint": "Find the main noun that the sentence is about.",
+          "items": [
+            {"text": "The magical feather floated away.", "targets": ["feather"]},
+            {"text": "Her brave choice mattered.", "targets": ["choice"]},
+            {"text": "A soft breeze touched her face.", "targets": ["breeze"]},
+            {"text": "The blue feather shimmered.", "targets": ["feather"]}
+          ]
+        },
+        {
+          "id": "feather-simple-predicate",
+          "title": "Simple Predicate",
+          "instruction": "Tap the simple predicate.",
+          "type": "tapWords",
+          "word": "simple predicate",
+          "hint": "Find the main verb.",
+          "items": [
+            {"text": "The wind whispered gently.", "targets": ["whispered"]},
+            {"text": "Nora smiled proudly.", "targets": ["smiled"]},
+            {"text": "The leaves danced around her.", "targets": ["danced"]},
+            {"text": "The old oak swayed slowly.", "targets": ["swayed"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home2",
+      "title": "Home Practice: Grammar, Phonics, Writing",
+      "icon": "🏠",
+      "parts": [
+        {
+          "id": "home-types",
+          "title": "Types of Sentences",
+          "instruction": "What type of sentence is it?",
+          "type": "mcq",
+          "items": [
+            {"q": "What did the wind tell her to do?", "options": ["statement", "question", "command", "exclamation"], "answer": 1, "hint": "It asks something."},
+            {"q": "Return the feather now.", "options": ["statement", "question", "command", "exclamation"], "answer": 2, "hint": "It gives an order."},
+            {"q": "The wind whispered softly.", "options": ["statement", "question", "command", "exclamation"], "answer": 0, "hint": "It tells something."},
+            {"q": "What a magical moment!", "options": ["statement", "question", "command", "exclamation"], "answer": 3, "hint": "It shows strong feeling."}
+          ]
+        },
+        {
+          "id": "home-endmarks",
+          "title": "Add the End Mark",
+          "instruction": "Choose the end mark.",
+          "type": "mcq",
+          "items": [
+            {"q": "The feather sparkles ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "hint": "It tells something."},
+            {"q": "Did you see the leaves spin ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 1, "hint": "It asks something."},
+            {"q": "Put the feather on the branch ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 0, "accept": [0, 2], "hint": "It is a command."},
+            {"q": "What a strong wind that was ___", "options": ["period .", "question mark ?", "exclamation mark !"], "answer": 2, "hint": "It shows strong feeling."}
+          ]
+        },
+        {
+          "id": "home-vowels",
+          "title": "Short Vowels",
+          "instruction": "Listen. Tap the missing vowel.",
+          "type": "inline",
+          "items": [
+            {"say": "A gust of wind lifted the leaves.", "text": "A gust of w{a|e|i*|o|u}nd lifted the leaves.", "hint": "Listen: wind."},
+            {"say": "The old tree has a thick trunk.", "text": "The old tree has a thick tr{a|e|i|o|u*}nk.", "hint": "Listen: trunk."},
+            {"say": "Nora put the feather in her pocket.", "text": "Nora put the feather in her p{a|e|i|o*|u}cket.", "hint": "Listen: pocket."},
+            {"say": "She ran fast to the park.", "text": "She ran f{a*|e|i|o|u}st to the park.", "hint": "Listen: fast."},
+            {"say": "Nora sat on a bench to rest.", "text": "Nora sat on a bench to r{a|e*|i|o|u}st.", "hint": "Listen: rest."}
+          ]
+        },
+        {
+          "id": "home-long",
+          "title": "Long Vowel Digraphs",
+          "instruction": "Choose the word with the long vowel sound.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which word has a long vowel sound?", "options": ["coat", "cot", "cut"], "answer": 0, "hint": "Two vowels together: the first one says its name."},
+            {"q": "Which word has a long vowel sound?", "options": ["fit", "feet", "fat"], "answer": 1, "hint": "Two vowels together: the first one says its name."},
+            {"q": "Which word has a long vowel sound?", "options": ["ran", "run", "rain"], "answer": 2, "hint": "Two vowels together: the first one says its name."},
+            {"q": "Which word has a long vowel sound?", "options": ["leaf", "left", "loft"], "answer": 0, "hint": "Two vowels together: the first one says its name."}
+          ]
+        },
+        {
+          "id": "narrative-picnic",
+          "title": "Make the Paragraph Better",
+          "remember": {"title": "A Narrative Paragraph", "lines": ["A narrative paragraph has a title, a hook, events in order with sequence words, and a concluding sentence that ends the story."]},
+          "instruction": "Build a paragraph about a picnic with your family.",
+          "type": "mcq",
+          "items": [
+            {"write": "title", "q": "Choose a title.", "options": ["Our Family Picnic", "A Day in the Park"], "open": true},
+            {"write": "opening", "q": "Choose a hook.", "options": ["Have you ever had a picnic with your whole family?", "Do you know what makes a perfect day in the park?"], "open": true},
+            {"write": "facts", "q": "Last Sunday, my family and I went on a picnic in a beautiful park. ___, we spread our blanket under a big tree and unpacked our food.", "sentence": "Last Sunday, my family and I went on a picnic in a beautiful park. ___, we spread our blanket under a big tree and unpacked our food.", "options": ["First", "Finally"], "answer": 0, "hint": "This is the first thing we did."},
+            {"write": "facts", "q": "___, we enjoyed delicious sandwiches and fresh fruit together.", "options": ["First", "Next"], "answer": 1, "hint": "This comes after the first step."},
+            {"write": "facts", "q": "___, we played fun games and took pictures of our happy moments.", "options": ["Finally", "First"], "answer": 0, "hint": "This is the last thing we did."},
+            {"write": "closing", "q": "Choose a concluding sentence.", "options": ["It was the best picnic ever, and I can’t wait for the next one.", "We went home tired but very happy."], "open": true}
+          ]
+        },
+        {
+          "id": "picnic-paragraph",
+          "title": "My Paragraph",
+          "instruction": "Listen to your paragraph. Then check your work.",
+          "type": "paragraph",
+          "checklist": ["I wrote a title.", "I wrote a hook.", "I used sequence words.", "I wrote a concluding sentence."]
+        }
+      ]
+    }
+  ]
+}

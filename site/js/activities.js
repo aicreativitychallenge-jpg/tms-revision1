@@ -232,7 +232,8 @@ class SectionRunner {
     const score = scored.filter(r => r.ok).length;
     const pct = total ? score / total : 1;
     const stars = pct >= 0.9 ? 3 : pct >= 0.6 ? 2 : 1;
-    const writing = this.writing.opening ? [this.writing.opening, ...this.writing.facts, this.writing.closing].filter(Boolean).join(" ") : undefined;
+    const body = [this.writing.opening, ...this.writing.facts, this.writing.closing].filter(Boolean).join(" ");
+    const writing = body ? (this.writing.title ? this.writing.title + ": " : "") + body : undefined;
     this.onFinish({
       bookletId: this.booklet.id,
       sectionId: this.section.id,
@@ -869,7 +870,7 @@ const TYPES = {
     const w = this.writing;
     const sentences = [w.opening, ...w.facts, w.closing].filter(Boolean);
     const text = sentences.join(" ");
-    box.innerHTML = `
+    box.innerHTML = `${w.title ? `<h2 class="say-line">${U.spk(w.title, "sm")}<span class="txt">${U.esc(w.title)}</span></h2>` : ""}
       <div class="say-line">${U.spk(text)}<div class="txt para">${Speech.wrap(text)}</div></div>
       <h3 style="margin-top:18px">Check your writing</h3>
       ${part.checklist.map((c, i) => `<button type="button" class="check-item" data-i="${i}"><span class="box"></span><span>${U.esc(c)}</span></button>`).join("")}

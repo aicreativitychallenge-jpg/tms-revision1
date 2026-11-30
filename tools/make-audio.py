@@ -153,7 +153,7 @@ def booklet_texts(b):
             for it in p.get("items", []):
                 if not isinstance(it, dict): continue
                 slot = it.get("write") or p.get("write")
-                if not slot or (it.get("path") and it.get("path") != path): continue
+                if slot not in ("opening", "facts", "closing") or (it.get("path") and it.get("path") != path): continue
                 if p["type"] == "builder": alts = [it["answer"]]
                 elif p["type"] == "mcq":
                     tpl = it.get("sentence") or it["q"]
