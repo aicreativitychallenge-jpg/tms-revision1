@@ -1,0 +1,504 @@
+{
+  "id": "g1-t1-english",
+  "grade": 1,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Quest Level A",
+  "subtitle": "Unit 1 Special Me! • Unit 2 Home Is Special!",
+  "sections": [
+    {
+      "id": "words",
+      "title": "Words to Remember",
+      "icon": "🐾",
+      "parts": [
+        {
+          "id": "words-a",
+          "title": "Picture Vocabulary",
+          "instruction": "Tap each baby animal. Listen and say its name.",
+          "type": "flashcards",
+          "items": [
+            {"word": "puppy", "img": "puppy.jpg"},
+            {"word": "kitten", "img": "kitten.jpg"},
+            {"word": "calf", "img": "calf.jpg"},
+            {"word": "duckling", "img": "duckling.jpg"},
+            {"word": "cub", "img": "cub.jpg"},
+            {"word": "joey", "img": "joey.jpg"}
+          ]
+        },
+        {
+          "id": "words-a2",
+          "title": "Find the Baby Animal",
+          "instruction": "Listen. Tap the right picture.",
+          "type": "pickPicture",
+          "choices": [
+            {"word": "puppy", "img": "puppy.jpg"},
+            {"word": "kitten", "img": "kitten.jpg"},
+            {"word": "calf", "img": "calf.jpg"},
+            {"word": "duckling", "img": "duckling.jpg"},
+            {"word": "cub", "img": "cub.jpg"},
+            {"word": "joey", "img": "joey.jpg"}
+          ],
+          "items": [
+            {"q": "Tap the joey.", "answer": "joey"},
+            {"q": "Tap the kitten.", "answer": "kitten"},
+            {"q": "Tap the cub.", "answer": "cub"},
+            {"q": "Tap the duckling.", "answer": "duckling"},
+            {"q": "Tap the calf.", "answer": "calf"},
+            {"q": "Tap the puppy.", "answer": "puppy"}
+          ]
+        },
+        {
+          "id": "words-b",
+          "title": "Big Lesson Words",
+          "instruction": "Read the meaning. Then finish the sentence.",
+          "type": "mcq",
+          "items": [
+            {
+              "learn": {"word": "care", "meaning": "Care means to help and look after someone.", "img": "care.jpg"},
+              "q": "I care for my ___.",
+              "options": ["puppy", "baby sister", "grandma"],
+              "open": true
+            },
+            {
+              "learn": {"word": "protect", "meaning": "Protect means to keep someone safe.", "img": "protect.jpg"},
+              "q": "A mother duck can protect her ___.",
+              "options": ["ducklings", "pond", "nest"],
+              "answer": 0,
+              "hint": "Who does the mother duck keep safe? Her babies!"
+            },
+            {
+              "learn": {"word": "safe", "meaning": "Safe means away from danger.", "img": "safe.jpg"},
+              "q": "I feel safe when ___.",
+              "options": ["I am with my family", "I am at home", "my teacher is with me"],
+              "open": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "title": "Read the Story",
+      "icon": "📖",
+      "parts": [
+        {
+          "id": "story-read",
+          "title": "Safe at the Park",
+          "instruction": "Listen to the story. Tap any word to hear it.",
+          "type": "story",
+          "genre": "A realistic fiction story is made up, but it is about things that can happen every day.",
+          "think": "Think: How do the animal parents care for their babies?",
+          "paragraphs": [
+            {"text": "It is early in the morning. Lina and Dad go to the park."},
+            {"text": "First, they look up at a big tree. A mother bird sits in her nest. Her babies are under her. She keeps them warm.", "img": "story_bird.jpg"},
+            {"text": "“Can I see the babies?” asks Lina. “Not now,” says Dad. “Let them sleep.”"},
+            {"text": "Next, they sit on the grass. A mother cat sits in the sun with two kittens. One kitten runs into the tall grass. The mother cat gets it with her mouth and takes it back."},
+            {"text": "Then, they walk to the pond. Ducklings follow their mother in a line. Lina and Dad count them. One, two, three. But one more duckling is in the grass. It is not with its mother.", "img": "story_ducks.jpg"},
+            {"text": "Just then, a big dog runs to the pond. “Oh no!” says Lina."},
+            {"text": "The mother duck gets out of the water. She stays close to her baby. She does not run. The dog runs away. Now all the ducklings follow her in a line."},
+            {"text": "“The mother duck can protect her babies,” says Lina."},
+            {"text": "“Yes,” says Dad. “Animal parents care for their babies. They keep them safe.”"},
+            {"text": "“And you care for me,” says Lina. “We care for each other,” says Dad."},
+            {"text": "Last, Lina and Dad walk home together."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "understand",
+      "title": "I Understand the Story",
+      "icon": "💡",
+      "parts": [
+        {
+          "id": "und-a",
+          "title": "Story Elements",
+          "remember": {
+            "title": "A story has:",
+            "lines": ["Characters — Who is in the story?", "Setting — Where does the story happen?", "Events — What happens in the story?"]
+          },
+          "instruction": "Look back at the story. Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Who is the story about?", "options": ["Lina and Dad", "Lina and Mom", "A boy and his dog"], "answer": 0, "hint": "Look at the first sentence of the story."},
+            {"q": "Where does the story happen?", "options": ["At school", "At the park", "At the beach"], "answer": 1, "hint": "Lina and Dad go to the ..."},
+            {"q": "Name two animal families that Lina and Dad see. Tap two.", "options": ["bird", "lion", "duck", "kangaroo"], "answers": [0, 2], "need": 2, "hint": "Think about the tree and the pond."}
+          ]
+        },
+        {
+          "id": "und-b",
+          "title": "Choose the Correct Answer",
+          "instruction": "Look back at the story. Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What does the mother bird do?", "options": ["She brings food to her babies.", "She keeps her babies warm.", "She swims with her babies."], "answer": 1, "hint": "The babies are under her."},
+            {"q": "Why does the mother cat take her kitten back?", "options": ["Her kitten runs into the tall grass.", "She wants to play with it in the sun.", "A big dog runs to her kittens."], "answer": 0, "hint": "Where did one kitten run?"},
+            {"q": "How many ducklings does the mother duck have?", "options": ["3", "4", "5"], "answer": 1, "hint": "Lina counts one, two, three. But one more is in the grass!"},
+            {"q": "Why does Dad say, “Let them sleep”?", "options": ["He does not want Lina to wake the babies.", "He wants to go home.", "He cannot see the nest."], "answer": 0, "hint": "The baby birds are sleeping under their mother."},
+            {"q": "Why does Lina say, “And you care for me”?", "options": ["Dad wants to go home.", "Dad keeps her safe, like the animal parents.", "Dad likes the ducks."], "answer": 1, "hint": "Animal parents keep their babies safe. Who keeps Lina safe?"},
+            {"q": "What is the genre of Safe at the Park?", "options": ["It is a poem. It has rhyming words.", "It is a photo essay. It tells facts with real photos.", "It is realistic fiction. It can happen in real life."], "answer": 2, "hint": "The story is made up, but it can happen every day."}
+          ]
+        },
+        {
+          "id": "und-c1",
+          "title": "Sequence of Events",
+          "remember": {
+            "title": "Good readers tell what happens in order.",
+            "lines": ["They use First, Next, Then, Last."]
+          },
+          "instruction": "Tap the events in the order they happen.",
+          "type": "order",
+          "labels": ["First", "Next", "Then", "Last"],
+          "items": [
+            "Lina asks to see the baby birds.",
+            "A kitten runs into the tall grass.",
+            "A big dog runs to the pond.",
+            "Lina and Dad walk home together."
+          ],
+          "hint": "Look at the story again: the tree, the grass, the pond, then home."
+        },
+        {
+          "id": "und-c2",
+          "title": "At the Pond",
+          "instruction": "What happens at the pond? Tap the events in order.",
+          "type": "order",
+          "labels": ["1", "2", "3", "4"],
+          "items": [
+            "Lina and Dad count the ducklings.",
+            "The mother duck gets out of the water.",
+            "The dog runs away.",
+            "All the ducklings follow the mother duck in a line."
+          ],
+          "hint": "Read the pond part of the story again."
+        },
+        {
+          "id": "und-d",
+          "title": "Problem and Solution",
+          "remember": {
+            "title": "Problem and Solution",
+            "lines": ["A problem is something that goes wrong.", "A solution is how the characters fix the problem."]
+          },
+          "instruction": "Choose the answers.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which two sentences tell the problem? Tap two.", "options": ["The little duckling is not with its mother.", "Lina and Dad count the ducklings.", "A big dog runs to the pond.", "Lina and Dad walk home together."], "answers": [0, 2], "need": 2, "hint": "A problem is something that goes wrong."},
+            {"q": "Which sentence tells the solution?", "options": ["Lina and Dad walk home together.", "The mother duck gets out of the water. She stays close to her baby and does not run.", "Lina and Dad count the ducklings."], "answer": 1, "hint": "How is the duckling kept safe?"}
+          ]
+        },
+        {
+          "id": "und-e",
+          "title": "Main Idea and Details",
+          "remember": {
+            "title": "Main Idea and Supporting Details",
+            "lines": ["The main idea tells what the story is mostly about.", "Supporting details tell more about the main idea."]
+          },
+          "instruction": "Choose the answers.",
+          "type": "mcq",
+          "items": [
+            {"q": "What is the main idea of the story?", "options": ["Lina and Dad like to walk in the park.", "Animal parents care for their babies and keep them safe.", "A big dog runs to the pond and then runs away."], "answer": 1, "hint": "What do the bird, the cat and the duck all do?"},
+            {"q": "Tap the three details that support the main idea.", "options": ["A mother bird keeps her babies warm.", "Lina and Dad sit on the grass.", "The mother cat takes her kitten back.", "Lina and Dad walk to the pond.", "The mother duck stays close to her baby.", "Lina and Dad count the ducklings."], "answers": [0, 2, 4], "need": 3, "hint": "Find the sentences about animal parents caring for babies."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "I Know the Words",
+      "icon": "🔤",
+      "parts": [
+        {
+          "id": "voc-a",
+          "title": "Who Am I?",
+          "instruction": "Listen to the clue. Tap the baby animal.",
+          "type": "pickPicture",
+          "choices": [
+            {"word": "puppy", "img": "puppy.jpg"},
+            {"word": "kitten", "img": "kitten.jpg"},
+            {"word": "calf", "img": "calf.jpg"},
+            {"word": "duckling", "img": "duckling.jpg"},
+            {"word": "cub", "img": "cub.jpg"},
+            {"word": "joey", "img": "joey.jpg"}
+          ],
+          "items": [
+            {"q": "I live in my mother’s pouch. I am safe and warm there. Who am I?", "answer": "joey", "hint": "Which mother has a pouch? The kangaroo!"},
+            {"q": "I can stand and walk soon after I am born. My mother licks me. Who am I?", "answer": "calf", "hint": "I am a baby cow."},
+            {"q": "I can swim, but I still follow my mother in a line. Who am I?", "answer": "duckling", "hint": "Remember the pond in the story."},
+            {"q": "I wrestle and play. One day, I will hunt with my family. Who am I?", "answer": "cub", "hint": "I am a baby lion."}
+          ]
+        },
+        {
+          "id": "voc-b",
+          "title": "Use the Big Lesson Words",
+          "instruction": "Tap the word that fits. You can use a word more than once.",
+          "type": "fill",
+          "bank": ["care", "protect", "safe"],
+          "reuse": true,
+          "items": [
+            {"text": "Lina and Dad ___ for each other.", "answer": "care", "hint": "They look after each other."},
+            {"text": "The mother duck does not run. She wants to ___ her duckling.", "answer": "protect", "hint": "She wants to keep it safe."},
+            {"text": "A big dog runs to the pond. The little duckling is not ___.", "answer": "safe", "hint": "The duckling is in danger."},
+            {"text": "Animal parents ___ for their babies in different ways.", "answer": "care", "hint": "They help and look after them."}
+          ]
+        },
+        {
+          "id": "voc-c",
+          "title": "Which Word Makes Sense?",
+          "instruction": "Tap the word that makes sense.",
+          "type": "inline",
+          "items": [
+            {"text": "The little {kitten|cub*} will grow up to be a lion.", "hint": "A baby lion is called a ..."},
+            {"text": "A {calf*|puppy} can stand and walk soon after it is born.", "hint": "Remember the Who Am I clues."},
+            {"text": "Lina can see a {duckling*|chick} swim in the pond.", "hint": "Which baby swims?"},
+            {"text": "The joey is {safe*|cold} in its mother’s warm pouch.", "hint": "The pouch is warm!"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns",
+      "title": "Naming Words: Nouns",
+      "icon": "🏷️",
+      "parts": [
+        {
+          "id": "noun-a",
+          "title": "Find the Naming Word",
+          "remember": {
+            "title": "Nouns",
+            "lines": ["Some words name people, animals, places, or things.", "These words are called nouns.", "People: dad, teacher. Animals: duck, cub. Places: park, pond. Things: nest, pouch."]
+          },
+          "instruction": "Tap the naming word. Then tell what it names.",
+          "type": "nounKind",
+          "kinds": ["a person", "an animal", "a place", "a thing"],
+          "items": [
+            {"text": "The kitten plays.", "noun": "kitten", "kind": "an animal"},
+            {"text": "The park is quiet.", "noun": "park", "kind": "a place"},
+            {"text": "The nest is big.", "noun": "nest", "kind": "a thing"},
+            {"text": "My sister smiles.", "noun": "sister", "kind": "a person"},
+            {"text": "The pond is cold.", "noun": "pond", "kind": "a place"},
+            {"text": "The cub can play.", "noun": "cub", "kind": "an animal"},
+            {"text": "The pouch is warm.", "noun": "pouch", "kind": "a thing"},
+            {"text": "The teacher reads.", "noun": "teacher", "kind": "a person"}
+          ]
+        },
+        {
+          "id": "noun-b",
+          "title": "Sort the Nouns",
+          "instruction": "Tap a word, then tap the right box.",
+          "type": "sort",
+          "bins": ["Person", "Animal", "Place", "Thing"],
+          "items": [
+            {"w": "duckling", "bin": "Animal"}, {"w": "pond", "bin": "Place"}, {"w": "mom", "bin": "Person"},
+            {"w": "nest", "bin": "Thing"}, {"w": "park", "bin": "Place"}, {"w": "cub", "bin": "Animal"},
+            {"w": "teacher", "bin": "Person"}, {"w": "egg", "bin": "Thing"}, {"w": "kitchen", "bin": "Place"},
+            {"w": "calf", "bin": "Animal"}, {"w": "food", "bin": "Thing"}, {"w": "child", "bin": "Person"}
+          ]
+        },
+        {
+          "id": "noun-c",
+          "title": "Which Noun Makes Sense?",
+          "instruction": "Tap the noun that makes sense.",
+          "type": "inline",
+          "items": [
+            {"text": "The chicks wait in the {nest*|pouch}.", "hint": "Baby birds live in a ..."},
+            {"text": "The joey stays in its mother’s {pouch*|nest}.", "hint": "A kangaroo mother has a ..."},
+            {"text": "The ducklings follow their mother into the {pond*|tree}.", "hint": "Ducks swim in water."},
+            {"text": "The mother cat feeds her {kittens*|calves}.", "hint": "Baby cats are called ..."},
+            {"text": "The {cub*|duckling} will grow up to hunt with its family.", "hint": "Lions hunt with their family."}
+          ]
+        },
+        {
+          "id": "noun-d",
+          "title": "One More Naming Word",
+          "instruction": "Find the word that belongs in each group.",
+          "type": "mcq",
+          "items": [
+            {"q": "Person: dad, sister, and ...", "options": ["teacher", "pond", "nest"], "answer": 0, "hint": "Which one is a person?"},
+            {"q": "Animal: calf, joey, and ...", "options": ["park", "kitten", "cup"], "answer": 1, "hint": "Which one is an animal?"},
+            {"q": "Place: park, school, and ...", "options": ["mom", "egg", "kitchen"], "answer": 2, "hint": "Which one is a place you can go to?"},
+            {"q": "Thing: nest, cup, and ...", "options": ["ball", "cub", "dad"], "answer": 0, "hint": "Which one is a thing?"}
+          ]
+        },
+        {
+          "id": "noun-e",
+          "title": "Build a Sentence About the Story",
+          "instruction": "Tap the words in order to build the sentence.",
+          "type": "builder",
+          "items": [
+            {"answer": "Lina and Dad go to the park.", "tiles": ["Lina", "and", "Dad", "go", "to", "the", "park."], "nouns": ["Lina", "Dad", "park"]},
+            {"answer": "The mother duck protects her babies.", "tiles": ["The", "mother", "duck", "protects", "her", "babies."], "nouns": ["mother", "duck", "babies"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Action Words: Verbs",
+      "icon": "🏃",
+      "parts": [
+        {
+          "id": "verb-learn",
+          "title": "Action Words",
+          "remember": {
+            "title": "Verbs",
+            "lines": ["Some words tell what someone or something does.", "These words are called verbs. They are action words.", "Ask: What does it do?"]
+          },
+          "instruction": "Tap each picture to hear the action word.",
+          "type": "flashcards",
+          "items": [
+            {"word": "runs", "say": "A puppy runs.", "label": "A puppy runs.", "img": "v_puppy.jpg"},
+            {"word": "swims", "say": "A duck swims.", "label": "A duck swims.", "img": "v_duck.jpg"},
+            {"word": "feeds", "say": "A bird feeds its chick.", "label": "A bird feeds its chick.", "img": "v_bird.jpg"},
+            {"word": "hops", "say": "A kangaroo hops.", "label": "A kangaroo hops.", "img": "v_kangaroo.jpg"}
+          ]
+        },
+        {
+          "id": "verb-a",
+          "title": "Find the Verb",
+          "instruction": "Tap the action word in each sentence.",
+          "type": "tapWords",
+          "items": [
+            {"text": "The mother bird keeps her babies warm.", "targets": ["keeps"]},
+            {"text": "Lina smiles at Dad.", "targets": ["smiles"]},
+            {"text": "One kitten runs into the grass.", "targets": ["runs"]},
+            {"text": "Ducklings follow their mother.", "targets": ["follow"]},
+            {"text": "The joey drinks milk.", "targets": ["drinks"]},
+            {"text": "Dad walks to the pond.", "targets": ["walks"]}
+          ],
+          "hint": "Ask: What does it do?"
+        },
+        {
+          "id": "verb-b",
+          "title": "Which Action Word Makes Sense?",
+          "instruction": "Tap the action word that makes sense.",
+          "type": "inline",
+          "items": [
+            {"text": "The mother cat {licks*|feeds} her kitten to keep it clean.", "hint": "How does a cat clean her kitten?"},
+            {"text": "The mother bird {sits*|hops} on her babies to keep them warm.", "hint": "Remember the bird in the nest."},
+            {"text": "The chicks {wait*|swim} in the nest with open mouths.", "hint": "Can chicks swim in a nest?"},
+            {"text": "The mother bird {brings*|licks} food to her chicks.", "hint": "She carries the food to them."},
+            {"text": "Ducklings {follow*|feed} their mother in a line.", "hint": "They walk behind her."}
+          ]
+        },
+        {
+          "id": "verb-c",
+          "title": "Complete the Sentences",
+          "instruction": "Tap the word that fits. One word is not used.",
+          "type": "fill",
+          "bank": ["play", "build", "feed", "stand", "grow", "draw"],
+          "items": [
+            {"text": "Birds ___ nests for their babies.", "answer": "build", "hint": "How do birds make a nest?"},
+            {"text": "Mother cats ___ their kittens.", "answer": "feed", "hint": "They give them milk."},
+            {"text": "A calf can ___ soon after it is born.", "answer": "stand", "hint": "Remember the calf clue."},
+            {"text": "Lion cubs wrestle and ___.", "answer": "play", "hint": "Cubs have fun together."},
+            {"text": "Chicks eat food to ___.", "answer": "grow", "hint": "They get bigger."}
+          ]
+        },
+        {
+          "id": "verb-d",
+          "title": "Noun or Verb?",
+          "instruction": "First tap the noun. Then tap the verb.",
+          "type": "nounVerb",
+          "items": [
+            {"text": "The duck swims.", "noun": "duck", "verb": "swims"},
+            {"text": "Dad smiles.", "noun": "Dad", "verb": "smiles"},
+            {"text": "The puppy runs.", "noun": "puppy", "verb": "runs"},
+            {"text": "Birds sing.", "noun": "Birds", "verb": "sing"}
+          ]
+        },
+        {
+          "id": "verb-e",
+          "title": "What Can It Do?",
+          "instruction": "Look at the animal. Tap what it can do.",
+          "type": "mcq",
+          "items": [
+            {"img": "e_kitten.jpg", "q": "A kitten can ___.", "options": ["play", "fly", "swim"], "answer": 0, "hint": "Look! The kitten is playing with a butterfly."},
+            {"img": "e_bird.jpg", "q": "A bird can ___.", "options": ["bark", "fly", "hop"], "answer": 1, "hint": "Look at its wings."},
+            {"img": "e_dog.jpg", "q": "A dog can ___.", "options": ["fly", "swim", "bark"], "answer": 2, "hint": "Look at its open mouth. What sound does a dog make?"}
+          ]
+        },
+        {
+          "id": "verb-f",
+          "title": "Make Your Own Sentence",
+          "instruction": "Choose an animal and an action word.",
+          "type": "frame",
+          "items": [
+            {"frame": ["The", ["duck", "puppy", "kangaroo", "bird", "kitten"], "can", ["swim.", "run.", "hop.", "fly.", "play."]]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "I Can Write",
+      "icon": "✏️",
+      "parts": [
+        {
+          "id": "wr-a",
+          "title": "Fact Cards",
+          "remember": {
+            "title": "Write facts about an animal family",
+            "lines": ["A fact tells something true.", "A good paragraph has an opening sentence, fact sentences, and a closing sentence."]
+          },
+          "instruction": "Listen to the fact cards. Which animal family do you like?",
+          "type": "factcards",
+          "cards": [
+            {"title": "The Kangaroo Family", "img": "joey.jpg", "facts": ["A baby kangaroo is called a joey.", "A joey is very small when it is born.", "It stays in its mother’s pouch.", "It drinks milk in the pouch.", "When the joey is big, it hops out to play.", "When it is sleepy, it hops back in."]},
+            {"title": "The Lion Family", "img": "cub.jpg", "facts": ["A baby lion is called a cub.", "A mother lion can have two or three cubs.", "The cubs drink milk.", "They sleep close to their mother.", "The mother lion carries a cub with her mouth.", "Dad lions protect the family."]}
+          ]
+        },
+        {
+          "id": "wr-b",
+          "title": "Pick Your Animal Family",
+          "instruction": "Tap one animal family.",
+          "type": "choosePath",
+          "options": [
+            {"id": "kangaroo", "label": "kangaroo family", "img": "joey.jpg"},
+            {"id": "lion", "label": "lion family", "img": "cub.jpg"}
+          ]
+        },
+        {
+          "id": "wr-c",
+          "title": "Opening Sentence",
+          "instruction": "Put the words in order to make the opening sentence.",
+          "type": "builder",
+          "write": "opening",
+          "items": [
+            {"path": "kangaroo", "answer": "Kangaroo families are special.", "tiles": ["Kangaroo", "families", "are", "special."]},
+            {"path": "lion", "answer": "Lions live in families.", "tiles": ["Lions", "live", "in", "families."]}
+          ]
+        },
+        {
+          "id": "wr-d",
+          "title": "Fact Sentences",
+          "instruction": "Build three fact sentences. Use the fact card.",
+          "type": "builder",
+          "write": "facts",
+          "items": [
+            {"path": "kangaroo", "answer": "A baby kangaroo is called a joey.", "tiles": ["A", "baby", "kangaroo", "is", "called", "a", "joey."]},
+            {"path": "kangaroo", "answer": "The mother keeps the joey in her pouch.", "tiles": ["The", "mother", "keeps", "the", "joey", "in", "her", "pouch."]},
+            {"path": "kangaroo", "answer": "The baby drinks milk in the pouch.", "tiles": ["The", "baby", "drinks", "milk", "in", "the", "pouch."]},
+            {"path": "lion", "answer": "A baby lion is called a cub.", "tiles": ["A", "baby", "lion", "is", "called", "a", "cub."]},
+            {"path": "lion", "answer": "The mother carries the cub with her mouth.", "tiles": ["The", "mother", "carries", "the", "cub", "with", "her", "mouth."]},
+            {"path": "lion", "answer": "The baby sleeps close to its mother.", "tiles": ["The", "baby", "sleeps", "close", "to", "its", "mother."]}
+          ]
+        },
+        {
+          "id": "wr-e",
+          "title": "Closing Sentence",
+          "instruction": "Choose a closing sentence.",
+          "type": "mcq",
+          "write": "closing",
+          "items": [
+            {"q": "Which closing sentence do you like?", "options": ["Animal parents keep their babies safe.", "I like this animal family."], "open": true}
+          ]
+        },
+        {
+          "id": "wr-f",
+          "title": "My Paragraph",
+          "instruction": "Listen to your paragraph. Then check your work.",
+          "type": "paragraph",
+          "checklist": ["I wrote an opening sentence.", "I wrote three facts.", "I wrote a closing sentence.", "I started each sentence with a capital letter.", "I ended each sentence with a period."]
+        }
+      ]
+    }
+  ]
+}

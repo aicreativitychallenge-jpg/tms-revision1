@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher Dashboard — TMS Revision Quest</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/shield.png">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/teacher.css">
+</head>
+<body class="teacher">
+  <header class="topbar">
+    <a class="brand" href="teacher.html"><img src="img/shield.png" alt="TMS"><span class="name">Tahwita Modern School<small>Teacher Dashboard</small></span></a>
+    <div class="spacer"></div>
+    <a class="pill" href="index.html" style="text-decoration:none">Student site</a>
+    <button class="pill hidden" id="logout" type="button">Sign out</button>
+  </header>
+  <main id="t-app" class="wide"></main>
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-card"><button class="pill close" type="button" aria-label="Close">✖</button><div class="modal-body"></div></div></div>
+  <script src="js/api.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>
