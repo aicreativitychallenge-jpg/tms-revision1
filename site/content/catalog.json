@@ -41,7 +41,16 @@
     },
     {
       "grade": 4,
-      "booklets": []
+      "booklets": [
+        {
+          "id": "g4-t1-english",
+          "subject": "English",
+          "term": "Term I",
+          "title": "English Language Grade 4",
+          "file": "content/g4-t1-english.json",
+          "icon": "📒"
+        }
+      ]
     },
     {
       "grade": 5,

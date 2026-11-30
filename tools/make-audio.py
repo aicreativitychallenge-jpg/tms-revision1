@@ -94,6 +94,8 @@ def booklet_texts(b):
                     else:
                         lst = " and ".join(tg)
                         add(it["text"], it.get("hint"), f"{lst} are the {label}s.", f"The {label}s are: {lst}")
+            elif t == "write":
+                for it in items: add(it["prompt"], it.get("hint"), it.get("model"))
             elif t == "picSelect":
                 for it in items:
                     add(it["q"], it.get("hint"), "The answers are: " + ", ".join(it["answers"]), *[c["word"] for c in it["choices"]])

@@ -205,8 +205,9 @@
 
   function writingView(view, rows) {
     const items = rows.map(({ st, b }) => {
-      const w = Object.values(b).map(s => s.latest?.writing).find(Boolean);
-      return w ? `<div class="card" style="margin-bottom:12px"><h2>${esc(st.name)}</h2><div class="writing">${esc(w)}</div></div>` : "";
+      const parts = current.bk.sections.filter(sec => b[sec.id]?.latest?.writing)
+        .map(sec => `<h3 style="margin:12px 0 6px">${sec.icon} ${esc(sec.title)}</h3><div class="writing">${esc(b[sec.id].latest.writing)}</div>`);
+      return parts.length ? `<div class="card" style="margin-bottom:12px"><h2>${esc(st.name)}</h2>${parts.join("")}</div>` : "";
     }).join("");
     view.innerHTML = items || `<div class="note">No writing submitted yet.</div>`;
   }

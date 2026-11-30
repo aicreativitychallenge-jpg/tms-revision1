@@ -56,6 +56,7 @@ class SectionRunner {
     this.onFinish = onFinish;
     this.onExit = onExit;
     this.records = [];
+    this.writes = [];   // typed answers from "write" items
     this.writing = { path: null, opening: "", facts: [], closing: "" };
     this.partIdx = 0;
     this.itemIdx = 0;
@@ -214,12 +215,13 @@ class SectionRunner {
         Feedback.show("info", msg, { button: self.nextButton(), emoji: "👀" });
         return "reveal";
       },
-      open(answer) {
+      open(answer, msg) {
         if (done) return;
         done = true;
         Sfx.good();
         self.record(id, true, { tries: 1, answer, open: true });
-        Feedback.show("good", U.pick(["Lovely!", "Great choice!", "Nice!"]), { say: undefined, button: self.nextButton(), emoji: "😊" });
+        const text = msg || U.pick(["Lovely!", "Great choice!", "Nice!"]);
+        Feedback.show("good", text, { say: msg ? false : undefined, button: self.nextButton(), emoji: msg ? "📨" : "😊" });
       }
     };
   }
@@ -233,7 +235,9 @@ class SectionRunner {
     const pct = total ? score / total : 1;
     const stars = pct >= 0.9 ? 3 : pct >= 0.6 ? 2 : 1;
     const body = [this.writing.opening, ...this.writing.facts, this.writing.closing].filter(Boolean).join(" ");
-    const writing = body ? (this.writing.title ? this.writing.title + ": " : "") + body : undefined;
+    const para = body ? (this.writing.title ? this.writing.title + ": " : "") + body : "";
+    const typed = this.writes.map(w => `Q: ${w.q}\nA: ${w.a}`).join("\n\n");
+    const writing = [para, typed].filter(Boolean).join("\n\n") || undefined;
     this.onFinish({
       bookletId: this.booklet.id,
       sectionId: this.section.id,
@@ -255,7 +259,7 @@ class SectionRunner {
 }
 
 /* Types that show one item per screen */
-const PER_ITEM = new Set(["pickPicture", "picSelect", "mcq", "inline", "fill", "tapWords", "nounKind", "nounVerb", "builder", "frame"]);
+const PER_ITEM = new Set(["write", "pickPicture", "picSelect", "mcq", "inline", "fill", "tapWords", "nounKind", "nounVerb", "builder", "frame"]);
 
 /* What to say after a tapWords item (must match tools/make-audio.py) */
 function tapSay(targets, label, any) {
@@ -313,6 +317,39 @@ const TYPES = {
         answer: b.dataset.w
       });
     });
+  },
+
+  /* Open writing: the student types; the teacher reads it on the dashboard (not auto-marked) */
+  write(box, part, it, idx) {
+    const ctl = this.item(`${part.id}#${idx}`);
+    const min = it.minWords || 3;
+    box.innerHTML = `
+      ${it.img ? `<img class="q-img" src="${U.img(it.img)}" alt="">` : ""}
+      <div class="say-line q">${U.spk(it.prompt)}<span class="txt">${U.esc(it.prompt)}</span></div>
+      ${it.hint ? `<p class="muted say-line" style="font-size:17px">${U.spk(it.hint, "sm")}<span class="txt">💡 ${U.esc(it.hint)}</span></p>` : ""}
+      <textarea class="write-box" rows="${it.lines || 4}" maxlength="1500" placeholder="Type your answer here…" spellcheck="true"></textarea>
+      <div class="row" style="justify-content:space-between;margin-top:8px">
+        <span class="muted wc" style="font-size:15px">0 words</span>
+        <button class="btn green" type="button" data-send disabled>Done ✔</button>
+      </div>
+      <div class="model hidden"></div>`;
+    Speech.speak(it.prompt);
+    const ta = box.querySelector("textarea"), send = box.querySelector("[data-send]"), wc = box.querySelector(".wc");
+    const words = () => (ta.value.trim().match(/\S+/g) || []).length;
+    ta.addEventListener("input", () => { const n = words(); wc.textContent = n + (n === 1 ? " word" : " words"); send.disabled = n < min; });
+    send.onclick = () => {
+      if (ctl.done) return;
+      const text = ta.value.trim().replace(/\s+\n/g, "\n");
+      ta.readOnly = true; send.classList.add("hidden");
+      this.writes.push({ q: it.prompt, a: text });
+      if (it.model) {
+        const m = box.querySelector(".model");
+        m.classList.remove("hidden");
+        m.innerHTML = `<div class="remember" style="margin-top:14px"><h3>${U.spk(it.model, "sm")} 📝 Compare with an example answer</h3><p>${U.esc(it.model)}</p></div>`;
+      }
+      ctl.open(text.slice(0, 300), "Saved! Your teacher will read it.");
+      setTimeout(() => (box.querySelector(".model:not(.hidden)") || ta).scrollIntoView({ behavior: "smooth", block: "center" }), 300);
+    };
   },
 
   /* Tap all the pictures that match (e.g. words with the sh sound) */
@@ -871,7 +908,7 @@ const TYPES = {
     const sentences = [w.opening, ...w.facts, w.closing].filter(Boolean);
     const text = sentences.join(" ");
     box.innerHTML = `${w.title ? `<h2 class="say-line">${U.spk(w.title, "sm")}<span class="txt">${U.esc(w.title)}</span></h2>` : ""}
-      <div class="say-line">${U.spk(text)}<div class="txt para">${Speech.wrap(text)}</div></div>
+      ${text ? `<div class="say-line">${U.spk(text)}<div class="txt para">${Speech.wrap(text)}</div></div>` : ""}
       <h3 style="margin-top:18px">Check your writing</h3>
       ${part.checklist.map((c, i) => `<button type="button" class="check-item" data-i="${i}"><span class="box"></span><span>${U.esc(c)}</span></button>`).join("")}
       <div class="row no-print" style="margin-top:16px"><button class="btn light" type="button" data-print>🖨️ Print my writing</button></div>`;
@@ -884,6 +921,6 @@ const TYPES = {
     });
     box.querySelector("[data-print]").onclick = () => window.print();
     const el = box.querySelector(".para");
-    setTimeout(() => Speech.speakEl(el, box.querySelector(".spk")), 400);
+    if (el) setTimeout(() => Speech.speakEl(el, box.querySelector(".spk")), 400);
   }
 };

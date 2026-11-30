@@ -110,7 +110,7 @@ function sanitizeResult(b) {
     score: int(b.score, 1000), total: int(b.total, 1000), stars: int(b.stars, 3),
     seconds: int(b.seconds, 60 * 60 * 6),
     items,
-    writing: b.writing ? String(b.writing).slice(0, 2000) : undefined,
+    writing: b.writing ? String(b.writing).slice(0, 12000) : undefined,
     at: new Date().toISOString()
   };
 }

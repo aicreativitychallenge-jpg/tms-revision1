@@ -315,3 +315,8 @@ h2 { font-size: 26px; }
   body { background: #fff; }
   main { padding: 0; }
 }
+
+/* Writing box (Grades 4-9) */
+.write-box { width: 100%; margin-top: 14px; font: inherit; font-size: 20px; line-height: 1.5; padding: 12px 14px; border-radius: 14px; border: 3px solid var(--line); background: #fff; resize: vertical; }
+.write-box:focus { outline: none; border-color: var(--navy-2); }
+.write-box[readonly] { background: #f7f9fc; }

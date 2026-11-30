@@ -1,0 +1,338 @@
+{
+  "id": "g4-t1-english",
+  "grade": 4,
+  "term": "Term I",
+  "subject": "English",
+  "title": "English Language Grade 4",
+  "subtitle": "Revision Booklet",
+  "sections": [
+    {
+      "id": "read",
+      "title": "Hope in a Tall Tree",
+      "icon": "🦅",
+      "parts": [
+        {
+          "id": "hawk-read",
+          "title": "Hope in a Tall Tree: A True Rescue Story",
+          "instruction": "Read the true story carefully. Tap the speaker to listen.",
+          "type": "story",
+          "genre": "This is a true story, based on news reports from NBC Connecticut and the New Haven Register, May 2014.",
+          "think": "Think: Who helped the hawk, and how?",
+          "paragraphs": [
+            {"text": "On a spring afternoon in May 2014, workers at a car dealership in Wallingford, Connecticut, noticed something strange in a tall tree beside a busy road. A red-tailed hawk was hanging upside down about 50 feet above the ground! His legs were stuck in a crack in a dead part of the trunk, and he flapped his wings, but he could not pull himself free. Cars rushed past below him. The workers could not reach him, so they called A Place Called Hope for help.", "img": "g4_hawk.jpg"},
+            {"text": "A Place Called Hope is a rescue center in Killingworth, Connecticut. Todd Secki and his wife, Christine Cummings, started it behind their own home. Every year, hundreds of injured hawks, owls, and other birds are cared for there. Many of them get better and return to the wild."},
+            {"text": "Todd hurried to the tree. Even though he does not like heights, he put on a harness and used special climbing equipment to pull himself up the trunk, little by little. When he reached the hawk, he moved slowly and carefully so the frightened bird would stay calm. Todd has explained how rescued birds often react. “You get the feeling that these animals know that we are here to help,” he said. Gently, he freed the hawk’s legs from the crack. The hawk had only a few small scrapes. Todd brought him safely down and took him back to the center."},
+            {"text": "For the next few days, the team at A Place Called Hope cared for the hawk while his scrapes healed. Then they shared some good news: “His injuries are minor and he’s ready to go home.”"},
+            {"text": "That Monday evening, the team set him free. The hawk spread his wide wings, flashed his rusty-red tail, and flew back into the wild. Thanks to some caring workers and one brave climber, the hawk had a second chance."}
+          ]
+        },
+        {
+          "id": "genre-purpose",
+          "title": "Genre, Purpose, and Text Questions",
+          "remember": {"title": "Genre and Author’s Purpose", "lines": ["Narrative nonfiction tells a true story about real people, places, and events, using setting, characters, and plot.", "Realistic fiction is made up, but it could happen. Historical fiction is a made-up story set in the real past.", "Informational text gives facts, often with headings, diagrams, and captions.", "Authors write to inform, to entertain, or to persuade. Some texts have more than one purpose."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "What is the genre of the text, and which reason best justifies your choice?", "options": ["Realistic fiction, because it is a made-up story about events that could happen in real life.", "Narrative nonfiction, because it tells about a real event with real people, places, and dates, using story elements.", "Informational text, because it gives facts about hawks organized under headings with diagrams."], "answer": 1, "hint": "Look at the date, the real names, and the news reports at the end."},
+            {"q": "What was the author’s main purpose in writing Hope in a Tall Tree?", "options": ["To persuade readers to call a rescue center whenever they see a hawk.", "To inform and entertain: to tell an exciting true rescue and show how people can help wild animals.", "To explain to readers how to climb tall trees safely with special equipment."], "answer": 1, "hint": "Is it mostly a true, exciting story?"},
+            {"q": "Based on paragraph 1, why did the workers call A Place Called Hope?", "options": ["They wanted to keep the hawk as a pet at the dealership.", "The hawk was too high for them to reach, and the center rescues injured birds of prey.", "The hawk was blocking the cars on the busy road.", "They wanted the center to cut down the dead tree."], "answer": 1, "hint": "Go back to paragraph 1. Find the sentence with called."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "title": "True or False and Compare",
+      "icon": "✅",
+      "parts": [
+        {
+          "id": "true-false",
+          "title": "True or False",
+          "instruction": "Is the statement true or false?",
+          "type": "mcq",
+          "items": [
+            {"q": "The hawk was stuck in a tree about 50 feet above the ground.", "options": ["True", "False"], "answer": 0, "hint": "Check paragraph 1."},
+            {"q": "The hawk had a broken wing when Todd reached him.", "options": ["True", "False: the hawk had only a few small scrapes."], "answer": 1, "hint": "Check paragraph 3: what injuries did the hawk have?"},
+            {"q": "Todd Secki loves being high up in trees.", "options": ["True", "False: Todd does not like heights."], "answer": 1, "hint": "Check paragraph 3."},
+            {"q": "The team released the hawk on Monday evening.", "options": ["True", "False"], "answer": 0, "hint": "Check paragraph 5."}
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "Compare and Contrast",
+          "remember": {"title": "Compare and Contrast", "lines": ["To compare is to tell how two things are alike. Signal words: both, also, like.", "To contrast is to tell how they are different. Signal words: but, however, unlike."]},
+          "instruction": "Compare the hawk stuck in the tree with the hawk at the rescue center.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which sentence tells a difference?", "options": ["In the tree, the hawk was upside down and in danger, but at the center he was safe and resting.", "In both places, people were trying to help him.", "The hawk had wings in both places."], "answer": 0, "hint": "Look for the signal word but."},
+            {"q": "Which sentence tells a similarity?", "options": ["In the tree he was stuck, but at the center he could heal.", "In both places, he could not fly free in the wild.", "At the center he was calm, unlike in the tree."], "answer": 1, "hint": "Look for the signal word both."}
+          ]
+        },
+        {
+          "id": "opinion",
+          "title": "Your Opinion",
+          "instruction": "Write 2 to 3 complete sentences.",
+          "type": "write",
+          "items": [
+            {"prompt": "Was setting the hawk free better than keeping him safe at the center? Why or why not?", "hint": "Give your opinion, then a reason from the text.", "minWords": 12, "model": "Yes, setting the hawk free was better. A wild hawk needs to fly and hunt in its natural home. His injuries were minor, so he was ready to go back to the wild."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answers",
+      "title": "Complete Sentences and Character Traits",
+      "icon": "🧗",
+      "parts": [
+        {
+          "id": "complete",
+          "title": "Answering in Complete Sentences",
+          "remember": {"title": "Answering in Complete Sentences", "lines": ["Turn the question into the start of your answer. Then add a reason from the text.", "Why did Todd move slowly? Todd moved slowly because he wanted the frightened bird to stay calm."]},
+          "instruction": "Answer in a complete sentence.",
+          "type": "write",
+          "items": [
+            {"prompt": "Why couldn’t the workers rescue the hawk themselves?", "hint": "Start with: The workers couldn’t rescue the hawk because...", "minWords": 8, "model": "The workers couldn’t rescue the hawk because he was about 50 feet up, and they did not have climbing equipment."},
+            {"prompt": "Why do you think Todd climbed the tree even though he does not like heights?", "hint": "Start with: I think Todd climbed the tree because...", "minWords": 8, "model": "I think Todd climbed the tree because he cared more about saving the hawk than about his fear."}
+          ]
+        },
+        {
+          "id": "traits",
+          "title": "Character Traits",
+          "remember": {"title": "Character Traits", "lines": ["A character trait describes what a person is like inside, such as brave, patient, or caring.", "Prove each trait with text evidence: something the person says or does in the text."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "Which two traits describe Todd? Tap two.", "options": ["brave", "lazy", "caring", "rude"], "answers": [0, 2], "need": 2, "hint": "Think about what Todd did for the hawk."},
+            {"q": "Which text evidence shows that Todd is brave?", "options": ["He climbed 50 feet even though he does not like heights.", "He started a rescue center behind his home.", "The hawk flew back into the wild."], "answer": 0, "hint": "Brave means doing something even when you are afraid."},
+            {"q": "Which text evidence shows that Todd is caring?", "options": ["Cars rushed past below him.", "He moved slowly and carefully so the frightened bird would stay calm.", "He put on a harness."], "answer": 1, "hint": "Caring means thinking about how others feel."}
+          ]
+        },
+        {
+          "id": "trait-paragraph",
+          "title": "Write About Todd",
+          "instruction": "Write a paragraph about Todd.",
+          "type": "write",
+          "items": [
+            {"prompt": "Start with a topic sentence that names Todd’s two traits. Give text evidence for each trait, and end with a closing sentence.", "hint": "Topic sentence: Todd Secki is brave and caring.", "minWords": 30, "lines": 8, "model": "Todd Secki is brave and caring. He is brave because he climbed 50 feet up a tree even though he does not like heights. He is caring because he moved slowly so the frightened hawk would stay calm. Todd shows that helping animals sometimes takes courage."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulary and Context Clues",
+      "icon": "🔍",
+      "parts": [
+        {
+          "id": "clue-type",
+          "title": "Identify the Context Clue",
+          "remember": {"title": "Context Clues", "lines": ["Context clues are words near an unknown word that help you find its meaning.", "Definition: look for that is, which means, or is.", "Synonym: a word with the same meaning.", "Antonym: look for unlike, but, or however.", "Example: look for such as, for example, or like."]},
+          "instruction": "Which clue explains the word?",
+          "type": "mcq",
+          "items": [
+            {"q": "The coach tried to convince us, that is, to make us believe, that we could win the game. Which clue explains convince?", "options": ["definition", "synonym", "antonym", "example"], "answer": 0, "hint": "Look for the words that is."},
+            {"q": "Famous outlaws, such as Robin Hood, hid in the forest and stopped travelers on the road. Which clue explains outlaws?", "options": ["definition", "synonym", "antonym", "example"], "answer": 3, "hint": "Look for the words such as."},
+            {"q": "The restaurant has a stellar reputation because its food is truly excellent. Which clue explains stellar?", "options": ["definition", "synonym", "antonym", "example"], "answer": 1, "hint": "Which word means almost the same as stellar?"},
+            {"q": "Unlike her brother, who was disappointed with his test results, Maya was satisfied with her score. Which clue explains satisfied?", "options": ["definition", "synonym", "antonym", "example"], "answer": 2, "hint": "Look for the word unlike."},
+            {"q": "The angry player stomped, which means stepped heavily and noisily, off the court. Which clue explains stomped?", "options": ["definition", "synonym", "antonym", "example"], "answer": 0, "hint": "Look for the words which means."}
+          ]
+        },
+        {
+          "id": "complete-words",
+          "title": "Complete the Sentences",
+          "instruction": "Tap the word that fits. Use each word only once. One word is extra.",
+          "type": "fill",
+          "bank": ["disguise", "stagecoach", "overturned", "relied on", "reins", "situation"],
+          "items": [
+            {"text": "The secret agent wore a clever ___ so that people in the crowd would not recognize him.", "answer": "disguise", "hint": "Something you wear so people don’t know who you are."},
+            {"text": "Long ago, passengers rode in a heavy wooden ___ pulled by horses to travel across the country.", "answer": "stagecoach", "hint": "A carriage pulled by horses."},
+            {"text": "The delivery truck turned too sharply, ___ onto its side, and crashed into the barrier.", "answer": "overturned", "hint": "It turned over."},
+            {"text": "When they faced a hard decision, the team members ___ their coach for good advice.", "answer": "relied on", "hint": "They depended on the coach."},
+            {"text": "The rider pulled back firmly on the horse’s ___ to slow it down.", "answer": "reins", "hint": "Straps a rider holds to control a horse."}
+          ]
+        },
+        {
+          "id": "match",
+          "title": "Match the Words with Their Meanings",
+          "instruction": "Choose the meaning.",
+          "type": "mcq",
+          "items": [
+            {"q": "chock-full", "options": ["the part at the center of a wheel", "completely full", "protected from attack or harm", "to travel slowly from place to place"], "answer": 1, "hint": "The box was chock-full; it was completely packed."},
+            {"q": "hub", "options": ["the part at the center of a wheel", "good enough for something; deserving respect", "completely full", "to travel slowly from place to place"], "answer": 0, "hint": "A hub holds the spokes."},
+            {"q": "worthy", "options": ["completely full", "good enough for something; deserving respect", "the part at the center of a wheel", "protected from attack or harm"], "answer": 1, "hint": "A worthy winner deserves the prize."},
+            {"q": "defended", "options": ["to have earned something because of what you did", "to travel slowly from place to place", "protected from attack or harm", "completely full"], "answer": 2, "hint": "The soldiers defended the castle."},
+            {"q": "deserve", "options": ["to have earned something because of what you did", "the part at the center of a wheel", "protected from attack or harm", "to travel slowly from place to place"], "answer": 0, "hint": "You worked hard, so you deserve a prize."}
+          ]
+        },
+        {
+          "id": "use-words",
+          "title": "Use the Words in Sentences",
+          "instruction": "Write one complete sentence. Show that you know what the word means.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a sentence with the word defended.", "minWords": 5, "model": "The goalkeeper defended the goal and stopped every shot."},
+            {"prompt": "Write a sentence with the word situation.", "minWords": 5, "model": "We were lost in the rain, which was a difficult situation."},
+            {"prompt": "Write a sentence with the word deserve.", "minWords": 5, "model": "You studied every day, so you deserve a good grade."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "title": "Types of Sentences",
+      "icon": "❓",
+      "parts": [
+        {
+          "id": "identify",
+          "title": "Identify the Sentence Type",
+          "remember": {"title": "The Four Types of Sentences", "lines": ["Declarative, D: tells something. It ends with a period.", "Interrogative, INT: asks something. It ends with a question mark.", "Imperative, IMP: gives a command or request. It ends with a period or an exclamation mark.", "Exclamatory, E: shows strong feeling. It ends with an exclamation mark."]},
+          "instruction": "What type of sentence is it?",
+          "type": "mcq",
+          "items": [
+            {"q": "The hawk’s legs were stuck in a crack in the tree.", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 0, "hint": "It tells something."},
+            {"q": "How high up was the hawk hanging?", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 1, "hint": "It asks something."},
+            {"q": "Please call the rescue center right away.", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 2, "hint": "It is a request."},
+            {"q": "What a brave climber Todd is!", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 3, "hint": "It shows strong feeling."},
+            {"q": "The team cared for the hawk for a few days.", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 0, "hint": "It tells something."},
+            {"q": "Where did the team release the hawk?", "options": ["declarative", "interrogative", "imperative", "exclamatory"], "answer": 1, "hint": "It asks something."}
+          ]
+        },
+        {
+          "id": "correct",
+          "title": "Capital Letters and End Marks",
+          "remember": {"title": "Capital Letters and End Marks", "lines": ["Begin every sentence with a capital letter.", "Use capitals for proper nouns: names of people, cities, and states.", "End with the correct mark. A comma follows a short exclamation word: Wow, look at that!"]},
+          "instruction": "Which sentence is written correctly?",
+          "type": "mcq",
+          "items": [
+            {"q": "did todd secki rescue the hawk in wallingford", "options": ["Did Todd Secki rescue the hawk in Wallingford?", "Did todd secki rescue the hawk in Wallingford?", "Did Todd Secki rescue the hawk in Wallingford."], "answer": 0, "hint": "Names and cities need capitals. It asks something."},
+            {"q": "wow that hawk is hanging upside down", "options": ["Wow that hawk is hanging upside down.", "Wow, that hawk is hanging upside down!", "wow, that hawk is hanging upside down!"], "answer": 1, "hint": "A comma follows a short exclamation word."},
+            {"q": "call the rescue center in killingworth", "options": ["Call the rescue center in killingworth.", "call the rescue center in Killingworth.", "Call the rescue center in Killingworth."], "answer": 2, "hint": "Killingworth is a town name."}
+          ]
+        },
+        {
+          "id": "change",
+          "title": "Change the Sentence Type",
+          "remember": {"title": "Changing Sentence Types", "lines": ["To make a question, move the helping verb to the front or add a question word.", "To make a command, start with the verb and leave out the subject you.", "You should open the box. Should you open the box? Open the box."]},
+          "instruction": "Choose the answer.",
+          "type": "mcq",
+          "items": [
+            {"q": "You should hold the rope tightly. Change it into a question.", "options": ["Should you hold the rope tightly?", "You should hold the rope tightly?", "Hold the rope tightly."], "answer": 0, "hint": "Move the helping verb to the front."},
+            {"q": "You should hold the rope tightly. Change it into a command.", "options": ["You hold the rope tightly.", "Hold the rope tightly.", "Should you hold the rope tightly?"], "answer": 1, "hint": "Start with the verb. Leave out you."},
+            {"q": "You can carry the hawk gently to the car. Change it into a question.", "options": ["You can carry the hawk gently to the car?", "Carry the hawk gently to the car.", "Can you carry the hawk gently to the car?"], "answer": 2, "hint": "Move the helping verb to the front."},
+            {"q": "You can carry the hawk gently to the car. Change it into a command.", "options": ["Carry the hawk gently to the car.", "Can you carry the hawk gently to the car?", "You carry the hawk gently."], "answer": 0, "hint": "Start with the verb. Leave out you."}
+          ]
+        },
+        {
+          "id": "own-types",
+          "title": "Write Sentences of Your Own",
+          "instruction": "Write about animals or nature. Use the correct end marks.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write four sentences: one declarative, one interrogative, one imperative, and one exclamatory.", "hint": "Put each sentence on a new line.", "minWords": 14, "lines": 6, "model": "Owls hunt at night.\nWhere do eagles build their nests?\nPlease feed the birds.\nWhat a beautiful sunset!"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "Subject-Verb Agreement",
+      "icon": "🤝",
+      "parts": [
+        {
+          "id": "sva-a",
+          "title": "Choose the Verb That Agrees",
+          "remember": {"title": "Subject-Verb Agreement", "lines": ["The verb must agree with the subject.", "A singular subject takes a verb that ends in s or es.", "A plural subject, or two subjects joined by and, takes a verb without s.", "The hawk flies. The hawks fly. Todd and Christine help birds."]},
+          "instruction": "Tap the verb that agrees with the subject.",
+          "type": "inline",
+          "items": [
+            {"text": "The injured hawk {hang|hangs*} from the tall tree.", "hint": "One hawk: singular."},
+            {"text": "Todd and the workers {watch*|watches} the frightened bird.", "hint": "Two subjects joined by and."},
+            {"text": "Busy cars {rush*|rushes} along the road.", "hint": "Cars: plural."},
+            {"text": "A wild bird {need|needs*} space to fly.", "hint": "One bird: singular."},
+            {"text": "The rescue center {care|cares*} for birds of prey.", "hint": "One center: singular."}
+          ]
+        },
+        {
+          "id": "sva-b",
+          "title": "Indefinite Pronouns",
+          "remember": {"title": "Indefinite Pronouns", "lines": ["Singular indefinite pronouns take singular verbs: everyone, somebody, nobody, each, anyone.", "Plural indefinite pronouns take plural verbs: both, several, many, few.", "Everyone cheers. Both of the boys cheer."]},
+          "instruction": "Tap the correct verb.",
+          "type": "inline",
+          "items": [
+            {"text": "Everyone at the dealership {wants*|want} the hawk to be safe.", "hint": "Everyone is singular."},
+            {"text": "Nobody {knows*|know} how long the hawk was stuck.", "hint": "Nobody is singular."},
+            {"text": "Both of the workers {watches|watch*} Todd climb the tree.", "hint": "Both is plural."},
+            {"text": "Each of the volunteers {helps*|help} at the center.", "hint": "Each is singular."},
+            {"text": "Several of the drivers {stops|stop*} to look up.", "hint": "Several is plural."}
+          ]
+        },
+        {
+          "id": "sva-c",
+          "title": "Write Your Own Sentences",
+          "instruction": "Make the subject and verb agree.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a sentence with a singular subject and a verb that agrees.", "minWords": 4, "model": "The eagle builds a big nest."},
+            {"prompt": "Write a sentence with a plural subject and a verb that agrees.", "minWords": 4, "model": "The eagles build big nests."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Personal Narrative",
+      "icon": "✏️",
+      "parts": [
+        {
+          "id": "compound",
+          "title": "Simple and Compound Sentences",
+          "remember": {"title": "Simple and Compound Sentences", "lines": ["A simple sentence has one subject and one predicate: I climbed the ladder.", "A compound sentence joins two simple sentences with a comma and a conjunction: and, but, or, so.", "I climbed the ladder, and I slid down fast. It started to rain, so we ran inside."]},
+          "instruction": "Join each pair into a compound sentence.",
+          "type": "mcq",
+          "items": [
+            {"q": "The hawk was stuck. The workers called for help.", "options": ["The hawk was stuck, so the workers called for help.", "The hawk was stuck so, the workers called for help.", "The hawk was stuck, but the workers called for help."], "answer": 0, "hint": "The second part is a result. Use so, with a comma before it."},
+            {"q": "Todd does not like heights. He climbed the tree.", "options": ["Todd does not like heights, so he climbed the tree.", "Todd does not like heights, but he climbed the tree.", "Todd does not like heights and he climbed the tree."], "answer": 1, "hint": "The two ideas are opposite. Use but, with a comma before it."},
+            {"q": "Which sentence is a compound sentence?", "options": ["I climbed the ladder.", "I climbed the ladder, and I slid down fast.", "Climbing the ladder fast."], "answer": 1, "hint": "Look for a comma and a conjunction joining two sentences."}
+          ]
+        },
+        {
+          "id": "topic",
+          "title": "Choose Your Topic",
+          "remember": {"title": "A Personal Narrative", "lines": ["A personal narrative tells about one true moment from your own life, using I and me.", "It starts with an opening that pulls the reader in: an action, dialogue, or an interesting detail.", "It tells events in order, shows feelings, and ends with a final thought."]},
+          "instruction": "Choose one topic.",
+          "type": "mcq",
+          "items": [
+            {"q": "What will you write about?", "options": ["A fun moment at the park", "Trying something new", "A surprising or funny moment"], "open": true}
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "Plan Your Paragraph",
+          "instruction": "Focus on one true moment. Write short notes.",
+          "type": "write",
+          "items": [
+            {"prompt": "My opening: how will I pull the reader in? Use an action, dialogue, or an interesting detail.", "minWords": 5, "model": "“Ready, set, go!” my cousin shouted."},
+            {"prompt": "A feeling to show: which feeling will I show through an action, a thought, or words?", "minWords": 4, "model": "I was nervous, so my hands were shaking."},
+            {"prompt": "My ending: what final thought or feeling will end my moment?", "minWords": 5, "model": "I learned that trying something new can be fun."}
+          ]
+        },
+        {
+          "id": "narrative",
+          "title": "Write Your Paragraph",
+          "instruction": "Use your plan. Include at least one simple sentence and one compound sentence.",
+          "type": "write",
+          "items": [
+            {"prompt": "Write a title on the first line. Then write your personal narrative paragraph.", "hint": "Tell events in order. Show a feeling. End with a final thought.", "minWords": 50, "lines": 12}
+          ]
+        },
+        {
+          "id": "check",
+          "title": "Check Your Paragraph",
+          "instruction": "Tick each box when it is true for your paragraph.",
+          "type": "paragraph",
+          "checklist": ["My paragraph tells about one true moment from my life.", "My opening uses an action, dialogue, or an interesting detail.", "My events are in order.", "I added a useful detail so the reader can picture the moment.", "I showed a feeling through an action, a thought, or words.", "I used at least one simple and one compound sentence.", "My ending shares a final thought or feeling.", "Each sentence starts with a capital letter and ends with the correct end mark.", "My subjects and verbs agree.", "I used quotation marks around any dialogue."]
+        }
+      ]
+    }
+  ]
+}

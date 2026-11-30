@@ -61,7 +61,7 @@
     const cat = await loadCatalog();
     for (const g of cat.grades) for (const b of g.booklets) if (b.id === id) {
       bookletCache[id] = await (await fetch(b.file)).json();
-      await Speech.loadManifest(`audio/${id}/manifest.json`);
+      if (bookletCache[id].grade <= 3) await Speech.loadManifest(`audio/${id}/manifest.json`);  // recordings exist for Grades 1-3 only
       return bookletCache[id];
     }
     throw new Error("Booklet not found");
