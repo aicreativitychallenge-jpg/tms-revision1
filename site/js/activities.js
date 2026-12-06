@@ -478,7 +478,7 @@ const TYPES = {
   fill(box, part, it, idx) {
     const ctl = this.item(`${part.id}#${idx}`, { hint: it.hint });
     const [before, after] = it.text.split("___");
-    if (!part._bank) part._bank = U.shuffle(part.bank);
+    if (!part._bank) part._bank = part.keepOrder ? part.bank.slice() : U.shuffle(part.bank);  // keepOrder: show the word box as printed
     box.innerHTML = `
       <div class="say-line">${U.spk(it.text)}<div class="txt sentence">${U.esc(before)}<span class="gap">&nbsp;</span>${U.esc(after)}</div></div>
       <div class="bank">${part._bank.map(w => `<button type="button" class="tile" data-w="${U.esc(w)}">${U.esc(w)}</button>`).join("")}</div>`;
