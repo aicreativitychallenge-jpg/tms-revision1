@@ -931,15 +931,6 @@
           "type": "mcq",
           "items": [
             {
-              "q": "My grandfather himself guided me back to the path.",
-              "options": [
-                "reflexive",
-                "emphatic"
-              ],
-              "answer": 1,
-              "hint": "Remove himself. Does the sentence still work?"
-            },
-            {
               "q": "She taught herself the old village song.",
               "options": [
                 "reflexive",
@@ -947,6 +938,15 @@
               ],
               "answer": 0,
               "hint": "Remove herself. Does the sentence still work?"
+            },
+            {
+              "q": "My grandfather himself guided me back to the path.",
+              "options": [
+                "reflexive",
+                "emphatic"
+              ],
+              "answer": 1,
+              "hint": "Remove himself. Does the sentence still work?"
             },
             {
               "q": "The villagers themselves built the wooden fence.",
