@@ -1,0 +1,75 @@
+{
+  "village": {
+    "image": "assets/img/village.webp",
+    "width": 1671,
+    "height": 941,
+    "title": "The Wonderful World of What If…?",
+    "tagline": "Nine doors. Nine worlds. Endless possibilities.",
+    "prompt": "Which door is yours?"
+  },
+  "worlds": [
+    {
+      "grade": 1,
+      "name": "Little Dreamers",
+      "door": "assets/img/doors/grade-1.webp",
+      "status": "open",
+      "data": "data/grade-1.json"
+    },
+    {
+      "grade": 2,
+      "name": "Wonderland Explorers",
+      "door": "assets/img/doors/grade-2.webp",
+      "status": "open",
+      "data": "data/grade-2.json"
+    },
+    {
+      "grade": 3,
+      "name": "Story Architects",
+      "door": "assets/img/doors/grade-3.webp",
+      "status": "open",
+      "data": "data/grade-3.json"
+    },
+    {
+      "grade": 4,
+      "name": "World Builders",
+      "door": "assets/img/doors/grade-4.webp",
+      "status": "open",
+      "data": "data/grade-4.json"
+    },
+    {
+      "grade": 5,
+      "name": "Inventors of the Impossible",
+      "door": "assets/img/doors/grade-5.webp",
+      "status": "open",
+      "data": "data/grade-5.json"
+    },
+    {
+      "grade": 6,
+      "name": "Architects of Tomorrow",
+      "door": "assets/img/doors/grade-6.webp",
+      "status": "open",
+      "data": "data/grade-6.json"
+    },
+    {
+      "grade": 7,
+      "name": "Reality Benders",
+      "door": "assets/img/doors/grade-7.webp",
+      "status": "open",
+      "data": "data/grade-7.json"
+    },
+    {
+      "grade": 8,
+      "name": "Future Thinkers",
+      "door": "assets/img/doors/grade-8.webp",
+      "status": "open",
+      "data": "data/grade-8.json"
+    },
+    {
+      "grade": 9,
+      "name": "Young Philosophers",
+      "door": "assets/img/doors/grade-9.webp",
+      "status": "open",
+      "data": "data/grade-9.json"
+    }
+  ]
+}

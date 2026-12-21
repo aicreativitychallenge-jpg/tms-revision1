@@ -1,0 +1,362 @@
+{
+  "grade": 6,
+  "name": "Architects of Tomorrow",
+  "tagline": "Imagine something better. Then design it.",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g6/background.webp",
+  "bgWidth": 1672,
+  "bgHeight": 941,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear Architect of Tomorrow,",
+    "lines": [
+      {
+        "id": "g6-w1",
+        "text": "The future is not something we simply wait for. It is something we help create."
+      },
+      {
+        "id": "g6-w2",
+        "text": "Schools, communities, traditions and everyday experiences can all be redesigned."
+      },
+      {
+        "id": "g6-w3",
+        "text": "Choose one of the four possibilities and imagine how you could make life more interesting, enjoyable or meaningful."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "school-of-tomorrow",
+      "title": "The School of Tomorrow",
+      "image": "assets/img/g6/school_of_tomorrow.webp",
+      "question": {
+        "id": "g6-1-q",
+        "text": "What if you became the principal of your school?"
+      },
+      "guiding": [
+        {
+          "id": "g6-1-1",
+          "text": "What would you change first?"
+        },
+        {
+          "id": "g6-1-2",
+          "text": "What new subjects or activities would you introduce?"
+        },
+        {
+          "id": "g6-1-3",
+          "text": "What rules would you keep, change or remove?"
+        },
+        {
+          "id": "g6-1-4",
+          "text": "How would you make learning more enjoyable?"
+        },
+        {
+          "id": "g6-1-5",
+          "text": "How would you make your school fair for everyone?"
+        }
+      ],
+      "inspiration": {
+        "id": "g6-1-i",
+        "text": "Design your ideal school. Create a school improvement proposal. Deliver a short speech as the new principal.",
+        "items": [
+          "Design your ideal school.",
+          "Create a school improvement proposal.",
+          "Deliver a short speech as the new principal."
+        ]
+      }
+    },
+    {
+      "id": "extraordinary-restaurant",
+      "title": "The Extraordinary Restaurant",
+      "image": "assets/img/g6/extraordinary_restaurant.webp",
+      "question": {
+        "id": "g6-2-q",
+        "text": "What if you could open the world's most unusual restaurant?"
+      },
+      "guiding": [
+        {
+          "id": "g6-2-1",
+          "text": "What would its name and theme be?"
+        },
+        {
+          "id": "g6-2-2",
+          "text": "What unusual food would you serve?"
+        },
+        {
+          "id": "g6-2-3",
+          "text": "How would customers order their meals?"
+        },
+        {
+          "id": "g6-2-4",
+          "text": "What would make eating there unforgettable?"
+        },
+        {
+          "id": "g6-2-5",
+          "text": "Why would people want to visit your restaurant?"
+        }
+      ],
+      "inspiration": {
+        "id": "g6-2-i",
+        "text": "Create an illustrated menu. Design the restaurant. Present a promotional advertisement.",
+        "items": [
+          "Create an illustrated menu.",
+          "Design the restaurant.",
+          "Present a promotional advertisement."
+        ]
+      }
+    },
+    {
+      "id": "imaginary-holiday",
+      "title": "A New Holiday",
+      "image": "assets/img/g6/imaginary_holiday.webp",
+      "question": {
+        "id": "g6-3-q",
+        "text": "What if you could invent a new holiday for everyone to celebrate?"
+      },
+      "guiding": [
+        {
+          "id": "g6-3-1",
+          "text": "What would your holiday celebrate?"
+        },
+        {
+          "id": "g6-3-2",
+          "text": "When would it take place?"
+        },
+        {
+          "id": "g6-3-3",
+          "text": "What traditions would people follow?"
+        },
+        {
+          "id": "g6-3-4",
+          "text": "What special food, clothing or activities would it include?"
+        },
+        {
+          "id": "g6-3-5",
+          "text": "Why would your holiday be meaningful?"
+        }
+      ],
+      "inspiration": {
+        "id": "g6-3-i",
+        "text": "Design a holiday poster. Create a celebration guide. Introduce your new holiday in a short presentation.",
+        "items": [
+          "Design a holiday poster.",
+          "Create a celebration guide.",
+          "Introduce your new holiday in a short presentation."
+        ]
+      }
+    },
+    {
+      "id": "dream-neighborhood",
+      "title": "The Dream Neighborhood",
+      "image": "assets/img/g6/dream_neighborhood.webp",
+      "question": {
+        "id": "g6-4-q",
+        "text": "What if you could design your dream neighborhood?"
+      },
+      "guiding": [
+        {
+          "id": "g6-4-1",
+          "text": "What kinds of homes and public spaces would it have?"
+        },
+        {
+          "id": "g6-4-2",
+          "text": "How would people travel around?"
+        },
+        {
+          "id": "g6-4-3",
+          "text": "What places would children and adults enjoy?"
+        },
+        {
+          "id": "g6-4-4",
+          "text": "How would you protect the environment?"
+        },
+        {
+          "id": "g6-4-5",
+          "text": "How would you help neighbors feel connected and safe?"
+        }
+      ],
+      "inspiration": {
+        "id": "g6-4-i",
+        "text": "Create an illustrated neighborhood map. Build a simple model. Present your neighborhood design.",
+        "items": [
+          "Create an illustrated neighborhood map.",
+          "Build a simple model.",
+          "Present your neighborhood design."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "school-of-tomorrow",
+        "x": 0.22,
+        "y": 0.92,
+        "w": 0.17
+      },
+      {
+        "id": "extraordinary-restaurant",
+        "x": 0.4,
+        "y": 0.76,
+        "w": 0.125
+      },
+      {
+        "id": "imaginary-holiday",
+        "x": 0.6,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "dream-neighborhood",
+        "x": 0.78,
+        "y": 0.92,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "school-of-tomorrow",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "extraordinary-restaurant",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "imaginary-holiday",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "dream-neighborhood",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Architects of Tomorrow",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g6-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g6-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g6-c-o1",
+        "text": "Make a map or design.",
+        "icon": "🗺️"
+      },
+      {
+        "id": "g6-c-o2",
+        "text": "Build a model.",
+        "icon": "🏗️"
+      },
+      {
+        "id": "g6-c-o3",
+        "text": "Draw a blueprint.",
+        "icon": "📐"
+      },
+      {
+        "id": "g6-c-o4",
+        "text": "Create a poster or advertisement.",
+        "icon": "🪧"
+      },
+      {
+        "id": "g6-c-o5",
+        "text": "Give a short presentation.",
+        "icon": "🎤"
+      }
+    ],
+    "own": {
+      "id": "g6-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g6-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g6-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g6-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g6-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g6-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g6-z-title",
+      "text": "The future begins with people who are willing to imagine something better."
+    },
+    "lines": [
+      {
+        "id": "g6-z1",
+        "text": "Bring your vision to school and share your ideas in English."
+      },
+      {
+        "id": "g6-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g6-z-s1",
+        "text": "My vision for the future is..."
+      },
+      {
+        "id": "g6-z-s2",
+        "text": "I would introduce..."
+      },
+      {
+        "id": "g6-z-s3",
+        "text": "This would benefit people because..."
+      },
+      {
+        "id": "g6-z-s4",
+        "text": "One challenge might be..."
+      },
+      {
+        "id": "g6-z-s5",
+        "text": "My design would improve..."
+      }
+    ],
+    "farewell": {
+      "id": "g6-z-f",
+      "text": "Happy winter break, Architect of Tomorrow!"
+    }
+  }
+}

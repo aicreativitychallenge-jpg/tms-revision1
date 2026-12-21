@@ -83,15 +83,25 @@
   /* ---------- screens ---------- */
   async function home() {
     const p = profile();
-    if (p) return go(`#/grade/${p.grade}`);
     app.innerHTML = `
       <div class="hero">
         <img class="banner" src="img/logo-banner.png" alt="Tahwita Modern School">
-        <h1 class="say-line" style="justify-content:center">${U.spk("Welcome to Revision Quest! What grade are you in?")} <span>Revision Quest</span></h1>
-        <p class="muted">What grade are you in?</p>
+        <h1 class="portal-name">TMS English World</h1>
       </div>
-      <div class="grades" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:520px;margin:0 auto"></div>
+      <a class="winter-entry" href="winter/index.html" aria-label="The Wonderful World of What If…? The Winter Imagination Project 2026 to 2027">
+        <span class="we-sparkles" aria-hidden="true"></span>
+        <span class="we-kicker">✦ New this winter ✦</span>
+        <span class="we-title">The Wonderful World of What&nbsp;If…?</span>
+        <span class="we-sub">The Winter Imagination Project — 2026–2027</span>
+        <span class="we-cta">Open the secret invitation ✉</span>
+      </a>
+      <h1 class="say-line" style="justify-content:center;margin-top:26px">${U.spk("Revision Quest. What grade are you in?")} <span>Revision Quest</span></h1>
+      ${p ? `<div class="center"><a class="btn big red" style="max-width:420px" href="#/grade/${p.grade}">${U.esc(p.avatar || "🙂")} Continue as ${U.esc(p.name)} ▶</a>
+              <p class="muted" style="margin-top:10px">Not you? <button class="pill" id="notMeHome" type="button">Change</button></p></div>`
+           : `<p class="muted center">What grade are you in?</p>
+              <div class="grades" style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:520px;margin:0 auto"></div>`}
       <p class="center" style="margin-top:40px"><a href="teacher.html" class="muted">👩‍🏫 Teachers: sign in here</a></p>`;
+    if (p) { app.querySelector("#notMeHome").onclick = signOut; return; }
     const cat = await loadCatalog();
     const box = app.querySelector(".grades");
     box.innerHTML = cat.grades.map(g => `<a class="choice-big" href="#/start/${g.grade}" style="padding:18px 8px"><span class="emoji" style="font-size:40px">${g.grade}</span><span style="font-size:18px">Grade ${g.grade}</span></a>`).join("");

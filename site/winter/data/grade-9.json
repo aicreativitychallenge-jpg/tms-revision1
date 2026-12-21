@@ -1,0 +1,395 @@
+{
+  "grade": 9,
+  "name": "Young Philosophers",
+  "tagline": "Question the familiar. Explore the possible.",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g9/background.webp",
+  "bgWidth": 1536,
+  "bgHeight": 1024,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear Young Philosopher,",
+    "lines": [
+      {
+        "id": "g9-w1",
+        "text": "Some questions have simple answers."
+      },
+      {
+        "id": "g9-w2",
+        "text": "Others challenge the way we understand ourselves, other people and the world."
+      },
+      {
+        "id": "g9-w3",
+        "text": "Here, you will find four questions that invite you to reconsider familiar ideas."
+      },
+      {
+        "id": "g9-w4",
+        "text": "There is no answer key."
+      },
+      {
+        "id": "g9-w5",
+        "text": "There is no single correct opinion."
+      },
+      {
+        "id": "g9-w6",
+        "text": "Choose a question that makes you curious or thoughtful."
+      },
+      {
+        "id": "g9-w7",
+        "text": "Explore it. Challenge it. Make it your own."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "book-of-laws",
+      "title": "The Book of Laws",
+      "image": "assets/img/g9/book_of_laws.webp",
+      "question": {
+        "id": "g9-1-q",
+        "text": "What if you could change one rule that everyone in the world had to follow?"
+      },
+      "guiding": [
+        {
+          "id": "g9-1-1",
+          "text": "What rule would you introduce, remove or change?"
+        },
+        {
+          "id": "g9-1-2",
+          "text": "Why do you believe this change is necessary?"
+        },
+        {
+          "id": "g9-1-3",
+          "text": "Who would benefit from it?"
+        },
+        {
+          "id": "g9-1-4",
+          "text": "Could it have unintended negative consequences?"
+        },
+        {
+          "id": "g9-1-5",
+          "text": "Is it possible for one universal rule to be fair to everyone?"
+        }
+      ],
+      "inspiration": {
+        "id": "g9-1-i",
+        "text": "Write a proposed universal rule and defend it. Deliver a short philosophical speech. Create an illustrated manifesto or thought experiment.",
+        "items": [
+          "Write a proposed universal rule and defend it.",
+          "Deliver a short philosophical speech.",
+          "Create an illustrated manifesto or thought experiment."
+        ]
+      }
+    },
+    {
+      "id": "mirror-of-truth",
+      "title": "The Mirror of Truth",
+      "image": "assets/img/g9/mirror_of_truth.webp",
+      "question": {
+        "id": "g9-2-q",
+        "text": "What if nobody could judge other people by their appearance?"
+      },
+      "guiding": [
+        {
+          "id": "g9-2-1",
+          "text": "How would first impressions change?"
+        },
+        {
+          "id": "g9-2-2",
+          "text": "What qualities would become more important?"
+        },
+        {
+          "id": "g9-2-3",
+          "text": "How might friendships, opportunities and social media change?"
+        },
+        {
+          "id": "g9-2-4",
+          "text": "Would people find other reasons to judge one another?"
+        },
+        {
+          "id": "g9-2-5",
+          "text": "What does this imagined world reveal about our own society?"
+        }
+      ],
+      "inspiration": {
+        "id": "g9-2-i",
+        "text": "Create a symbolic artwork. Present a reflective monologue. Develop a short story contrasting the two worlds.",
+        "items": [
+          "Create a symbolic artwork.",
+          "Present a reflective monologue.",
+          "Develop a short story contrasting the two worlds."
+        ]
+      }
+    },
+    {
+      "id": "orb-of-silence",
+      "title": "The Orb of Silence",
+      "image": "assets/img/g9/orb_of_silence.webp",
+      "question": {
+        "id": "g9-3-q",
+        "text": "What if nobody could speak for an entire day?"
+      },
+      "guiding": [
+        {
+          "id": "g9-3-1",
+          "text": "How would people express their needs, ideas and emotions?"
+        },
+        {
+          "id": "g9-3-2",
+          "text": "Which everyday situations would become more difficult?"
+        },
+        {
+          "id": "g9-3-3",
+          "text": "What might people notice that they usually overlook?"
+        },
+        {
+          "id": "g9-3-4",
+          "text": "Could silence improve understanding, or would it create more misunderstandings?"
+        },
+        {
+          "id": "g9-3-5",
+          "text": "What does this reveal about the difference between speaking and communicating?"
+        }
+      ],
+      "inspiration": {
+        "id": "g9-3-i",
+        "text": "Create a visual story without spoken dialogue. Design an alternative system of communication. Present a reflection on silence, listening and understanding.",
+        "items": [
+          "Create a visual story without spoken dialogue.",
+          "Design an alternative system of communication.",
+          "Present a reflection on silence, listening and understanding."
+        ]
+      }
+    },
+    {
+      "id": "universal-messenger",
+      "title": "The Universal Messenger",
+      "image": "assets/img/g9/universal_messenger.webp",
+      "question": {
+        "id": "g9-4-q",
+        "text": "What if you could send one message to every teenager in the world?"
+      },
+      "guiding": [
+        {
+          "id": "g9-4-1",
+          "text": "What would your message say?"
+        },
+        {
+          "id": "g9-4-2",
+          "text": "Why would you choose this particular message?"
+        },
+        {
+          "id": "g9-4-3",
+          "text": "Would teenagers from different cultures understand it in the same way?"
+        },
+        {
+          "id": "g9-4-4",
+          "text": "Could your message influence someone's choices or perspective?"
+        },
+        {
+          "id": "g9-4-5",
+          "text": "What responsibility comes with having such a large audience?"
+        }
+      ],
+      "inspiration": {
+        "id": "g9-4-i",
+        "text": "Design a global campaign poster. Deliver a short speech to an imaginary worldwide audience. Create a symbolic artwork accompanied by your message.",
+        "items": [
+          "Design a global campaign poster.",
+          "Deliver a short speech to an imaginary worldwide audience.",
+          "Create a symbolic artwork accompanied by your message."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "book-of-laws",
+        "x": 0.2,
+        "y": 0.94,
+        "w": 0.17
+      },
+      {
+        "id": "mirror-of-truth",
+        "x": 0.39,
+        "y": 0.76,
+        "w": 0.125
+      },
+      {
+        "id": "orb-of-silence",
+        "x": 0.61,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "universal-messenger",
+        "x": 0.8,
+        "y": 0.94,
+        "w": 0.14
+      }
+    ],
+    "portrait": [
+      {
+        "id": "book-of-laws",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "mirror-of-truth",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "orb-of-silence",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "universal-messenger",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Young Philosophers",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g9-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g9-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g9-c-o1",
+        "text": "Write a fictional scenario.",
+        "icon": "📜"
+      },
+      {
+        "id": "g9-c-o2",
+        "text": "Create symbolic artwork.",
+        "icon": "🎨"
+      },
+      {
+        "id": "g9-c-o3",
+        "text": "Give a speech.",
+        "icon": "🎙️"
+      },
+      {
+        "id": "g9-c-o4",
+        "text": "Write a dialogue.",
+        "icon": "💬"
+      },
+      {
+        "id": "g9-c-o5",
+        "text": "Hold a debate or argument.",
+        "icon": "⚖️"
+      },
+      {
+        "id": "g9-c-o6",
+        "text": "Explore a thought experiment.",
+        "icon": "🧠"
+      }
+    ],
+    "own": {
+      "id": "g9-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g9-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g9-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g9-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g9-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g9-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g9-z-title",
+      "text": "The most meaningful questions do not always lead to immediate answers."
+    },
+    "lines": [
+      {
+        "id": "g9-z1",
+        "text": "Sometimes, they lead to better questions."
+      },
+      {
+        "id": "g9-z2",
+        "text": "Bring your ideas back to school and share your perspective in English."
+      },
+      {
+        "id": "g9-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g9-z-s1",
+        "text": "This question challenges the assumption that..."
+      },
+      {
+        "id": "g9-z-s2",
+        "text": "From one perspective..."
+      },
+      {
+        "id": "g9-z-s3",
+        "text": "An opposing viewpoint might be..."
+      },
+      {
+        "id": "g9-z-s4",
+        "text": "The ethical issue is..."
+      },
+      {
+        "id": "g9-z-s5",
+        "text": "This thought experiment suggests that..."
+      },
+      {
+        "id": "g9-z-s6",
+        "text": "My position is..."
+      }
+    ],
+    "farewell": {
+      "id": "g9-z-f",
+      "text": "Happy winter break, Young Philosopher!"
+    },
+    "motto": {
+      "id": "g9-z-m",
+      "text": "Keep questioning. Keep imagining. Keep thinking."
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "grade": 2,
+  "name": "Wonderland Explorers",
+  "tagline": "Discover the magic in everyday things.",
+  "narration": true,
+  "voice": "af_bella",
+  "background": "assets/img/g2/background.webp",
+  "bgWidth": 1672,
+  "bgHeight": 941,
+  "objectNoun": "enchanted object",
+  "welcome": {
+    "title": "Dear Wonderland Explorer,",
+    "lines": [
+      {
+        "id": "g2-w1",
+        "text": "Welcome to a world where ordinary things do extraordinary things!"
+      },
+      {
+        "id": "g2-w2",
+        "text": "Here, pets can talk, schoolbags have magical powers, pencils bring drawings to life, and even beds can fly."
+      },
+      {
+        "id": "g2-w3",
+        "text": "Four enchanted objects are waiting for you."
+      },
+      {
+        "id": "g2-w4",
+        "text": "Touch them to discover their secrets."
+      },
+      {
+        "id": "g2-w5",
+        "text": "Choose the adventure you like best!"
+      }
+    ],
+    "button": "Let’s explore!"
+  },
+  "objects": [
+    {
+      "id": "talking-pet",
+      "title": "The Talking Pet",
+      "image": "assets/img/g2/talking_pet.webp",
+      "question": {
+        "id": "g2-1-q",
+        "text": "What if your pet could talk?"
+      },
+      "guiding": [
+        {
+          "id": "g2-1-1",
+          "text": "What would your pet say to you first?"
+        },
+        {
+          "id": "g2-1-2",
+          "text": "What would it tell you about its day?"
+        },
+        {
+          "id": "g2-1-3",
+          "text": "What would it ask you to buy?"
+        },
+        {
+          "id": "g2-1-4",
+          "text": "What secrets might it tell you?"
+        },
+        {
+          "id": "g2-1-5",
+          "text": "Would you ever argue with your pet?"
+        }
+      ],
+      "inspiration": {
+        "id": "g2-1-i",
+        "text": "Make a puppet. Draw a funny conversation. Pretend to interview your pet.",
+        "items": [
+          "Make a puppet.",
+          "Draw a funny conversation.",
+          "Pretend to interview your pet."
+        ]
+      }
+    },
+    {
+      "id": "magical-schoolbag",
+      "title": "The Magical Schoolbag",
+      "image": "assets/img/g2/magical_schoolbag.webp",
+      "question": {
+        "id": "g2-2-q",
+        "text": "What if your schoolbag had magical powers?"
+      },
+      "guiding": [
+        {
+          "id": "g2-2-1",
+          "text": "What would your schoolbag look like?"
+        },
+        {
+          "id": "g2-2-2",
+          "text": "What magical powers would it have?"
+        },
+        {
+          "id": "g2-2-3",
+          "text": "What surprising things would you find inside it?"
+        },
+        {
+          "id": "g2-2-4",
+          "text": "How would it help you at school?"
+        },
+        {
+          "id": "g2-2-5",
+          "text": "What funny trouble might it cause?"
+        }
+      ],
+      "inspiration": {
+        "id": "g2-2-i",
+        "text": "Design your magical schoolbag. Make a simple model. Show us how its powers work.",
+        "items": [
+          "Design your magical schoolbag.",
+          "Make a simple model.",
+          "Show us how its powers work."
+        ]
+      }
+    },
+    {
+      "id": "enchanted-pencil",
+      "title": "The Enchanted Pencil",
+      "image": "assets/img/g2/enchanted_pencil.webp",
+      "question": {
+        "id": "g2-3-q",
+        "text": "What if your pencil could make drawings come to life?"
+      },
+      "guiding": [
+        {
+          "id": "g2-3-1",
+          "text": "What would you draw first?"
+        },
+        {
+          "id": "g2-3-2",
+          "text": "What would you draw for your family?"
+        },
+        {
+          "id": "g2-3-3",
+          "text": "What would you draw for your friends?"
+        },
+        {
+          "id": "g2-3-4",
+          "text": "What would happen if you drew a monster?"
+        },
+        {
+          "id": "g2-3-5",
+          "text": "What would you never draw?"
+        }
+      ],
+      "inspiration": {
+        "id": "g2-3-i",
+        "text": "Draw your magical creations. Make a comic strip. Tell us about your extraordinary pencil.",
+        "items": [
+          "Draw your magical creations.",
+          "Make a comic strip.",
+          "Tell us about your extraordinary pencil."
+        ]
+      }
+    },
+    {
+      "id": "flying-bed",
+      "title": "The Flying Bed",
+      "image": "assets/img/g2/flying_bed.webp",
+      "question": {
+        "id": "g2-4-q",
+        "text": "What if your bed could fly?"
+      },
+      "guiding": [
+        {
+          "id": "g2-4-1",
+          "text": "Where would you go first?"
+        },
+        {
+          "id": "g2-4-2",
+          "text": "Who would travel with you?"
+        },
+        {
+          "id": "g2-4-3",
+          "text": "What would you take along?"
+        },
+        {
+          "id": "g2-4-4",
+          "text": "What strange things would you see?"
+        },
+        {
+          "id": "g2-4-5",
+          "text": "Where would you land for breakfast?"
+        }
+      ],
+      "inspiration": {
+        "id": "g2-4-i",
+        "text": "Draw your flying bed. Make a small model. Tell us about your nighttime adventure.",
+        "items": [
+          "Draw your flying bed.",
+          "Make a small model.",
+          "Tell us about your nighttime adventure."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "talking-pet",
+        "x": 0.22,
+        "y": 0.8,
+        "w": 0.14
+      },
+      {
+        "id": "magical-schoolbag",
+        "x": 0.4,
+        "y": 0.68,
+        "w": 0.125
+      },
+      {
+        "id": "enchanted-pencil",
+        "x": 0.6,
+        "y": 0.68,
+        "w": 0.125
+      },
+      {
+        "id": "flying-bed",
+        "x": 0.78,
+        "y": 0.8,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "talking-pet",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "magical-schoolbag",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "enchanted-pencil",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "flying-bed",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Wonderland Explorers",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Some words to help you:"
+  },
+  "creative": {
+    "title": {
+      "id": "g2-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g2-c-intro",
+      "text": "You can choose one of these ideas, or invent your own way:"
+    },
+    "options": [
+      {
+        "id": "g2-c-o1",
+        "text": "Draw it.",
+        "icon": "🖍️"
+      },
+      {
+        "id": "g2-c-o2",
+        "text": "Make it.",
+        "icon": "✂️"
+      },
+      {
+        "id": "g2-c-o3",
+        "text": "Make a puppet.",
+        "icon": "🧸"
+      },
+      {
+        "id": "g2-c-o4",
+        "text": "Tell a story.",
+        "icon": "📖"
+      },
+      {
+        "id": "g2-c-o5",
+        "text": "Make a comic.",
+        "icon": "💬"
+      },
+      {
+        "id": "g2-c-o6",
+        "text": "Act it out.",
+        "icon": "🎭"
+      }
+    ],
+    "own": {
+      "id": "g2-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g2-r1",
+        "text": "You don’t need to answer every question."
+      },
+      {
+        "id": "g2-r2",
+        "text": "They are little sparks to help you imagine."
+      },
+      {
+        "id": "g2-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g2-r4",
+        "text": "It doesn’t have to be big, expensive or perfect."
+      },
+      {
+        "id": "g2-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g2-z-title",
+      "text": "Keep your Wonderland adventure safe!"
+    },
+    "lines": [
+      {
+        "id": "g2-z1",
+        "text": "When we return to school, share your extraordinary adventure with your friends in English."
+      },
+      {
+        "id": "g2-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g2-z-s1",
+        "text": "I imagined..."
+      },
+      {
+        "id": "g2-z-s2",
+        "text": "My magical object could..."
+      },
+      {
+        "id": "g2-z-s3",
+        "text": "One day..."
+      },
+      {
+        "id": "g2-z-s4",
+        "text": "Something funny happened when..."
+      },
+      {
+        "id": "g2-z-s5",
+        "text": "My favorite part was..."
+      }
+    ],
+    "farewell": {
+      "id": "g2-z-f",
+      "text": "Happy winter break, Wonderland Explorer!"
+    }
+  }
+}

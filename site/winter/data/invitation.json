@@ -1,0 +1,17 @@
+{
+  "voice": "af_heart",
+  "title": "A Secret Invitation",
+  "lines": [
+    { "id": "inv-01", "text": "A Secret Invitation", "style": "title" },
+    { "id": "inv-02", "text": "Dear Keeper of Imagination,", "style": "salutation" },
+    { "id": "inv-03", "text": "Something extraordinary is about to happen." },
+    { "id": "inv-04", "text": "This winter, you have been chosen to enter a world where the impossible becomes possible." },
+    { "id": "inv-05", "text": "Nine mysterious doors await you. Behind each door lies a different adventure." },
+    { "id": "inv-06", "text": "Your mission requires no books, no tests, and no ordinary answers." },
+    { "id": "inv-07", "text": "All you need is your imagination and two little words..." },
+    { "id": "inv-08", "text": "WHAT IF…?", "say": "What if?", "style": "whatif" },
+    { "id": "inv-09", "text": "Find your door. Discover your mission. Create something extraordinary." },
+    { "id": "inv-10", "text": "Your adventure begins now.", "style": "strong" },
+    { "id": "inv-11", "text": "P.S. This letter will magically disappear in five seconds.", "say": "P.S. This letter will magically disappear... in five seconds.", "style": "ps" }
+  ]
+}

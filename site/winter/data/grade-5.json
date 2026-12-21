@@ -1,0 +1,366 @@
+{
+  "grade": 5,
+  "name": "Inventors of the Impossible",
+  "tagline": "Impossible is just something nobody has invented yet.",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g5/background.webp",
+  "bgWidth": 1672,
+  "bgHeight": 941,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear Inventor,",
+    "lines": [
+      {
+        "id": "g5-w1",
+        "text": "Welcome to a workshop where extraordinary ideas become extraordinary inventions."
+      },
+      {
+        "id": "g5-w2",
+        "text": "Forget what already exists."
+      },
+      {
+        "id": "g5-w3",
+        "text": "Look at the world around you and imagine what could work differently, what could be improved and what has never been invented before."
+      },
+      {
+        "id": "g5-w4",
+        "text": "Choose your challenge and let your imagination do the engineering."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "chore-robot",
+      "title": "The Chore Robot",
+      "image": "assets/img/g5/chore_robot.webp",
+      "question": {
+        "id": "g5-1-q",
+        "text": "What if you could invent a robot to do your chores?"
+      },
+      "guiding": [
+        {
+          "id": "g5-1-1",
+          "text": "What would your robot look like?"
+        },
+        {
+          "id": "g5-1-2",
+          "text": "Which chores would it do?"
+        },
+        {
+          "id": "g5-1-3",
+          "text": "How would you control it?"
+        },
+        {
+          "id": "g5-1-4",
+          "text": "What funny mistakes might it make?"
+        },
+        {
+          "id": "g5-1-5",
+          "text": "Which tasks would you still prefer to do yourself?"
+        }
+      ],
+      "inspiration": {
+        "id": "g5-1-i",
+        "text": "Draw a labeled robot design. Build a recycled-material model. Present a demonstration or advertisement.",
+        "items": [
+          "Draw a labeled robot design.",
+          "Build a recycled-material model.",
+          "Present a demonstration or advertisement."
+        ]
+      }
+    },
+    {
+      "id": "perfect-schoolbag",
+      "title": "The Perfect Schoolbag",
+      "image": "assets/img/g5/perfect_schoolbag.webp",
+      "question": {
+        "id": "g5-2-q",
+        "text": "What if you could invent the perfect schoolbag?"
+      },
+      "guiding": [
+        {
+          "id": "g5-2-1",
+          "text": "What problems would your schoolbag solve?"
+        },
+        {
+          "id": "g5-2-2",
+          "text": "What special features would it have?"
+        },
+        {
+          "id": "g5-2-3",
+          "text": "How would students use it?"
+        },
+        {
+          "id": "g5-2-4",
+          "text": "What materials might you use to make it?"
+        },
+        {
+          "id": "g5-2-5",
+          "text": "What makes your design better than an ordinary schoolbag?"
+        }
+      ],
+      "inspiration": {
+        "id": "g5-2-i",
+        "text": "Create a labeled design. Draw an invention blueprint. Present a product advertisement.",
+        "items": [
+          "Create a labeled design.",
+          "Draw an invention blueprint.",
+          "Present a product advertisement."
+        ]
+      }
+    },
+    {
+      "id": "all-purpose-machine",
+      "title": "The Everything Machine",
+      "image": "assets/img/g5/all_purpose_machine.webp",
+      "question": {
+        "id": "g5-3-q",
+        "text": "What if you invented a machine that could make anything?"
+      },
+      "guiding": [
+        {
+          "id": "g5-3-1",
+          "text": "How would your machine work?"
+        },
+        {
+          "id": "g5-3-2",
+          "text": "What would you make first?"
+        },
+        {
+          "id": "g5-3-3",
+          "text": "How could your machine help other people?"
+        },
+        {
+          "id": "g5-3-4",
+          "text": "What problems might it create?"
+        },
+        {
+          "id": "g5-3-5",
+          "text": "What would you never allow it to make?"
+        }
+      ],
+      "inspiration": {
+        "id": "g5-3-i",
+        "text": "Design a control panel. Create a model or blueprint. Explain how the invention works.",
+        "items": [
+          "Design a control panel.",
+          "Create a model or blueprint.",
+          "Explain how the invention works."
+        ]
+      }
+    },
+    {
+      "id": "imaginary-sport-equipment",
+      "title": "A Completely New Sport",
+      "image": "assets/img/g5/imaginary_sport_equipment.webp",
+      "question": {
+        "id": "g5-4-q",
+        "text": "What if you could invent a completely new sport?"
+      },
+      "guiding": [
+        {
+          "id": "g5-4-1",
+          "text": "What would your sport be called?"
+        },
+        {
+          "id": "g5-4-2",
+          "text": "What equipment would players need?"
+        },
+        {
+          "id": "g5-4-3",
+          "text": "What would the main rules be?"
+        },
+        {
+          "id": "g5-4-4",
+          "text": "How would players score or win?"
+        },
+        {
+          "id": "g5-4-5",
+          "text": "What would make your sport exciting and fair?"
+        }
+      ],
+      "inspiration": {
+        "id": "g5-4-i",
+        "text": "Design the equipment and playing area. Create an illustrated rulebook. Demonstrate how the game is played.",
+        "items": [
+          "Design the equipment and playing area.",
+          "Create an illustrated rulebook.",
+          "Demonstrate how the game is played."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "chore-robot",
+        "x": 0.22,
+        "y": 0.9,
+        "w": 0.14
+      },
+      {
+        "id": "perfect-schoolbag",
+        "x": 0.4,
+        "y": 0.82,
+        "w": 0.085
+      },
+      {
+        "id": "all-purpose-machine",
+        "x": 0.6,
+        "y": 0.82,
+        "w": 0.085
+      },
+      {
+        "id": "imaginary-sport-equipment",
+        "x": 0.78,
+        "y": 0.9,
+        "w": 0.095
+      }
+    ],
+    "portrait": [
+      {
+        "id": "chore-robot",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "perfect-schoolbag",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "all-purpose-machine",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "imaginary-sport-equipment",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Inventors of the Impossible",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g5-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g5-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g5-c-o1",
+        "text": "Make a map or design.",
+        "icon": "🗺️"
+      },
+      {
+        "id": "g5-c-o2",
+        "text": "Build a model.",
+        "icon": "🏗️"
+      },
+      {
+        "id": "g5-c-o3",
+        "text": "Draw a blueprint.",
+        "icon": "📐"
+      },
+      {
+        "id": "g5-c-o4",
+        "text": "Create a poster or advertisement.",
+        "icon": "🪧"
+      },
+      {
+        "id": "g5-c-o5",
+        "text": "Give a short presentation.",
+        "icon": "🎤"
+      }
+    ],
+    "own": {
+      "id": "g5-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g5-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g5-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g5-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g5-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g5-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g5-z-title",
+      "text": "Every invention begins with someone asking a question nobody else has thought of asking."
+    },
+    "lines": [
+      {
+        "id": "g5-z1",
+        "text": "Bring your extraordinary idea to school and present it in English."
+      },
+      {
+        "id": "g5-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g5-z-s1",
+        "text": "My invention is called..."
+      },
+      {
+        "id": "g5-z-s2",
+        "text": "It is designed to..."
+      },
+      {
+        "id": "g5-z-s3",
+        "text": "The main problem it solves is..."
+      },
+      {
+        "id": "g5-z-s4",
+        "text": "It works by..."
+      },
+      {
+        "id": "g5-z-s5",
+        "text": "What makes it special is..."
+      }
+    ],
+    "farewell": {
+      "id": "g5-z-f",
+      "text": "Happy winter break, Inventor!"
+    }
+  }
+}

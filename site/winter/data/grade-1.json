@@ -1,0 +1,339 @@
+{
+  "grade": 1,
+  "name": "Little Dreamers",
+  "voice": "af_bella",
+  "background": "assets/img/garden.webp",
+  "bgWidth": 1672,
+  "bgHeight": 941,
+  "objectNoun": "snow globe",
+  "welcome": {
+    "title": "Dear Little Dreamer,",
+    "lines": [
+      {
+        "id": "g1-w1",
+        "text": "School is taking a little break."
+      },
+      {
+        "id": "g1-w2",
+        "text": "But your imagination can go anywhere!"
+      },
+      {
+        "id": "g1-w3",
+        "text": "Four magical snow globes are waiting for you."
+      },
+      {
+        "id": "g1-w4",
+        "text": "Touch them to discover their secrets."
+      },
+      {
+        "id": "g1-w5",
+        "text": "Choose the adventure you like best."
+      }
+    ],
+    "button": "Let’s explore!"
+  },
+  "objects": [
+    {
+      "id": "toys",
+      "title": "Living Toys",
+      "image": "assets/img/globe-toys.webp",
+      "question": {
+        "id": "g1-toys-q",
+        "text": "What if your toys came to life?"
+      },
+      "guiding": [
+        {
+          "id": "g1-toys-1",
+          "text": "Which toy would wake up first?"
+        },
+        {
+          "id": "g1-toys-2",
+          "text": "What would you do together?"
+        },
+        {
+          "id": "g1-toys-3",
+          "text": "What would they eat?"
+        },
+        {
+          "id": "g1-toys-4",
+          "text": "Where would they sleep?"
+        },
+        {
+          "id": "g1-toys-5",
+          "text": "Would they be fun or annoying?"
+        }
+      ],
+      "inspiration": {
+        "id": "g1-toys-i",
+        "text": "Draw your toys having breakfast with you, make a puppet, or act out a funny conversation with your favorite toy."
+      }
+    },
+    {
+      "id": "icecream",
+      "title": "Ice Cream Clouds",
+      "image": "assets/img/globe-icecream.webp",
+      "question": {
+        "id": "g1-ice-q",
+        "text": "What if clouds were made of ice cream?"
+      },
+      "guiding": [
+        {
+          "id": "g1-ice-1",
+          "text": "What flavors would they be?"
+        },
+        {
+          "id": "g1-ice-2",
+          "text": "How would you reach them?"
+        },
+        {
+          "id": "g1-ice-3",
+          "text": "What would happen when it rained?"
+        },
+        {
+          "id": "g1-ice-4",
+          "text": "What would happen on a hot day?"
+        },
+        {
+          "id": "g1-ice-5",
+          "text": "Who would you share your ice cream with?"
+        }
+      ],
+      "inspiration": {
+        "id": "g1-ice-i",
+        "text": "Draw a delicious sky, make colorful ice cream clouds using paper or cotton, or tell a story about ice cream falling from the sky."
+      }
+    },
+    {
+      "id": "animals",
+      "title": "Animals at School",
+      "image": "assets/img/globe-animals.webp",
+      "question": {
+        "id": "g1-ani-q",
+        "text": "What if animals went to school?"
+      },
+      "guiding": [
+        {
+          "id": "g1-ani-1",
+          "text": "Which animals would be in your class?"
+        },
+        {
+          "id": "g1-ani-2",
+          "text": "Who would be the teacher?"
+        },
+        {
+          "id": "g1-ani-3",
+          "text": "What would they learn?"
+        },
+        {
+          "id": "g1-ani-4",
+          "text": "What would they bring for lunch?"
+        },
+        {
+          "id": "g1-ani-5",
+          "text": "Which animal would be the naughtiest?"
+        }
+      ],
+      "inspiration": {
+        "id": "g1-ani-i",
+        "text": "Draw an animal classroom, create animal puppets, or act out the funniest school day ever."
+      }
+    },
+    {
+      "id": "shoes",
+      "title": "Flying Shoes",
+      "image": "assets/img/globe-shoes.webp",
+      "question": {
+        "id": "g1-sho-q",
+        "text": "What if your shoes could fly?"
+      },
+      "guiding": [
+        {
+          "id": "g1-sho-1",
+          "text": "What would your shoes look like?"
+        },
+        {
+          "id": "g1-sho-2",
+          "text": "Where would you fly?"
+        },
+        {
+          "id": "g1-sho-3",
+          "text": "What would you see from the sky?"
+        },
+        {
+          "id": "g1-sho-4",
+          "text": "Who would you take with you?"
+        },
+        {
+          "id": "g1-sho-5",
+          "text": "How would you make your shoes stop flying?"
+        }
+      ],
+      "inspiration": {
+        "id": "g1-sho-i",
+        "text": "Design your magical shoes, make a small model, or tell us about your flying adventure."
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "toys",
+        "x": 0.23,
+        "y": 0.7,
+        "w": 0.15
+      },
+      {
+        "id": "icecream",
+        "x": 0.41,
+        "y": 0.62,
+        "w": 0.13
+      },
+      {
+        "id": "animals",
+        "x": 0.59,
+        "y": 0.62,
+        "w": 0.13
+      },
+      {
+        "id": "shoes",
+        "x": 0.77,
+        "y": 0.7,
+        "w": 0.15
+      }
+    ],
+    "portrait": [
+      {
+        "id": "toys",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "icecream",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "animals",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "shoes",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Need an idea?",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to imagine!",
+    "backToGarden": "Back to the garden",
+    "anotherGlobe": "Explore another snow globe",
+    "backToVillage": "Back to the Village of Nine Doors"
+  },
+  "creative": {
+    "title": {
+      "id": "g1-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g1-c-intro",
+      "text": "You can:"
+    },
+    "options": [
+      {
+        "id": "g1-c-o1",
+        "text": "Draw it.",
+        "icon": "🖍️"
+      },
+      {
+        "id": "g1-c-o2",
+        "text": "Make it.",
+        "icon": "✂️"
+      },
+      {
+        "id": "g1-c-o3",
+        "text": "Tell a story.",
+        "icon": "📖"
+      },
+      {
+        "id": "g1-c-o4",
+        "text": "Act it out.",
+        "icon": "🎭"
+      }
+    ],
+    "reassurance": [
+      {
+        "id": "g1-r1",
+        "text": "You don’t need to answer every question."
+      },
+      {
+        "id": "g1-r2",
+        "text": "They are little sparks to help you imagine."
+      },
+      {
+        "id": "g1-r3",
+        "text": "It doesn’t have to be big."
+      },
+      {
+        "id": "g1-r4",
+        "text": "It doesn’t have to be perfect."
+      },
+      {
+        "id": "g1-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g1-z-title",
+      "text": "Keep your little magic safe!"
+    },
+    "lines": [
+      {
+        "id": "g1-z1",
+        "text": "When we return to school, share your imaginary world with your friends in English."
+      },
+      {
+        "id": "g1-z2",
+        "text": "Some words to help you:"
+      }
+    ],
+    "starters": [
+      {
+        "id": "g1-z-s1",
+        "text": "I imagined..."
+      },
+      {
+        "id": "g1-z-s2",
+        "text": "In my world..."
+      },
+      {
+        "id": "g1-z-s3",
+        "text": "I can see..."
+      },
+      {
+        "id": "g1-z-s4",
+        "text": "My favorite part is..."
+      }
+    ],
+    "farewell": {
+      "id": "g1-z-f",
+      "text": "Happy winter break, Little Dreamer!"
+    },
+    "motto": {
+      "id": "g1-z-m",
+      "text": "Never stop asking, “What if…?”",
+      "say": "Never stop asking... What if?"
+    }
+  }
+}

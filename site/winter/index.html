@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Wonderful World of What If…? · TMS Winter Imagination Project</title>
+  <meta name="theme-color" content="#0b1433">
+  <link rel="icon" href="assets/img/tms-shield.png">
+  <link rel="preload" href="assets/img/village.webp" as="image">
+  <link rel="stylesheet" href="css/winter.css">
+</head>
+<body>
+  <!-- Scenes (village / grade world) are drawn here -->
+  <main id="scene" aria-live="polite"></main>
+
+  <!-- Gentle snowfall over every scene -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Opening cinematic: a full-screen overlay above the village -->
+  <section id="intro" class="intro hidden" aria-label="A secret invitation">
+    <div class="intro-dim"></div>
+    <div class="envelope" id="envelope">
+      <div class="env-glow"></div>
+      <div class="env-inside"></div>
+      <img class="env-base" src="assets/img/env-base.webp" alt="">
+      <div class="env-flap-wrap"><img class="env-flap" src="assets/img/env-flap.webp" alt=""></div>
+      <div class="env-light"></div>
+      <img class="env-seal half left" src="assets/img/env-seal.webp" alt="">
+      <img class="env-seal half right" src="assets/img/env-seal.webp" alt="">
+      <button class="env-seal-btn" id="sealBtn" type="button" aria-label="Break the seal"></button>
+    </div>
+    <p class="intro-hint" id="introHint">Tap the seal to open your invitation</p>
+
+    <div class="letter" id="letter" role="document">
+      <div class="letter-paper">
+        <img class="letter-bg" src="assets/img/parchment.webp" alt="">
+        <div class="letter-text" id="letterText"></div>
+      </div>
+      <canvas class="burn-fx" id="burnFx" aria-hidden="true"></canvas>
+    </div>
+    <div class="countdown" id="countdown" aria-live="assertive"></div>
+    <button class="skip-btn" id="skipBtn" type="button">Skip introduction ⏭</button>
+  </section>
+
+  <!-- Embers, sparks and portal flashes -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="portal-flash" id="portalFlash" aria-hidden="true"></div>
+
+  <!-- Always-available controls -->
+  <nav class="controls" aria-label="Settings">
+    <a class="ctl" href="../index.html" title="Back to TMS English World" aria-label="Back to TMS English World"><img src="assets/img/tms-shield.png" alt=""></a>
+    <button class="ctl" id="soundBtn" type="button" aria-pressed="true" title="Sound on/off">🔊</button>
+    <button class="ctl" id="replayBtn" type="button" title="Replay the invitation">↺</button>
+    <button class="ctl" id="motionBtn" type="button" aria-pressed="false" title="Reduce motion">✦</button>
+  </nav>
+  <button class="sound-nudge hidden" id="soundNudge" type="button">🔊 Tap to hear the magic</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/village.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

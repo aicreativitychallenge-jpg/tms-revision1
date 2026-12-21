@@ -1,0 +1,371 @@
+{
+  "grade": 8,
+  "name": "Future Thinkers",
+  "tagline": "Tomorrow depends on the questions we ask today.",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g8/background.webp",
+  "bgWidth": 1536,
+  "bgHeight": 1024,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear Future Thinker,",
+    "lines": [
+      {
+        "id": "g8-w1",
+        "text": "The future is filled with possibilities that nobody can fully predict."
+      },
+      {
+        "id": "g8-w2",
+        "text": "New technologies, new ideas and new generations will change the way people live."
+      },
+      {
+        "id": "g8-w3",
+        "text": "You are about to explore four possible futures."
+      },
+      {
+        "id": "g8-w4",
+        "text": "Choose one and consider not only what might happen, but what it might mean."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "teenagers-rule-the-world",
+      "title": "The Teenage World",
+      "image": "assets/img/g8/teenagers_rule_the_world.webp",
+      "question": {
+        "id": "g8-1-q",
+        "text": "What if teenagers were responsible for running the world?"
+      },
+      "guiding": [
+        {
+          "id": "g8-1-1",
+          "text": "Which problems would teenagers address first?"
+        },
+        {
+          "id": "g8-1-2",
+          "text": "What rules or priorities would change?"
+        },
+        {
+          "id": "g8-1-3",
+          "text": "What strengths would young leaders bring?"
+        },
+        {
+          "id": "g8-1-4",
+          "text": "What difficulties might they face?"
+        },
+        {
+          "id": "g8-1-5",
+          "text": "Would the world be better with teenage leaders, adult leaders or a combination of both?"
+        }
+      ],
+      "inspiration": {
+        "id": "g8-1-i",
+        "text": "Create a youth manifesto. Deliver a fictional global leadership speech. Design a plan for a teenage-led society.",
+        "items": [
+          "Create a youth manifesto.",
+          "Deliver a fictional global leadership speech.",
+          "Design a plan for a teenage-led society."
+        ]
+      }
+    },
+    {
+      "id": "robotic-teachers",
+      "title": "The Robotic Classroom",
+      "image": "assets/img/g8/robotic_teachers.webp",
+      "question": {
+        "id": "g8-2-q",
+        "text": "What if robots replaced all human teachers?"
+      },
+      "guiding": [
+        {
+          "id": "g8-2-1",
+          "text": "How would lessons and classrooms change?"
+        },
+        {
+          "id": "g8-2-2",
+          "text": "What could robotic teachers do particularly well?"
+        },
+        {
+          "id": "g8-2-3",
+          "text": "What might students miss about human teachers?"
+        },
+        {
+          "id": "g8-2-4",
+          "text": "How would robots handle emotions, motivation and disagreements?"
+        },
+        {
+          "id": "g8-2-5",
+          "text": "Would you prefer robotic teachers, human teachers or both? Why?"
+        }
+      ],
+      "inspiration": {
+        "id": "g8-2-i",
+        "text": "Create a fictional classroom scene. Design an ideal robotic teacher. Present a balanced argument or mock debate.",
+        "items": [
+          "Create a fictional classroom scene.",
+          "Design an ideal robotic teacher.",
+          "Present a balanced argument or mock debate."
+        ]
+      }
+    },
+    {
+      "id": "future-self",
+      "title": "Your Future Self",
+      "image": "assets/img/g8/future_self.webp",
+      "question": {
+        "id": "g8-3-q",
+        "text": "What if you could meet yourself twenty years in the future?"
+      },
+      "guiding": [
+        {
+          "id": "g8-3-1",
+          "text": "What would you want to know about your future life?"
+        },
+        {
+          "id": "g8-3-2",
+          "text": "What achievements would you hope to hear about?"
+        },
+        {
+          "id": "g8-3-3",
+          "text": "What advice might your future self give you?"
+        },
+        {
+          "id": "g8-3-4",
+          "text": "Would knowing your future change the decisions you make today?"
+        },
+        {
+          "id": "g8-3-5",
+          "text": "Would you actually want to know everything about your future?"
+        }
+      ],
+      "inspiration": {
+        "id": "g8-3-i",
+        "text": "Write or perform an imaginary interview. Create a dialogue between your present and future selves. Design a time capsule containing your hopes and questions.",
+        "items": [
+          "Write or perform an imaginary interview.",
+          "Create a dialogue between your present and future selves.",
+          "Design a time capsule containing your hopes and questions."
+        ]
+      }
+    },
+    {
+      "id": "future-invention",
+      "title": "An Invention from Tomorrow",
+      "image": "assets/img/g8/future_invention.webp",
+      "question": {
+        "id": "g8-4-q",
+        "text": "What if you could travel into the future and bring back one invention?"
+      },
+      "guiding": [
+        {
+          "id": "g8-4-1",
+          "text": "What problem would your chosen invention solve?"
+        },
+        {
+          "id": "g8-4-2",
+          "text": "How would it work?"
+        },
+        {
+          "id": "g8-4-3",
+          "text": "Who would benefit most from it?"
+        },
+        {
+          "id": "g8-4-4",
+          "text": "What unexpected problems could it create?"
+        },
+        {
+          "id": "g8-4-5",
+          "text": "Should everyone have access to it? Why?"
+        }
+      ],
+      "inspiration": {
+        "id": "g8-4-i",
+        "text": "Create a labeled invention design. Present a futuristic product pitch. Produce a fictional news report about its arrival.",
+        "items": [
+          "Create a labeled invention design.",
+          "Present a futuristic product pitch.",
+          "Produce a fictional news report about its arrival."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "teenagers-rule-the-world",
+        "x": 0.2,
+        "y": 0.93,
+        "w": 0.17
+      },
+      {
+        "id": "robotic-teachers",
+        "x": 0.39,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "future-self",
+        "x": 0.61,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "future-invention",
+        "x": 0.8,
+        "y": 0.93,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "teenagers-rule-the-world",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "robotic-teachers",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "future-self",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "future-invention",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Future Thinkers",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g8-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g8-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g8-c-o1",
+        "text": "Write a fictional scenario.",
+        "icon": "📜"
+      },
+      {
+        "id": "g8-c-o2",
+        "text": "Create symbolic artwork.",
+        "icon": "🎨"
+      },
+      {
+        "id": "g8-c-o3",
+        "text": "Give a speech.",
+        "icon": "🎙️"
+      },
+      {
+        "id": "g8-c-o4",
+        "text": "Write a dialogue.",
+        "icon": "💬"
+      },
+      {
+        "id": "g8-c-o5",
+        "text": "Hold a debate or argument.",
+        "icon": "⚖️"
+      },
+      {
+        "id": "g8-c-o6",
+        "text": "Explore a thought experiment.",
+        "icon": "🧠"
+      }
+    ],
+    "own": {
+      "id": "g8-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g8-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g8-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g8-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g8-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g8-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g8-z-title",
+      "text": "The future is shaped by imagination, responsibility and the choices we make today."
+    },
+    "lines": [
+      {
+        "id": "g8-z1",
+        "text": "Bring your vision back to school and share it in English."
+      },
+      {
+        "id": "g8-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g8-z-s1",
+        "text": "In this possible future..."
+      },
+      {
+        "id": "g8-z-s2",
+        "text": "The greatest advantage would be..."
+      },
+      {
+        "id": "g8-z-s3",
+        "text": "However, we should also consider..."
+      },
+      {
+        "id": "g8-z-s4",
+        "text": "This could have long-term consequences for..."
+      },
+      {
+        "id": "g8-z-s5",
+        "text": "I believe the best approach would be..."
+      }
+    ],
+    "farewell": {
+      "id": "g8-z-f",
+      "text": "Happy winter break, Future Thinker!"
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "grade": 4,
+  "name": "World Builders",
+  "tagline": "If you could build a world, what would it be like?",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g4/background.webp",
+  "bgWidth": 1536,
+  "bgHeight": 1024,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear World Builder,",
+    "lines": [
+      {
+        "id": "g4-w1",
+        "text": "Beyond the clouds are worlds that have never been discovered."
+      },
+      {
+        "id": "g4-w2",
+        "text": "Their mountains, cities, homes and adventures are waiting for someone to imagine them."
+      },
+      {
+        "id": "g4-w3",
+        "text": "That someone could be you."
+      },
+      {
+        "id": "g4-w4",
+        "text": "Choose one of the four worlds and begin building something extraordinary."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "miniature-country",
+      "title": "Your Own Country",
+      "image": "assets/img/g4/miniature_country.webp",
+      "question": {
+        "id": "g4-1-q",
+        "text": "What if you could create your own country?"
+      },
+      "guiding": [
+        {
+          "id": "g4-1-1",
+          "text": "What would you name your country?"
+        },
+        {
+          "id": "g4-1-2",
+          "text": "What would its flag look like?"
+        },
+        {
+          "id": "g4-1-3",
+          "text": "Where would people live and work?"
+        },
+        {
+          "id": "g4-1-4",
+          "text": "What special rules would everyone follow?"
+        },
+        {
+          "id": "g4-1-5",
+          "text": "What would make people want to visit?"
+        }
+      ],
+      "inspiration": {
+        "id": "g4-1-i",
+        "text": "Design a flag and map. Create a travel brochure. Build a miniature model or introduce your country as its leader.",
+        "items": [
+          "Design a flag and map.",
+          "Create a travel brochure.",
+          "Build a miniature model or introduce your country as its leader."
+        ]
+      }
+    },
+    {
+      "id": "enchanted-treehouse",
+      "title": "Life in the Trees",
+      "image": "assets/img/g4/enchanted_treehouse.webp",
+      "question": {
+        "id": "g4-2-q",
+        "text": "What if everyone lived in treehouses?"
+      },
+      "guiding": [
+        {
+          "id": "g4-2-1",
+          "text": "What would your treehouse look like?"
+        },
+        {
+          "id": "g4-2-2",
+          "text": "How would people travel between their homes?"
+        },
+        {
+          "id": "g4-2-3",
+          "text": "Where would children go to school?"
+        },
+        {
+          "id": "g4-2-4",
+          "text": "How would people get food and water?"
+        },
+        {
+          "id": "g4-2-5",
+          "text": "What would be the best and hardest parts of living there?"
+        }
+      ],
+      "inspiration": {
+        "id": "g4-2-i",
+        "text": "Design a treehouse community. Create an illustrated map. Make a model using simple recycled materials.",
+        "items": [
+          "Design a treehouse community.",
+          "Create an illustrated map.",
+          "Make a model using simple recycled materials."
+        ]
+      }
+    },
+    {
+      "id": "winter-amusement-park",
+      "title": "The Ultimate Amusement Park",
+      "image": "assets/img/g4/winter_amusement_park.webp",
+      "question": {
+        "id": "g4-3-q",
+        "text": "What if you could design the world's most amazing amusement park?"
+      },
+      "guiding": [
+        {
+          "id": "g4-3-1",
+          "text": "What would your park be called?"
+        },
+        {
+          "id": "g4-3-2",
+          "text": "What unusual rides would it have?"
+        },
+        {
+          "id": "g4-3-3",
+          "text": "What special food would visitors enjoy?"
+        },
+        {
+          "id": "g4-3-4",
+          "text": "How would you make the park safe and fun?"
+        },
+        {
+          "id": "g4-3-5",
+          "text": "What would make it different from every other park?"
+        }
+      ],
+      "inspiration": {
+        "id": "g4-3-i",
+        "text": "Draw a park map. Design tickets, posters or rides. Present your park in a short advertisement.",
+        "items": [
+          "Draw a park map.",
+          "Design tickets, posters or rides.",
+          "Present your park in a short advertisement."
+        ]
+      }
+    },
+    {
+      "id": "childrens-city",
+      "title": "The Children's City",
+      "image": "assets/img/g4/childrens_city.webp",
+      "question": {
+        "id": "g4-4-q",
+        "text": "What if children were in charge of an entire city?"
+      },
+      "guiding": [
+        {
+          "id": "g4-4-1",
+          "text": "What would your city look like?"
+        },
+        {
+          "id": "g4-4-2",
+          "text": "What rules would children create?"
+        },
+        {
+          "id": "g4-4-3",
+          "text": "What jobs would people have?"
+        },
+        {
+          "id": "g4-4-4",
+          "text": "How would children solve disagreements?"
+        },
+        {
+          "id": "g4-4-5",
+          "text": "What would make the city a wonderful place to live?"
+        }
+      ],
+      "inspiration": {
+        "id": "g4-4-i",
+        "text": "Draw or build your city. Create a city rulebook. Present your city as its mayor.",
+        "items": [
+          "Draw or build your city.",
+          "Create a city rulebook.",
+          "Present your city as its mayor."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "miniature-country",
+        "x": 0.22,
+        "y": 0.84,
+        "w": 0.17
+      },
+      {
+        "id": "enchanted-treehouse",
+        "x": 0.4,
+        "y": 0.66,
+        "w": 0.125
+      },
+      {
+        "id": "winter-amusement-park",
+        "x": 0.6,
+        "y": 0.66,
+        "w": 0.15
+      },
+      {
+        "id": "childrens-city",
+        "x": 0.78,
+        "y": 0.84,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "miniature-country",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "enchanted-treehouse",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "winter-amusement-park",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "childrens-city",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to World Builders",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g4-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g4-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g4-c-o1",
+        "text": "Make a map or design.",
+        "icon": "🗺️"
+      },
+      {
+        "id": "g4-c-o2",
+        "text": "Build a model.",
+        "icon": "🏗️"
+      },
+      {
+        "id": "g4-c-o3",
+        "text": "Draw a blueprint.",
+        "icon": "📐"
+      },
+      {
+        "id": "g4-c-o4",
+        "text": "Create a poster or advertisement.",
+        "icon": "🪧"
+      },
+      {
+        "id": "g4-c-o5",
+        "text": "Give a short presentation.",
+        "icon": "🎤"
+      }
+    ],
+    "own": {
+      "id": "g4-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g4-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g4-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g4-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g4-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g4-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g4-z-title",
+      "text": "A world that exists in your imagination today might inspire something extraordinary tomorrow."
+    },
+    "lines": [
+      {
+        "id": "g4-z1",
+        "text": "Bring your world to school and introduce it to your friends in English."
+      },
+      {
+        "id": "g4-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g4-z-s1",
+        "text": "Welcome to my world..."
+      },
+      {
+        "id": "g4-z-s2",
+        "text": "I designed it this way because..."
+      },
+      {
+        "id": "g4-z-s3",
+        "text": "People in my world would..."
+      },
+      {
+        "id": "g4-z-s4",
+        "text": "One special feature is..."
+      },
+      {
+        "id": "g4-z-s5",
+        "text": "My world would be different because..."
+      }
+    ],
+    "farewell": {
+      "id": "g4-z-f",
+      "text": "Happy winter break, World Builder!"
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "grade": 7,
+  "name": "Reality Benders",
+  "tagline": "Change one thing. Imagine everything that follows.",
+  "narration": false,
+  "voice": "af_bella",
+  "background": "assets/img/g7/background.webp",
+  "bgWidth": 1672,
+  "bgHeight": 941,
+  "objectNoun": "possibility",
+  "welcome": {
+    "title": "Dear Reality Bender,",
+    "lines": [
+      {
+        "id": "g7-w1",
+        "text": "What if the world you know suddenly stopped following its usual rules?"
+      },
+      {
+        "id": "g7-w2",
+        "text": "What would change? What would remain the same?"
+      },
+      {
+        "id": "g7-w3",
+        "text": "Would your new reality be better, worse or simply different?"
+      },
+      {
+        "id": "g7-w4",
+        "text": "Explore four alternative realities and discover how one impossible change could affect everything."
+      }
+    ],
+    "button": "Begin exploring"
+  },
+  "objects": [
+    {
+      "id": "no-internet",
+      "title": "The Disconnected World",
+      "image": "assets/img/g7/no_internet.webp",
+      "question": {
+        "id": "g7-1-q",
+        "text": "What if the internet disappeared for an entire month?"
+      },
+      "guiding": [
+        {
+          "id": "g7-1-1",
+          "text": "How would your daily routine change?"
+        },
+        {
+          "id": "g7-1-2",
+          "text": "How would people communicate and find information?"
+        },
+        {
+          "id": "g7-1-3",
+          "text": "What would become more difficult?"
+        },
+        {
+          "id": "g7-1-4",
+          "text": "What might actually improve?"
+        },
+        {
+          "id": "g7-1-5",
+          "text": "Would people feel differently about the internet when it returned?"
+        }
+      ],
+      "inspiration": {
+        "id": "g7-1-i",
+        "text": "Create a diary entry from the disconnected world. Make a comic or mock news report. Present the advantages and disadvantages of life without the internet.",
+        "items": [
+          "Create a diary entry from the disconnected world.",
+          "Make a comic or mock news report.",
+          "Present the advantages and disadvantages of life without the internet."
+        ]
+      }
+    },
+    {
+      "id": "role-reversal",
+      "title": "Reversed Roles",
+      "image": "assets/img/g7/role_reversal.webp",
+      "question": {
+        "id": "g7-2-q",
+        "text": "What if parents and children exchanged roles for one week?"
+      },
+      "guiding": [
+        {
+          "id": "g7-2-1",
+          "text": "What responsibilities would you have?"
+        },
+        {
+          "id": "g7-2-2",
+          "text": "What rules would you establish at home?"
+        },
+        {
+          "id": "g7-2-3",
+          "text": "What would your parents enjoy about being children?"
+        },
+        {
+          "id": "g7-2-4",
+          "text": "What unexpected difficulties might arise?"
+        },
+        {
+          "id": "g7-2-5",
+          "text": "What might both generations learn about each other?"
+        }
+      ],
+      "inspiration": {
+        "id": "g7-2-i",
+        "text": "Create a humorous dialogue. Perform a role-reversal scene. Write or illustrate a day in your reversed life.",
+        "items": [
+          "Create a humorous dialogue.",
+          "Perform a role-reversal scene.",
+          "Write or illustrate a day in your reversed life."
+        ]
+      }
+    },
+    {
+      "id": "pause-time",
+      "title": "The Power to Pause",
+      "image": "assets/img/g7/pause_time.webp",
+      "question": {
+        "id": "g7-3-q",
+        "text": "What if you could pause time whenever you wanted?"
+      },
+      "guiding": [
+        {
+          "id": "g7-3-1",
+          "text": "When would you use this power?"
+        },
+        {
+          "id": "g7-3-2",
+          "text": "What would you do while everyone else was frozen?"
+        },
+        {
+          "id": "g7-3-3",
+          "text": "How could this ability help other people?"
+        },
+        {
+          "id": "g7-3-4",
+          "text": "How might someone misuse this power?"
+        },
+        {
+          "id": "g7-3-5",
+          "text": "Would having unlimited extra time make you happier?"
+        }
+      ],
+      "inspiration": {
+        "id": "g7-3-i",
+        "text": "Create a short fictional story. Design a time-control device. Present the advantages and consequences of this power.",
+        "items": [
+          "Create a short fictional story.",
+          "Design a time-control device.",
+          "Present the advantages and consequences of this power."
+        ]
+      }
+    },
+    {
+      "id": "mind-reading",
+      "title": "Inside Other Minds",
+      "image": "assets/img/g7/mind_reading.webp",
+      "question": {
+        "id": "g7-4-q",
+        "text": "What if you could read other people's minds?"
+      },
+      "guiding": [
+        {
+          "id": "g7-4-1",
+          "text": "Whose thoughts would you be curious about?"
+        },
+        {
+          "id": "g7-4-2",
+          "text": "How might this ability help you understand others?"
+        },
+        {
+          "id": "g7-4-3",
+          "text": "What problems could it cause in friendships?"
+        },
+        {
+          "id": "g7-4-4",
+          "text": "Should people's thoughts remain private?"
+        },
+        {
+          "id": "g7-4-5",
+          "text": "Would you choose to keep this power forever?"
+        }
+      ],
+      "inspiration": {
+        "id": "g7-4-i",
+        "text": "Write or perform an imaginary conversation. Create a comic showing spoken words and hidden thoughts. Present an argument for or against keeping the power.",
+        "items": [
+          "Write or perform an imaginary conversation.",
+          "Create a comic showing spoken words and hidden thoughts.",
+          "Present an argument for or against keeping the power."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "no-internet",
+        "x": 0.2,
+        "y": 0.92,
+        "w": 0.17
+      },
+      {
+        "id": "role-reversal",
+        "x": 0.39,
+        "y": 0.74,
+        "w": 0.15
+      },
+      {
+        "id": "pause-time",
+        "x": 0.61,
+        "y": 0.74,
+        "w": 0.15
+      },
+      {
+        "id": "mind-reading",
+        "x": 0.8,
+        "y": 0.92,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "no-internet",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "role-reversal",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "pause-time",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "mind-reading",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Reality Benders",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Speaking support:"
+  },
+  "creative": {
+    "title": {
+      "id": "g7-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g7-c-intro",
+      "text": "Some optional ways to bring your idea to life:"
+    },
+    "options": [
+      {
+        "id": "g7-c-o1",
+        "text": "Write a fictional scenario.",
+        "icon": "📜"
+      },
+      {
+        "id": "g7-c-o2",
+        "text": "Create symbolic artwork.",
+        "icon": "🎨"
+      },
+      {
+        "id": "g7-c-o3",
+        "text": "Give a speech.",
+        "icon": "🎙️"
+      },
+      {
+        "id": "g7-c-o4",
+        "text": "Write a dialogue.",
+        "icon": "💬"
+      },
+      {
+        "id": "g7-c-o5",
+        "text": "Hold a debate or argument.",
+        "icon": "⚖️"
+      },
+      {
+        "id": "g7-c-o6",
+        "text": "Explore a thought experiment.",
+        "icon": "🧠"
+      }
+    ],
+    "own": {
+      "id": "g7-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g7-r1",
+        "text": "You do not need to answer every guiding question."
+      },
+      {
+        "id": "g7-r2",
+        "text": "They are sparks to help you imagine."
+      },
+      {
+        "id": "g7-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g7-r4",
+        "text": "It does not have to be expensive, complicated or perfect."
+      },
+      {
+        "id": "g7-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g7-z-title",
+      "text": "Changing one rule can change an entire reality."
+    },
+    "lines": [
+      {
+        "id": "g7-z1",
+        "text": "Bring your alternative world to school and share what you discovered about the real one."
+      },
+      {
+        "id": "g7-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g7-z-s1",
+        "text": "If this happened, I think..."
+      },
+      {
+        "id": "g7-z-s2",
+        "text": "At first, people might..."
+      },
+      {
+        "id": "g7-z-s3",
+        "text": "One unexpected consequence would be..."
+      },
+      {
+        "id": "g7-z-s4",
+        "text": "Although it could be useful..."
+      },
+      {
+        "id": "g7-z-s5",
+        "text": "Ultimately, I would choose..."
+      }
+    ],
+    "farewell": {
+      "id": "g7-z-f",
+      "text": "Happy winter break, Reality Bender!"
+    }
+  }
+}

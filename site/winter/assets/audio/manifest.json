@@ -1,0 +1,710 @@
+{
+ "inv-01": {
+  "file": "inv-01.mp3",
+  "dur": 1.73
+ },
+ "inv-02": {
+  "file": "inv-02.mp3",
+  "dur": 2.14
+ },
+ "inv-03": {
+  "file": "inv-03.mp3",
+  "dur": 2.95
+ },
+ "inv-04": {
+  "file": "inv-04.mp3",
+  "dur": 5.52
+ },
+ "inv-05": {
+  "file": "inv-05.mp3",
+  "dur": 5.45
+ },
+ "inv-06": {
+  "file": "inv-06.mp3",
+  "dur": 4.82
+ },
+ "inv-07": {
+  "file": "inv-07.mp3",
+  "dur": 3.65
+ },
+ "inv-08": {
+  "file": "inv-08.mp3",
+  "dur": 1.06
+ },
+ "inv-09": {
+  "file": "inv-09.mp3",
+  "dur": 4.54
+ },
+ "inv-10": {
+  "file": "inv-10.mp3",
+  "dur": 1.97
+ },
+ "inv-11": {
+  "file": "inv-11.mp3",
+  "dur": 4.32
+ },
+ "g1-w0": {
+  "file": "g1-w0.mp3",
+  "dur": 1.42
+ },
+ "g1-w1": {
+  "file": "g1-w1.mp3",
+  "dur": 2.04
+ },
+ "g1-w2": {
+  "file": "g1-w2.mp3",
+  "dur": 2.52
+ },
+ "g1-w3": {
+  "file": "g1-w3.mp3",
+  "dur": 3.17
+ },
+ "g1-w4": {
+  "file": "g1-w4.mp3",
+  "dur": 2.4
+ },
+ "g1-w5": {
+  "file": "g1-w5.mp3",
+  "dur": 2.23
+ },
+ "g1-toys-q": {
+  "file": "g1-toys-q.mp3",
+  "dur": 1.8
+ },
+ "g1-toys-1": {
+  "file": "g1-toys-1.mp3",
+  "dur": 1.8
+ },
+ "g1-toys-2": {
+  "file": "g1-toys-2.mp3",
+  "dur": 1.51
+ },
+ "g1-toys-3": {
+  "file": "g1-toys-3.mp3",
+  "dur": 1.22
+ },
+ "g1-toys-4": {
+  "file": "g1-toys-4.mp3",
+  "dur": 1.42
+ },
+ "g1-toys-5": {
+  "file": "g1-toys-5.mp3",
+  "dur": 1.85
+ },
+ "g1-toys-i": {
+  "file": "g1-toys-i.mp3",
+  "dur": 7.25
+ },
+ "g1-ice-q": {
+  "file": "g1-ice-q.mp3",
+  "dur": 2.21
+ },
+ "g1-ice-1": {
+  "file": "g1-ice-1.mp3",
+  "dur": 1.68
+ },
+ "g1-ice-2": {
+  "file": "g1-ice-2.mp3",
+  "dur": 1.49
+ },
+ "g1-ice-3": {
+  "file": "g1-ice-3.mp3",
+  "dur": 1.7
+ },
+ "g1-ice-4": {
+  "file": "g1-ice-4.mp3",
+  "dur": 1.8
+ },
+ "g1-ice-5": {
+  "file": "g1-ice-5.mp3",
+  "dur": 2.09
+ },
+ "g1-ice-i": {
+  "file": "g1-ice-i.mp3",
+  "dur": 9.38
+ },
+ "g1-ani-q": {
+  "file": "g1-ani-q.mp3",
+  "dur": 1.97
+ },
+ "g1-ani-1": {
+  "file": "g1-ani-1.mp3",
+  "dur": 2.16
+ },
+ "g1-ani-2": {
+  "file": "g1-ani-2.mp3",
+  "dur": 1.46
+ },
+ "g1-ani-3": {
+  "file": "g1-ani-3.mp3",
+  "dur": 1.3
+ },
+ "g1-ani-4": {
+  "file": "g1-ani-4.mp3",
+  "dur": 1.68
+ },
+ "g1-ani-5": {
+  "file": "g1-ani-5.mp3",
+  "dur": 2.06
+ },
+ "g1-ani-i": {
+  "file": "g1-ani-i.mp3",
+  "dur": 6.12
+ },
+ "g1-sho-q": {
+  "file": "g1-sho-q.mp3",
+  "dur": 1.78
+ },
+ "g1-sho-1": {
+  "file": "g1-sho-1.mp3",
+  "dur": 1.75
+ },
+ "g1-sho-2": {
+  "file": "g1-sho-2.mp3",
+  "dur": 1.27
+ },
+ "g1-sho-3": {
+  "file": "g1-sho-3.mp3",
+  "dur": 1.66
+ },
+ "g1-sho-4": {
+  "file": "g1-sho-4.mp3",
+  "dur": 1.49
+ },
+ "g1-sho-5": {
+  "file": "g1-sho-5.mp3",
+  "dur": 2.38
+ },
+ "g1-sho-i": {
+  "file": "g1-sho-i.mp3",
+  "dur": 6.05
+ },
+ "g1-c-title": {
+  "file": "g1-c-title.mp3",
+  "dur": 1.94
+ },
+ "g1-c-intro": {
+  "file": "g1-c-intro.mp3",
+  "dur": 0.94
+ },
+ "g1-c-o1": {
+  "file": "g1-c-o1.mp3",
+  "dur": 0.94
+ },
+ "g1-c-o2": {
+  "file": "g1-c-o2.mp3",
+  "dur": 0.91
+ },
+ "g1-c-o3": {
+  "file": "g1-c-o3.mp3",
+  "dur": 1.27
+ },
+ "g1-c-o4": {
+  "file": "g1-c-o4.mp3",
+  "dur": 1.1
+ },
+ "g1-r1": {
+  "file": "g1-r1.mp3",
+  "dur": 2.38
+ },
+ "g1-r2": {
+  "file": "g1-r2.mp3",
+  "dur": 2.45
+ },
+ "g1-r3": {
+  "file": "g1-r3.mp3",
+  "dur": 1.66
+ },
+ "g1-r4": {
+  "file": "g1-r4.mp3",
+  "dur": 1.82
+ },
+ "g1-r5": {
+  "file": "g1-r5.mp3",
+  "dur": 1.78
+ },
+ "g1-z-title": {
+  "file": "g1-z-title.mp3",
+  "dur": 1.82
+ },
+ "g1-z1": {
+  "file": "g1-z1.mp3",
+  "dur": 4.85
+ },
+ "g1-z2": {
+  "file": "g1-z2.mp3",
+  "dur": 1.61
+ },
+ "g1-z-s1": {
+  "file": "g1-z-s1.mp3",
+  "dur": 1.25
+ },
+ "g1-z-s2": {
+  "file": "g1-z-s2.mp3",
+  "dur": 1.25
+ },
+ "g1-z-s3": {
+  "file": "g1-z-s3.mp3",
+  "dur": 1.22
+ },
+ "g1-z-s4": {
+  "file": "g1-z-s4.mp3",
+  "dur": 1.66
+ },
+ "g1-z-f": {
+  "file": "g1-z-f.mp3",
+  "dur": 2.23
+ },
+ "g1-z-m": {
+  "file": "g1-z-m.mp3",
+  "dur": 2.35
+ },
+ "g2-w0": {
+  "file": "g2-w0.mp3",
+  "dur": 1.8
+ },
+ "g2-w1": {
+  "file": "g2-w1.mp3",
+  "dur": 4.66
+ },
+ "g2-w2": {
+  "file": "g2-w2.mp3",
+  "dur": 8.09
+ },
+ "g2-w3": {
+  "file": "g2-w3.mp3",
+  "dur": 2.78
+ },
+ "g2-w4": {
+  "file": "g2-w4.mp3",
+  "dur": 2.4
+ },
+ "g2-w5": {
+  "file": "g2-w5.mp3",
+  "dur": 2.26
+ },
+ "g2-1-q": {
+  "file": "g2-1-q.mp3",
+  "dur": 1.56
+ },
+ "g2-1-1": {
+  "file": "g2-1-1.mp3",
+  "dur": 1.94
+ },
+ "g2-1-2": {
+  "file": "g2-1-2.mp3",
+  "dur": 1.92
+ },
+ "g2-1-3": {
+  "file": "g2-1-3.mp3",
+  "dur": 1.68
+ },
+ "g2-1-4": {
+  "file": "g2-1-4.mp3",
+  "dur": 1.8
+ },
+ "g2-1-5": {
+  "file": "g2-1-5.mp3",
+  "dur": 2.06
+ },
+ "g2-1-i": {
+  "file": "g2-1-i.mp3",
+  "dur": 4.9
+ },
+ "g2-2-q": {
+  "file": "g2-2-q.mp3",
+  "dur": 2.81
+ },
+ "g2-2-1": {
+  "file": "g2-2-1.mp3",
+  "dur": 1.94
+ },
+ "g2-2-2": {
+  "file": "g2-2-2.mp3",
+  "dur": 2.18
+ },
+ "g2-2-3": {
+  "file": "g2-2-3.mp3",
+  "dur": 2.9
+ },
+ "g2-2-4": {
+  "file": "g2-2-4.mp3",
+  "dur": 1.75
+ },
+ "g2-2-5": {
+  "file": "g2-2-5.mp3",
+  "dur": 2.09
+ },
+ "g2-2-i": {
+  "file": "g2-2-i.mp3",
+  "dur": 5.52
+ },
+ "g2-3-q": {
+  "file": "g2-3-q.mp3",
+  "dur": 3.1
+ },
+ "g2-3-1": {
+  "file": "g2-3-1.mp3",
+  "dur": 1.46
+ },
+ "g2-3-2": {
+  "file": "g2-3-2.mp3",
+  "dur": 1.99
+ },
+ "g2-3-3": {
+  "file": "g2-3-3.mp3",
+  "dur": 1.85
+ },
+ "g2-3-4": {
+  "file": "g2-3-4.mp3",
+  "dur": 2.18
+ },
+ "g2-3-5": {
+  "file": "g2-3-5.mp3",
+  "dur": 1.51
+ },
+ "g2-3-i": {
+  "file": "g2-3-i.mp3",
+  "dur": 6.24
+ },
+ "g2-4-q": {
+  "file": "g2-4-q.mp3",
+  "dur": 1.66
+ },
+ "g2-4-1": {
+  "file": "g2-4-1.mp3",
+  "dur": 1.49
+ },
+ "g2-4-2": {
+  "file": "g2-4-2.mp3",
+  "dur": 1.54
+ },
+ "g2-4-3": {
+  "file": "g2-4-3.mp3",
+  "dur": 1.51
+ },
+ "g2-4-4": {
+  "file": "g2-4-4.mp3",
+  "dur": 1.99
+ },
+ "g2-4-5": {
+  "file": "g2-4-5.mp3",
+  "dur": 1.9
+ },
+ "g2-4-i": {
+  "file": "g2-4-i.mp3",
+  "dur": 5.5
+ },
+ "g2-c-title": {
+  "file": "g2-c-title.mp3",
+  "dur": 1.94
+ },
+ "g2-c-intro": {
+  "file": "g2-c-intro.mp3",
+  "dur": 3.86
+ },
+ "g2-c-o1": {
+  "file": "g2-c-o1.mp3",
+  "dur": 0.94
+ },
+ "g2-c-o2": {
+  "file": "g2-c-o2.mp3",
+  "dur": 0.91
+ },
+ "g2-c-o3": {
+  "file": "g2-c-o3.mp3",
+  "dur": 1.08
+ },
+ "g2-c-o4": {
+  "file": "g2-c-o4.mp3",
+  "dur": 1.27
+ },
+ "g2-c-o5": {
+  "file": "g2-c-o5.mp3",
+  "dur": 1.13
+ },
+ "g2-c-o6": {
+  "file": "g2-c-o6.mp3",
+  "dur": 1.1
+ },
+ "g2-c-own": {
+  "file": "g2-c-own.mp3",
+  "dur": 2.95
+ },
+ "g2-r1": {
+  "file": "g2-r1.mp3",
+  "dur": 2.38
+ },
+ "g2-r2": {
+  "file": "g2-r2.mp3",
+  "dur": 2.45
+ },
+ "g2-r3": {
+  "file": "g2-r3.mp3",
+  "dur": 3.07
+ },
+ "g2-r4": {
+  "file": "g2-r4.mp3",
+  "dur": 3.31
+ },
+ "g2-r5": {
+  "file": "g2-r5.mp3",
+  "dur": 1.78
+ },
+ "g2-z-title": {
+  "file": "g2-z-title.mp3",
+  "dur": 2.4
+ },
+ "g2-z1": {
+  "file": "g2-z1.mp3",
+  "dur": 5.28
+ },
+ "g2-z-fest": {
+  "file": "g2-z-fest.mp3",
+  "dur": 4.32
+ },
+ "g2-z-s1": {
+  "file": "g2-z-s1.mp3",
+  "dur": 1.25
+ },
+ "g2-z-s2": {
+  "file": "g2-z-s2.mp3",
+  "dur": 1.99
+ },
+ "g2-z-s3": {
+  "file": "g2-z-s3.mp3",
+  "dur": 1.08
+ },
+ "g2-z-s4": {
+  "file": "g2-z-s4.mp3",
+  "dur": 1.9
+ },
+ "g2-z-s5": {
+  "file": "g2-z-s5.mp3",
+  "dur": 1.73
+ },
+ "g2-z-f": {
+  "file": "g2-z-f.mp3",
+  "dur": 2.76
+ },
+ "g3-w0": {
+  "file": "g3-w0.mp3",
+  "dur": 1.68
+ },
+ "g3-w1": {
+  "file": "g3-w1.mp3",
+  "dur": 4.66
+ },
+ "g3-w2": {
+  "file": "g3-w2.mp3",
+  "dur": 6.96
+ },
+ "g3-w3": {
+  "file": "g3-w3.mp3",
+  "dur": 4.8
+ },
+ "g3-1-q": {
+  "file": "g3-1-q.mp3",
+  "dur": 3.53
+ },
+ "g3-1-1": {
+  "file": "g3-1-1.mp3",
+  "dur": 1.63
+ },
+ "g3-1-2": {
+  "file": "g3-1-2.mp3",
+  "dur": 2.23
+ },
+ "g3-1-3": {
+  "file": "g3-1-3.mp3",
+  "dur": 1.8
+ },
+ "g3-1-4": {
+  "file": "g3-1-4.mp3",
+  "dur": 1.49
+ },
+ "g3-1-5": {
+  "file": "g3-1-5.mp3",
+  "dur": 2.57
+ },
+ "g3-1-i": {
+  "file": "g3-1-i.mp3",
+  "dur": 7.99
+ },
+ "g3-2-q": {
+  "file": "g3-2-q.mp3",
+  "dur": 3.31
+ },
+ "g3-2-1": {
+  "file": "g3-2-1.mp3",
+  "dur": 1.82
+ },
+ "g3-2-2": {
+  "file": "g3-2-2.mp3",
+  "dur": 2.21
+ },
+ "g3-2-3": {
+  "file": "g3-2-3.mp3",
+  "dur": 1.51
+ },
+ "g3-2-4": {
+  "file": "g3-2-4.mp3",
+  "dur": 2.16
+ },
+ "g3-2-5": {
+  "file": "g3-2-5.mp3",
+  "dur": 2.69
+ },
+ "g3-2-i": {
+  "file": "g3-2-i.mp3",
+  "dur": 6.72
+ },
+ "g3-3-q": {
+  "file": "g3-3-q.mp3",
+  "dur": 2.74
+ },
+ "g3-3-1": {
+  "file": "g3-3-1.mp3",
+  "dur": 1.66
+ },
+ "g3-3-2": {
+  "file": "g3-3-2.mp3",
+  "dur": 1.63
+ },
+ "g3-3-3": {
+  "file": "g3-3-3.mp3",
+  "dur": 2.69
+ },
+ "g3-3-4": {
+  "file": "g3-3-4.mp3",
+  "dur": 1.8
+ },
+ "g3-3-5": {
+  "file": "g3-3-5.mp3",
+  "dur": 2.18
+ },
+ "g3-3-i": {
+  "file": "g3-3-i.mp3",
+  "dur": 6.36
+ },
+ "g3-4-q": {
+  "file": "g3-4-q.mp3",
+  "dur": 2.16
+ },
+ "g3-4-1": {
+  "file": "g3-4-1.mp3",
+  "dur": 1.73
+ },
+ "g3-4-2": {
+  "file": "g3-4-2.mp3",
+  "dur": 1.68
+ },
+ "g3-4-3": {
+  "file": "g3-4-3.mp3",
+  "dur": 1.56
+ },
+ "g3-4-4": {
+  "file": "g3-4-4.mp3",
+  "dur": 2.11
+ },
+ "g3-4-5": {
+  "file": "g3-4-5.mp3",
+  "dur": 1.97
+ },
+ "g3-4-i": {
+  "file": "g3-4-i.mp3",
+  "dur": 7.1
+ },
+ "g3-c-title": {
+  "file": "g3-c-title.mp3",
+  "dur": 1.94
+ },
+ "g3-c-intro": {
+  "file": "g3-c-intro.mp3",
+  "dur": 3.86
+ },
+ "g3-c-o1": {
+  "file": "g3-c-o1.mp3",
+  "dur": 0.94
+ },
+ "g3-c-o2": {
+  "file": "g3-c-o2.mp3",
+  "dur": 0.91
+ },
+ "g3-c-o3": {
+  "file": "g3-c-o3.mp3",
+  "dur": 1.08
+ },
+ "g3-c-o4": {
+  "file": "g3-c-o4.mp3",
+  "dur": 1.27
+ },
+ "g3-c-o5": {
+  "file": "g3-c-o5.mp3",
+  "dur": 1.13
+ },
+ "g3-c-o6": {
+  "file": "g3-c-o6.mp3",
+  "dur": 1.1
+ },
+ "g3-c-own": {
+  "file": "g3-c-own.mp3",
+  "dur": 2.95
+ },
+ "g3-r1": {
+  "file": "g3-r1.mp3",
+  "dur": 2.38
+ },
+ "g3-r2": {
+  "file": "g3-r2.mp3",
+  "dur": 2.45
+ },
+ "g3-r3": {
+  "file": "g3-r3.mp3",
+  "dur": 3.07
+ },
+ "g3-r4": {
+  "file": "g3-r4.mp3",
+  "dur": 3.31
+ },
+ "g3-r5": {
+  "file": "g3-r5.mp3",
+  "dur": 1.78
+ },
+ "g3-z-title": {
+  "file": "g3-z-title.mp3",
+  "dur": 2.76
+ },
+ "g3-z1": {
+  "file": "g3-z1.mp3",
+  "dur": 4.3
+ },
+ "g3-z-fest": {
+  "file": "g3-z-fest.mp3",
+  "dur": 4.32
+ },
+ "g3-z-s1": {
+  "file": "g3-z-s1.mp3",
+  "dur": 1.85
+ },
+ "g3-z-s2": {
+  "file": "g3-z-s2.mp3",
+  "dur": 1.82
+ },
+ "g3-z-s3": {
+  "file": "g3-z-s3.mp3",
+  "dur": 1.75
+ },
+ "g3-z-s4": {
+  "file": "g3-z-s4.mp3",
+  "dur": 1.46
+ },
+ "g3-z-s5": {
+  "file": "g3-z-s5.mp3",
+  "dur": 1.1
+ },
+ "g3-z-f": {
+  "file": "g3-z-f.mp3",
+  "dur": 2.76
+ }
+}

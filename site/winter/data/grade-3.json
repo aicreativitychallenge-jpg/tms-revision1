@@ -1,0 +1,367 @@
+{
+  "grade": 3,
+  "name": "Story Architects",
+  "tagline": "Every extraordinary story begins with an impossible idea.",
+  "narration": true,
+  "voice": "af_bella",
+  "background": "assets/img/g3/background.webp",
+  "bgWidth": 1536,
+  "bgHeight": 1024,
+  "objectNoun": "mysterious object",
+  "welcome": {
+    "title": "Dear Story Architect,",
+    "lines": [
+      {
+        "id": "g3-w1",
+        "text": "Some stories are waiting to be read. Others are waiting to be invented."
+      },
+      {
+        "id": "g3-w2",
+        "text": "In this enchanted library, four mysterious objects hold the beginnings of extraordinary adventures."
+      },
+      {
+        "id": "g3-w3",
+        "text": "Choose one, open your imagination and discover where your story takes you."
+      }
+    ],
+    "button": "Let’s explore!"
+  },
+  "objects": [
+    {
+      "id": "magic-key",
+      "title": "The Magic Key",
+      "image": "assets/img/g3/magic_key.webp",
+      "question": {
+        "id": "g3-1-q",
+        "text": "What if you found a magical key inside your schoolbag?"
+      },
+      "guiding": [
+        {
+          "id": "g3-1-1",
+          "text": "What would the key look like?"
+        },
+        {
+          "id": "g3-1-2",
+          "text": "Where would you find the door it opens?"
+        },
+        {
+          "id": "g3-1-3",
+          "text": "What would be behind that door?"
+        },
+        {
+          "id": "g3-1-4",
+          "text": "Who would you take with you?"
+        },
+        {
+          "id": "g3-1-5",
+          "text": "What unexpected adventure would happen?"
+        }
+      ],
+      "inspiration": {
+        "id": "g3-1-i",
+        "text": "Design the key and its mysterious door. Create an illustrated adventure. Make a comic strip about your discovery.",
+        "items": [
+          "Design the key and its mysterious door.",
+          "Create an illustrated adventure.",
+          "Make a comic strip about your discovery."
+        ]
+      }
+    },
+    {
+      "id": "living-storybook",
+      "title": "The Living Storybook",
+      "image": "assets/img/g3/living_storybook.webp",
+      "question": {
+        "id": "g3-2-q",
+        "text": "What if a character from your favorite story came to life?"
+      },
+      "guiding": [
+        {
+          "id": "g3-2-1",
+          "text": "Which character would you choose?"
+        },
+        {
+          "id": "g3-2-2",
+          "text": "How would the character enter your world?"
+        },
+        {
+          "id": "g3-2-3",
+          "text": "What would you do together?"
+        },
+        {
+          "id": "g3-2-4",
+          "text": "What trouble might the character cause?"
+        },
+        {
+          "id": "g3-2-5",
+          "text": "Would the character want to return to the book?"
+        }
+      ],
+      "inspiration": {
+        "id": "g3-2-i",
+        "text": "Create a conversation between yourself and the character. Illustrate your adventure. Act out a scene.",
+        "items": [
+          "Create a conversation between yourself and the character.",
+          "Illustrate your adventure.",
+          "Act out a scene."
+        ]
+      }
+    },
+    {
+      "id": "secret-room",
+      "title": "The Secret Room",
+      "image": "assets/img/g3/secret_room.webp",
+      "question": {
+        "id": "g3-3-q",
+        "text": "What if you discovered a secret room in your house?"
+      },
+      "guiding": [
+        {
+          "id": "g3-3-1",
+          "text": "Where would its entrance be?"
+        },
+        {
+          "id": "g3-3-2",
+          "text": "What would the room look like?"
+        },
+        {
+          "id": "g3-3-3",
+          "text": "What unusual things would you find inside?"
+        },
+        {
+          "id": "g3-3-4",
+          "text": "Would you tell anyone about it?"
+        },
+        {
+          "id": "g3-3-5",
+          "text": "What mystery might the room hide?"
+        }
+      ],
+      "inspiration": {
+        "id": "g3-3-i",
+        "text": "Draw a map of the secret room. Make a small model. Tell a mystery story about your discovery.",
+        "items": [
+          "Draw a map of the secret room.",
+          "Make a small model.",
+          "Tell a mystery story about your discovery."
+        ]
+      }
+    },
+    {
+      "id": "superhero-cape",
+      "title": "The Superhero Cape",
+      "image": "assets/img/g3/superhero_cape.webp",
+      "question": {
+        "id": "g3-4-q",
+        "text": "What if you woke up with a superpower?"
+      },
+      "guiding": [
+        {
+          "id": "g3-4-1",
+          "text": "What would your superpower be?"
+        },
+        {
+          "id": "g3-4-2",
+          "text": "How would you discover it?"
+        },
+        {
+          "id": "g3-4-3",
+          "text": "Who would you help first?"
+        },
+        {
+          "id": "g3-4-4",
+          "text": "What problem might your power cause?"
+        },
+        {
+          "id": "g3-4-5",
+          "text": "Would you keep your power a secret?"
+        }
+      ],
+      "inspiration": {
+        "id": "g3-4-i",
+        "text": "Design your superhero identity. Create a comic strip. Tell or perform your superhero adventure.",
+        "items": [
+          "Design your superhero identity.",
+          "Create a comic strip.",
+          "Tell or perform your superhero adventure."
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "landscape": [
+      {
+        "id": "magic-key",
+        "x": 0.22,
+        "y": 0.88,
+        "w": 0.17
+      },
+      {
+        "id": "living-storybook",
+        "x": 0.4,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "secret-room",
+        "x": 0.6,
+        "y": 0.76,
+        "w": 0.15
+      },
+      {
+        "id": "superhero-cape",
+        "x": 0.78,
+        "y": 0.88,
+        "w": 0.17
+      }
+    ],
+    "portrait": [
+      {
+        "id": "magic-key",
+        "x": 0.27,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "living-storybook",
+        "x": 0.73,
+        "y": 0.62,
+        "w": 0.3
+      },
+      {
+        "id": "secret-room",
+        "x": 0.27,
+        "y": 0.88,
+        "w": 0.3
+      },
+      {
+        "id": "superhero-cape",
+        "x": 0.73,
+        "y": 0.88,
+        "w": 0.3
+      }
+    ]
+  },
+  "labels": {
+    "listen": "Listen",
+    "nextSpark": "Another spark ✨",
+    "inspirationButton": "Creative inspiration",
+    "inspirationTitle": "Creative inspiration",
+    "readyButton": "I’m ready to create!",
+    "backToGarden": "Back to Story Architects",
+    "anotherGlobe": "Explore another scenario",
+    "backToVillage": "Back to the Village of Nine Doors",
+    "starterTitle": "Some words to help you:"
+  },
+  "creative": {
+    "title": {
+      "id": "g3-c-title",
+      "text": "Imagine it. Make it. Share it."
+    },
+    "intro": {
+      "id": "g3-c-intro",
+      "text": "You can choose one of these ideas, or invent your own way:"
+    },
+    "options": [
+      {
+        "id": "g3-c-o1",
+        "text": "Draw it.",
+        "icon": "🖍️"
+      },
+      {
+        "id": "g3-c-o2",
+        "text": "Make it.",
+        "icon": "✂️"
+      },
+      {
+        "id": "g3-c-o3",
+        "text": "Make a puppet.",
+        "icon": "🧸"
+      },
+      {
+        "id": "g3-c-o4",
+        "text": "Tell a story.",
+        "icon": "📖"
+      },
+      {
+        "id": "g3-c-o5",
+        "text": "Make a comic.",
+        "icon": "💬"
+      },
+      {
+        "id": "g3-c-o6",
+        "text": "Act it out.",
+        "icon": "🎭"
+      }
+    ],
+    "own": {
+      "id": "g3-c-own",
+      "text": "You can even invent your own What If question!"
+    },
+    "reassurance": [
+      {
+        "id": "g3-r1",
+        "text": "You don’t need to answer every question."
+      },
+      {
+        "id": "g3-r2",
+        "text": "They are little sparks to help you imagine."
+      },
+      {
+        "id": "g3-r3",
+        "text": "Choose one idea and explore it in your own way."
+      },
+      {
+        "id": "g3-r4",
+        "text": "It doesn’t have to be big, expensive or perfect."
+      },
+      {
+        "id": "g3-r5",
+        "text": "It just has to be yours.",
+        "style": "strong"
+      }
+    ]
+  },
+  "closing": {
+    "title": {
+      "id": "g3-z-title",
+      "text": "Every great story begins with an idea."
+    },
+    "lines": [
+      {
+        "id": "g3-z1",
+        "text": "Keep your adventure safe and bring it back to school to share in English."
+      },
+      {
+        "id": "g3-z-fest",
+        "text": "Share it at our Festival of Imagination when we return to school."
+      }
+    ],
+    "starters": [
+      {
+        "id": "g3-z-s1",
+        "text": "My adventure began when..."
+      },
+      {
+        "id": "g3-z-s2",
+        "text": "Suddenly, I discovered..."
+      },
+      {
+        "id": "g3-z-s3",
+        "text": "The most surprising thing was..."
+      },
+      {
+        "id": "g3-z-s4",
+        "text": "I decided to..."
+      },
+      {
+        "id": "g3-z-s5",
+        "text": "In the end..."
+      }
+    ],
+    "farewell": {
+      "id": "g3-z-f",
+      "text": "Happy winter break, Story Architect!"
+    }
+  }
+}
