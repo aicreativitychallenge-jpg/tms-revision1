@@ -72,6 +72,8 @@ const World = (() => {
     container.querySelector("[data-go=village]").onclick = () => nav("village");
     bindSay(container);
     layout();
+    clearTimeout(render.calmT);
+    render.calmT = setTimeout(() => container.classList.add("calm"), 1800);   // full scene first, then soften behind the choices
   }
 
   function layout() {
@@ -84,13 +86,21 @@ const World = (() => {
     root.querySelectorAll(".globe").forEach(b => {
       const p = spots.find(s => s.id === b.dataset.id);
       let x, y, w;
-      if (portrait) {   // portrait spots are fractions of the screen
-        x = p.x * box.vw; y = p.y * box.vh; w = Math.min(box.vw * 0.36, box.vh * 0.2);
+      if (portrait) {   // phones: a tidy two-column grid in the middle of the screen
+        const i = data.objects.findIndex(o => o.id === b.dataset.id), rows = Math.ceil(data.objects.length / 2);
+        const r = Math.floor(i / 2), top = 0.40, bottom = 0.75;
+        x = (i % 2 ? 0.73 : 0.27) * box.vw;
+        y = (rows > 1 ? top + r * (bottom - top) / (rows - 1) : (top + bottom) / 2) * box.vh;
+        w = Math.min(box.vw * 0.36, box.vh * 0.19);
       } else {
         x = box.left + p.x * box.w; y = box.top + p.y * box.h; w = Math.max(110, p.w * box.w);
       }
       b.style.left = x + "px"; b.style.top = y + "px"; b.style.width = w + "px";
       b.style.setProperty("--tag", Math.max(12, Math.min(16, w / 11)) + "px");
+      const t = b.querySelector(".tag").getBoundingClientRect(), g = b.getBoundingClientRect();   // keep object and name tag on screen
+      if (t.bottom > innerHeight - 10) b.style.top = (y - (t.bottom - innerHeight + 10)) + "px";
+      const L = Math.min(t.left, g.left), R = Math.max(t.right, g.right);
+      if (L < 8) b.style.left = (x + 8 - L) + "px"; else if (R > innerWidth - 8) b.style.left = (x - (R - innerWidth + 8)) + "px";
     });
   }
   addEventListener("resize", layout);

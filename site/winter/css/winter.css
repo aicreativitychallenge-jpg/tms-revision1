@@ -307,3 +307,13 @@ button { font: inherit; cursor: pointer; }
 .starter-title { margin: 12px 0 0; font-size: 18px; color: #fde9c0; }
 .ways { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
 .globe img { object-fit: contain; }
+
+/* Calm stage: once the choices appear, the painting softens so the four options stand out */
+.world > .bg { transition: filter 1.2s ease, transform 1.2s ease; }
+.calm:not(.layer-open) .world > .bg { filter: blur(5px) brightness(.52) saturate(.8); transform: scale(1.04); }
+.world .scene-veil { transition: background 1.2s ease; }
+.calm:not(.layer-open) .world .scene-veil { background: radial-gradient(ellipse at 50% 55%, rgba(5, 10, 30, .12) 30%, rgba(5, 10, 30, .6) 100%); }
+.globe .shine { background: radial-gradient(circle, rgba(255, 225, 160, .4), rgba(255, 225, 160, .12) 45%, transparent 70%); opacity: .95; }
+.globe .tag { white-space: normal; width: max-content; max-width: min(44vw, 240px); text-align: center; line-height: 1.15; padding: 5px 14px;
+  background: rgba(18, 16, 42, .92); border: 1.5px solid rgba(240, 200, 120, .85); font-size: max(13px, var(--tag, 14px)); }
+.reduce .world > .bg, .reduce .world .scene-veil { transition: none; }

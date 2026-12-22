@@ -83,7 +83,7 @@ const Village = (() => {
 
   /* Light up the doors one after another */
   function reveal(instant) {
-    if (!root) return;
+    if (!root || !root.querySelector(".village-title")) return;   // already left the village
     root.querySelector(".village-title").classList.add("show");
     const doors = root.querySelector(".doors");
     const list = [...doors.querySelectorAll(".door")];
